@@ -9,7 +9,8 @@ const PARSED_DIR = path.join(DATA_DIR, 'parsed');
 export async function GET(request) {
   try {
     const { searchParams } = new URL(request.url);
-    const dateQuery = searchParams.get('date');
+      const dateFrom = searchParams.get('dateFrom');
+      const dateTo = searchParams.get('dateTo');
 
     const reports = [];
 
@@ -32,10 +33,9 @@ export async function GET(request) {
         .reverse();
 
     for (const dateFolder of dateDirs) {
-        // Apply basic date filter if requested
-        if (dateQuery && dateFolder !== dateQuery) {
-            continue;
-        }
+        // Apply date range filter
+        if (dateFrom && dateFolder < dateFrom) continue;
+        if (dateTo && dateFolder > dateTo) continue;
 
         const dateFolderPath = path.join(PARSED_DIR, dateFolder);
         const files = await safeReadDir(dateFolderPath);

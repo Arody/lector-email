@@ -48,11 +48,12 @@ export async function GET(request) {
     if (type === 'pdf') contentType = 'application/pdf';
     else if (type === 'xls') contentType = 'application/vnd.ms-excel';
 
-    // Return the response pointing to file
+    // Return the response
+    const disposition = type === 'pdf' ? 'inline' : 'attachment';
     return new NextResponse(fileBuffer, {
         headers: {
             'Content-Type': contentType,
-            'Content-Disposition': `attachment; filename="${targetFile}"`
+        'Content-Disposition': `${disposition}; filename="${targetFile}"`
         }
     });
 

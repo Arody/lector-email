@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Calendar, Store, FileText, Loader2 } from 'lucide-react';
+import { Calendar, Store, FileText, Loader2, Search, X } from 'lucide-react';
 import BackfillPanel from './components/BackfillPanel';
 
 const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' }).format(val);
@@ -10,10 +10,16 @@ const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currenc
 export default function Dashboard() {
   const [reports, setReports] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [dateFrom, setDateFrom] = useState('');
+  const [dateTo, setDateTo] = useState('');
 
   const fetchReports = async () => {
+    setLoading(true);
     try {
-      const res = await fetch('/api/reports');
+      const params = new URLSearchParams();
+      if (dateFrom) params.set('dateFrom', dateFrom);
+      if (dateTo) params.set('dateTo', dateTo);
+      const res = await fetch(`/api/reports?${params.toString()}`);
       const json = await res.json();
       setReports(json.data || []);
     } catch (err) {
@@ -25,25 +31,60 @@ export default function Dashboard() {
 
   useEffect(() => {
     fetchReports();
-    // Auto-refresh every 30 seconds to pick up newly backfilled reports
-    const interval = setInterval(fetchReports, 30000);
-    return () => clearInterval(interval);
   }, []);
+
+  const handleFilter = (e) => {
+    e.preventDefault();
+    fetchReports();
+  };
+
+  const clearFilters = () => {
+    setDateFrom('');
+    setDateTo('');
+    setTimeout(() => fetchReports(), 0);
+  };
 
   return (
     <div className="min-h-screen bg-gray-50 text-gray-900 font-sans p-8">
       <div className="max-w-6xl mx-auto space-y-8">
-        <header className="flex justify-between items-end">
-          <div>
-            <h1 className="text-3xl font-extrabold tracking-tight text-gray-900">SoftRestaurant Cortes</h1>
-            <p className="text-gray-500 mt-2">Visor automático de ingestión local</p>
-          </div>
-          <button onClick={fetchReports} className="text-sm text-blue-600 hover:text-blue-800 font-medium">
-            ↻ Actualizar
-          </button>
+        <header>
+          <h1 className="text-3xl font-extrabold tracking-tight text-gray-900">SoftRestaurant Cortes</h1>
+          <p className="text-gray-500 mt-2">Visor automático de ingestión local</p>
         </header>
 
         <BackfillPanel />
+
+        {/* Date Filters */}
+        <form onSubmit={handleFilter} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+          <div className="flex flex-wrap items-end gap-4">
+            <div className="flex-1 min-w-[160px]">
+              <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1.5">Fecha Desde</label>
+              <input
+                type="date"
+                value={dateFrom}
+                onChange={(e) => setDateFrom(e.target.value)}
+                className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <div className="flex-1 min-w-[160px]">
+              <label className="block text-xs font-semibold text-gray-500 uppercase tracking-wider mb-1.5">Fecha Hasta</label>
+              <input
+                type="date"
+                value={dateTo}
+                onChange={(e) => setDateTo(e.target.value)}
+                className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+              />
+            </div>
+            <button type="submit" className="inline-flex items-center px-5 py-2 bg-blue-600 text-white rounded-lg text-sm font-semibold hover:bg-blue-700 transition-colors">
+              <Search size={16} className="mr-2" /> Filtrar
+            </button>
+            {(dateFrom || dateTo) && (
+              <button type="button" onClick={clearFilters} className="inline-flex items-center px-4 py-2 border border-gray-200 rounded-lg text-sm font-medium text-gray-600 hover:bg-gray-50 transition-colors">
+                <X size={16} className="mr-1" /> Limpiar
+              </button>
+            )}
+          </div>
+        </form>
 
         {loading ? (
           <div className="flex items-center justify-center py-20">
@@ -51,7 +92,7 @@ export default function Dashboard() {
           </div>
         ) : reports.length === 0 ? (
           <div className="bg-white rounded-xl shadow-sm border border-gray-100 p-12 text-center text-gray-500">
-             No hay reportes procesados aún. Ingestor en espera.
+              No hay reportes para el rango seleccionado.
           </div>
         ) : (
           <>
