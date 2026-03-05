@@ -1,0 +1,392 @@
+{
+  "uniqueKey": "SR_2025-07-12_T692_DESKTOP-319P9AG_286c0e",
+  "email": {
+    "messageId": "<68709dc6.050a0220.387d74.278e@mx.google.com>",
+    "receivedAt": "2025-07-12T02:13:48.000Z"
+  },
+  "period": {
+    "from": "2025-07-11T21:43:59.000Z",
+    "to": "2025-07-12T02:13:30.000Z"
+  },
+  "totals": {
+    "subtotal": 5150,
+    "discounts": 62.07,
+    "tax": 814.07,
+    "netSale": 5087.93,
+    "grossSale": 2914.55
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "692",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-07-12",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE CECINA",
+      "qty": 1,
+      "price": 126,
+      "amount": 126
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 3,
+      "price": 50,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 1,
+      "price": 63,
+      "amount": 63
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCCINO CLASICO",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCHINO DESLACTOSADO",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE CON CARDAMOMO",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE CON MALVADISCO",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 3,
+      "price": 75,
+      "amount": 225
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "AGUA DE MARACUYA",
+      "qty": 3,
+      "price": 45,
+      "amount": 135
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA",
+      "qty": 1,
+      "price": 40.5,
+      "amount": 40.5
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA DE FRESA NATURAL",
+      "qty": 1,
+      "price": 40.5,
+      "amount": 40.5
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA MINERAL",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "BOHEMIAS CLARA",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "XX AMBAR",
+      "qty": 1,
+      "price": 38.5,
+      "amount": 38.5
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "XX LAGER",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "MARGARITA CLASICA",
+      "qty": 2,
+      "price": 140,
+      "amount": 280
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE PAPAS A LA FRANCESA",
+      "qty": 1,
+      "price": 31.5,
+      "amount": 31.5
+    },
+    {
+      "group": "FRAPPES",
+      "sku": "",
+      "name": "FRAPPE TROPICAL",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "LOS FUERTES",
+      "sku": "",
+      "name": "MILANESA DE POLLO A LA NAPOLITANA",
+      "qty": 1,
+      "price": 290,
+      "amount": 290
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "AGUA DEL DIA",
+      "qty": 2,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "AGUA DEL DIA",
+      "qty": 5,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "COSTILLAS BBQ C/PAPAS",
+      "qty": 3,
+      "price": 159,
+      "amount": 477
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "CREMA DEL DIA",
+      "qty": 2,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "CREMA DEL DIA",
+      "qty": 7,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "MOLE DE OLLA",
+      "qty": 1,
+      "price": 149,
+      "amount": 149
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "TOSTADAS CON POLLO",
+      "qty": 2,
+      "price": 99,
+      "amount": 198
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "TOSTADAS CON POLLO",
+      "qty": 3,
+      "price": 110,
+      "amount": 330
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "BANDERILLA",
+      "qty": 1,
+      "price": 35,
+      "amount": 35
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CROISSANT CLASICO",
+      "qty": 1,
+      "price": 38,
+      "amount": 38
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROL NEW YORK DE AVELLANA",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "PASTAS",
+      "sku": "",
+      "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
+      "qty": 1,
+      "price": 280,
+      "amount": 280
+    },
+    {
+      "group": "PIZZAS",
+      "sku": "",
+      "name": "PIZZA HAWAIANA",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "PLATAFORMAS DIGITALES",
+      "sku": "",
+      "name": "LASAGNA BOLOGNESA",
+      "qty": 2,
+      "price": 360,
+      "amount": 720
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "COCA COLA",
+      "qty": 3,
+      "price": 50,
+      "amount": 150
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "COCA COLA LIGHT",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "CREMA DE CHIPILIN",
+      "qty": 2,
+      "price": 120,
+      "amount": 240
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "MOLE CHIAPANECO",
+      "qty": 2,
+      "price": 190,
+      "amount": 380
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "ALFAJOR DULCE DE LECHE",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CAKE TRUFA DE CHOCOLATE",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CHEESE CAKE NEW YORK",
+      "qty": 1,
+      "price": 90,
+      "amount": 90
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CHEESECAKE DE CHOCOLATE",
+      "qty": 1,
+      "price": 95,
+      "amount": 95
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE LIMON",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "VINOS",
+      "sku": "",
+      "name": "COPA DE CANTAGUA",
+      "qty": 1,
+      "price": 140,
+      "amount": 140
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-07-12/SR_2025-07-12_T692_DESKTOP-319P9AG_286c0e/corte_caja_Turno_692_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-07-12/SR_2025-07-12_T692_DESKTOP-319P9AG_286c0e/productosvendidos_1_692.xls"
+  }
+}

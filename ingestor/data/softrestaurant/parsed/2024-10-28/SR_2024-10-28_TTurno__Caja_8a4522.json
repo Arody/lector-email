@@ -1,0 +1,96 @@
+{
+  "uniqueKey": "SR_2024-10-28_TTurno__Caja_8a4522",
+  "email": {
+    "messageId": "<671dca6e.050a0220.2fcfa5.4c35@mx.google.com>",
+    "receivedAt": "2024-10-28T21:40:24.000Z"
+  },
+  "period": {
+    "from": "2024-10-28T13:28:02.000Z",
+    "to": "2024-10-28T21:39:27.000Z"
+  },
+  "totals": {
+    "subtotal": 587.93,
+    "discounts": 586.93,
+    "tax": 94.07,
+    "netSale": 1,
+    "grossSale": 431
+  },
+  "meta": {
+    "sucursal": "Sucursal: AV. INSURGENTES No. 1. COL. SANTA LUCIA AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "Caja",
+    "turno": "Turno:",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2024-10-28",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "LIMONADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "CAFES",
+      "sku": "",
+      "name": "CAFE AMERICANO",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRUTA DE TEMPORADA",
+      "qty": 2,
+      "price": 90,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "WAFFLES CON FRUTA Y MIEL",
+      "qty": 1,
+      "price": 120,
+      "amount": 120
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "(CHOCOLATIN) PAIN AU CHOCOLAT",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "LA CATRINA (FRESAS CON CREMA)",
+      "qty": 1,
+      "price": 110,
+      "amount": 110
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+      "qty": 2,
+      "price": 36,
+      "amount": 72
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MOSTACHON DE FRESAS",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-10-28/SR_2024-10-28_TTurno__Caja_8a4522/corte_caja_Turno_162_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-10-28/SR_2024-10-28_TTurno__Caja_8a4522/productosvendidos_1_162.xls"
+  }
+}

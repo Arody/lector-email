@@ -1,0 +1,288 @@
+{
+  "uniqueKey": "SR_2025-06-26_T660_DESKTOP-319P9AG_cb1a5a",
+  "email": {
+    "messageId": "<685c7442.050a0220.fc6e8.f35c@mx.google.com>",
+    "receivedAt": "2025-06-26T22:31:54.000Z"
+  },
+  "period": {
+    "from": "2025-06-26T15:19:09.000Z",
+    "to": "2025-06-26T22:31:35.000Z"
+  },
+  "totals": {
+    "subtotal": 3571.57,
+    "discounts": 0,
+    "tax": 571.43,
+    "netSale": 3571.57,
+    "grossSale": 3557
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "660",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-06-26",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 2,
+      "price": 70,
+      "amount": 140
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAPUCCINO CLASICO",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAPUCHINO DESLACTOSADO",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE CON MALVADISCO",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "TÉ",
+      "qty": 2,
+      "price": 45,
+      "amount": 90
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "AGUA CIEL NATURAL",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "ICE AMERICANO",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA MINERAL",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRENCH TOAST",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRITATA KADMIEL",
+      "qty": 1,
+      "price": 150,
+      "amount": 150
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA ARRACHERA",
+      "qty": 1,
+      "price": 80,
+      "amount": 80
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "JUGO LUMILAL",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "VASO JUGO DE NARANJA",
+      "qty": 2,
+      "price": 60,
+      "amount": 120
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "AGUA DEL DIA",
+      "qty": 5,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "CHILAQUILES DIVORCIADOS",
+      "qty": 4,
+      "price": 110,
+      "amount": 440
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "COSTILLAS BBQ C/PAPAS",
+      "qty": 1,
+      "price": 159,
+      "amount": 159
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "ESTOFADO DE POLLO",
+      "qty": 1,
+      "price": 139,
+      "amount": 139
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "TOSTADAS CON POLLO",
+      "qty": 4,
+      "price": 110,
+      "amount": 440
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CHEESE CAKE NEW YORK",
+      "qty": 1,
+      "price": 90,
+      "amount": 90
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CUPCAKE GOURMET",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MINICAKE RED VELVET",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE FRUTOS DEL BOSQUE",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE LIMON",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "TISANAS",
+      "sku": "",
+      "name": "TISANA FRESA KIWI MORA",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-26/SR_2025-06-26_T660_DESKTOP-319P9AG_cb1a5a/corte_caja_Turno_660_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-26/SR_2025-06-26_T660_DESKTOP-319P9AG_cb1a5a/productosvendidos_1_660.xls"
+  }
+}

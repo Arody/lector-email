@@ -1,0 +1,56 @@
+{
+  "uniqueKey": "SR_2025-09-07_T812_DESKTOP-319P9AG_c2b3ba",
+  "email": {
+    "messageId": "<68bca3c6.9d0a0220.f85e6.7a38@mx.google.com>",
+    "receivedAt": "2025-09-07T02:45:36.000Z"
+  },
+  "period": {
+    "from": "2025-09-07T02:43:45.000Z",
+    "to": "2025-09-07T02:44:41.000Z"
+  },
+  "totals": {
+    "subtotal": 203.45,
+    "discounts": 0,
+    "tax": 32.55,
+    "netSale": 203.45,
+    "grossSale": 236
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "812",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-09-07",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CROISSANT CLASICO",
+      "qty": 2,
+      "price": 38,
+      "amount": 76
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "FLAN DE LA CASA",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TIRAMISU A LA CARTA",
+      "qty": 1,
+      "price": 90,
+      "amount": 90
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-07/SR_2025-09-07_T812_DESKTOP-319P9AG_c2b3ba/corte_caja_Turno_812_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-07/SR_2025-09-07_T812_DESKTOP-319P9AG_c2b3ba/productosvendidos_1_812.xls"
+  }
+}

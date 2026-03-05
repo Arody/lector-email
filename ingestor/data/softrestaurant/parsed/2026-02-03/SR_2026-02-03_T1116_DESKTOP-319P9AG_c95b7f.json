@@ -1,0 +1,144 @@
+{
+  "uniqueKey": "SR_2026-02-03_T1116_DESKTOP-319P9AG_c95b7f",
+  "email": {
+    "messageId": "<69811046.4a0a0220.39d22.9c99@mx.google.com>",
+    "receivedAt": "2026-02-03T21:01:43.000Z"
+  },
+  "period": {
+    "from": "2026-02-03T12:54:20.000Z",
+    "to": "2026-02-03T21:00:39.000Z"
+  },
+  "totals": {
+    "subtotal": 1732.76,
+    "discounts": 39.01,
+    "tax": 271,
+    "netSale": 1693.75,
+    "grossSale": 1699
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1116",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2026-02-03",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 7,
+      "price": 55,
+      "amount": 385
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 1,
+      "price": 63.75,
+      "amount": 63.75
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "AGUA DE MARACUYA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "HORCHATA DE LA CASA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON POLLO",
+      "qty": 1,
+      "price": 153,
+      "amount": 153
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRUTA DE TEMPORADA",
+      "qty": 1,
+      "price": 95,
+      "amount": 95
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "KOMBUCHA",
+      "sku": "",
+      "name": "KOMBUCHA MARACUYA",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "MANTECADA DE NUEZ",
+      "qty": 1,
+      "price": 28,
+      "amount": 28
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "MANTECADA DE NUEZ",
+      "qty": 1,
+      "price": 35,
+      "amount": 35
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TIRAMISU A LA CARTA",
+      "qty": 1,
+      "price": 90,
+      "amount": 90
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-03/SR_2026-02-03_T1116_DESKTOP-319P9AG_c95b7f/corte_caja_Turno_1116_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-03/SR_2026-02-03_T1116_DESKTOP-319P9AG_c95b7f/productosvendidos_1_1116.xls"
+  }
+}

@@ -1,0 +1,576 @@
+{
+  "uniqueKey": "SR_2026-01-03_T1054_DESKTOP-319P9AG_963866",
+  "email": {
+    "messageId": "<69583fed.050a0220.1d6c12.9c46@mx.google.com>",
+    "receivedAt": "2026-01-03T22:08:10.000Z"
+  },
+  "period": {
+    "from": "2026-01-03T14:06:38.000Z",
+    "to": "2026-01-03T22:07:48.000Z"
+  },
+  "totals": {
+    "subtotal": 14698.31,
+    "discounts": 43.1,
+    "tax": 2344.79,
+    "netSale": 14655.21,
+    "grossSale": 12042.25
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1054",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2026-01-03",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE ARRACHERA",
+      "qty": 1,
+      "price": 170,
+      "amount": 170
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE POLLO",
+      "qty": 1,
+      "price": 120,
+      "amount": 120
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 18,
+      "price": 55,
+      "amount": 990
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 4,
+      "price": 70,
+      "amount": 280
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCCINO CLASICO",
+      "qty": 2,
+      "price": 60,
+      "amount": 120
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCHINO DESLACTOSADO",
+      "qty": 2,
+      "price": 70,
+      "amount": 140
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 2,
+      "price": 65,
+      "amount": 130
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE CON MALVAVISCOS",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 7,
+      "price": 75,
+      "amount": 525
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "ESPRESSO DOBLE",
+      "qty": 2,
+      "price": 55,
+      "amount": 110
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "EXPRESSO",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "LATTE",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "LATTE",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "LATTE DESLACTOSADO",
+      "qty": 3,
+      "price": 85,
+      "amount": 255
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "TÉ",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "AGUA DE MARACUYA",
+      "qty": 2,
+      "price": 45,
+      "amount": 90
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "FRAPPE DE OREO",
+      "qty": 1,
+      "price": 80,
+      "amount": 80
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "HORCHATA DE LA CASA",
+      "qty": 2,
+      "price": 45,
+      "amount": 90
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA",
+      "qty": 9,
+      "price": 45,
+      "amount": 405
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA MINERAL",
+      "qty": 4,
+      "price": 50,
+      "amount": 200
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "SODA ITALIANA DE MARACUYA",
+      "qty": 1,
+      "price": 80,
+      "amount": 80
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "BOHEMIAS CLARA",
+      "qty": 6,
+      "price": 60,
+      "amount": 360
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "EXTRA CHELADA",
+      "qty": 3,
+      "price": 20,
+      "amount": 60
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "XX AMBAR",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "MIMOSA",
+      "qty": 2,
+      "price": 165,
+      "amount": 330
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "BOWL DE FRUTA Y SUPERFOODS",
+      "qty": 1,
+      "price": 130,
+      "amount": 130
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON POLLO",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CROISSANT CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 4,
+      "price": 160,
+      "amount": 640
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENFRIJOLADAS KADMIEL",
+      "qty": 5,
+      "price": 180,
+      "amount": 900
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRENCH TOAST",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRUTA DE TEMPORADA",
+      "qty": 2,
+      "price": 95,
+      "amount": 190
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS BENEDICTINOS",
+      "qty": 4,
+      "price": 160,
+      "amount": 640
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS ENCARCELADOS",
+      "qty": 3,
+      "price": 160,
+      "amount": 480
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "ESPECIALAES NAVIDEÑOS",
+      "sku": "",
+      "name": "LOMO MECHADO POR KILO",
+      "qty": 1,
+      "price": 680,
+      "amount": 680
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE YOGURTH",
+      "qty": 2,
+      "price": 30,
+      "amount": 60
+    },
+    {
+      "group": "INFANTIL",
+      "sku": "",
+      "name": "HAMBURGUESA MINI CON PAPAS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "VASO JUGO DE NARANJA",
+      "qty": 2,
+      "price": 60,
+      "amount": 120
+    },
+    {
+      "group": "LOS FUERTES",
+      "sku": "",
+      "name": "ARRACHERA",
+      "qty": 1,
+      "price": 320,
+      "amount": 320
+    },
+    {
+      "group": "MIEL",
+      "sku": "",
+      "name": "MIEL",
+      "qty": 4,
+      "price": 180,
+      "amount": 720
+    },
+    {
+      "group": "MIEL",
+      "sku": "",
+      "name": "MIEL 4 PZS  45 GRS",
+      "qty": 4,
+      "price": 140,
+      "amount": 560
+    },
+    {
+      "group": "MIEL",
+      "sku": "",
+      "name": "MIEL DE 350 GR",
+      "qty": 4,
+      "price": 90,
+      "amount": 360
+    },
+    {
+      "group": "MOCKTALS",
+      "sku": "",
+      "name": "JAMAICA SPRITZ",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "BUÑUELOS MEXICANOS AZUCAR",
+      "qty": 3,
+      "price": 15,
+      "amount": 45
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CHOCOLATIN",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "MANTECADA DE NUEZ",
+      "qty": 2,
+      "price": 35,
+      "amount": 70
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROLL DE ARANDANO Y NUEZ",
+      "qty": 4,
+      "price": 40,
+      "amount": 160
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA DUBAI IND 1 MUÑECO",
+      "qty": 1,
+      "price": 260,
+      "amount": 260
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA ENVINADA IND 250 G 1 MUÑECO",
+      "qty": 4,
+      "price": 120,
+      "amount": 480
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA NUTELLA IND 1 MUÑECO",
+      "qty": 7,
+      "price": 95,
+      "amount": 665
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA TIRAMISU 4 MUÑECOS",
+      "qty": 1,
+      "price": 620,
+      "amount": 620
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA TIRAMISU IND 1 MUÑECO",
+      "qty": 1,
+      "price": 230,
+      "amount": 230
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA TRADICIONAL IND 1 MUÑECO",
+      "qty": 5,
+      "price": 95,
+      "amount": 475
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "ROSCA TRADICIONAL IND 2PX 1 MUÑECO",
+      "qty": 1,
+      "price": 95,
+      "amount": 95
+    },
+    {
+      "group": "PASTAS",
+      "sku": "",
+      "name": "FETTUCCINI DE QUESOS ARTESANALES",
+      "qty": 1,
+      "price": 220,
+      "amount": 220
+    },
+    {
+      "group": "PRODUCTOS REGIONALES",
+      "sku": "",
+      "name": "BARRA DE CHOCOLATE DE DIFERENTES SABORES 60G",
+      "qty": 2,
+      "price": 95,
+      "amount": 190
+    },
+    {
+      "group": "PRODUCTOS REGIONALES",
+      "sku": "",
+      "name": "BOLSA DE CHOCOLATE DE DIFERENTES SABORES",
+      "qty": 1,
+      "price": 170,
+      "amount": 170
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "AGUA CIEL MINERAL",
+      "qty": 3,
+      "price": 60,
+      "amount": 180
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "COCA COLA",
+      "qty": 2,
+      "price": 55,
+      "amount": 110
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "ASADO COLETO",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "PIPIAN ROJO",
+      "qty": 2,
+      "price": 190,
+      "amount": 380
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "SOPA DE PAN",
+      "qty": 1,
+      "price": 150,
+      "amount": 150
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CUPCAKE GOURMET",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE COCO CON DULCE DE LECHE",
+      "qty": 2,
+      "price": 65,
+      "amount": 130
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-03/SR_2026-01-03_T1054_DESKTOP-319P9AG_963866/corte_caja_Turno_1054_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-03/SR_2026-01-03_T1054_DESKTOP-319P9AG_963866/productosvendidos_1_1054.xls"
+  }
+}

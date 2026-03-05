@@ -1,0 +1,432 @@
+{
+  "uniqueKey": "SR_2026-02-16_T1142_DESKTOP-319P9AG_446e99",
+  "email": {
+    "messageId": "<69923427.050a0220.162715.dd80@mx.google.com>",
+    "receivedAt": "2026-02-16T21:01:25.000Z"
+  },
+  "period": {
+    "from": "2026-02-16T13:00:50.000Z",
+    "to": "2026-02-16T21:00:58.000Z"
+  },
+  "totals": {
+    "subtotal": 5990.51,
+    "discounts": 560.45,
+    "tax": 868.79,
+    "netSale": 5430.06,
+    "grossSale": 1281.5
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1142",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2026-02-16",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "HAMBURGUESA CLÁSICA",
+      "qty": 3,
+      "price": 192,
+      "amount": 576
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE CECINA",
+      "qty": 1,
+      "price": 112,
+      "amount": 112
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 4,
+      "price": 55,
+      "amount": 220
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE CON LECHE",
+      "qty": 3,
+      "price": 65,
+      "amount": 195
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 2,
+      "price": 70,
+      "amount": 140
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCCINO CLASICO",
+      "qty": 4,
+      "price": 60,
+      "amount": 240
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "LATTE",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "LATTE DESLACTOSADO",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "FRAPPE CHOCOLATE BLANCO",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "XX LAGER",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "BOULEVARDIER",
+      "qty": 1,
+      "price": 119,
+      "amount": 119
+    },
+    {
+      "group": "CONVENIOS",
+      "sku": "",
+      "name": "COFFEE BREAK",
+      "qty": 16,
+      "price": 90,
+      "amount": 1440.05
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON CECINA",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON POLLO",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 1,
+      "price": 128,
+      "amount": 128
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENFRIJOLADAS KADMIEL",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 3,
+      "price": 160,
+      "amount": 480
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "WAFFLES BELGA CON FRUTA Y MIEL",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "ESPECIALAES NAVIDEÑOS",
+      "sku": "",
+      "name": "JUGO DEL DIA",
+      "qty": 1,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "EXTRA BEBIDAS",
+      "sku": "",
+      "name": "EXTRA DE LECHE",
+      "qty": 1,
+      "price": 10.5,
+      "amount": 10.5
+    },
+    {
+      "group": "EXTRA BEBIDAS",
+      "sku": "",
+      "name": "EXTRA DE LECHE DE COCO",
+      "qty": 1,
+      "price": 15,
+      "amount": 15
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE ARROZ",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE CHORIZO",
+      "qty": 1,
+      "price": 28,
+      "amount": 28
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE PAPAS A LA FRANCESA",
+      "qty": 3,
+      "price": 28,
+      "amount": 84
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE QUESO",
+      "qty": 1,
+      "price": 16,
+      "amount": 16
+    },
+    {
+      "group": "INFANTIL",
+      "sku": "",
+      "name": "QUESADILLA DE JAMON Y QUESO MANCHEGO",
+      "qty": 2,
+      "price": 76,
+      "amount": 152
+    },
+    {
+      "group": "KOMBUCHA",
+      "sku": "",
+      "name": "KOMBUCHA MARACUYA",
+      "qty": 1,
+      "price": 52.5,
+      "amount": 52.5
+    },
+    {
+      "group": "LICORES",
+      "sku": "",
+      "name": "COPA JACK DANIELS 7",
+      "qty": 1,
+      "price": 91,
+      "amount": 91
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "AGUA DEL DIA",
+      "qty": 1,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "JUGO DEL DÍA",
+      "qty": 2,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "BANDERILLA",
+      "qty": 3,
+      "price": 28,
+      "amount": 84
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CONCHA",
+      "qty": 1,
+      "price": 33,
+      "amount": 33
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CROISSANT ALMENDRA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CROISSANT ALMENDRA",
+      "qty": 1,
+      "price": 36,
+      "amount": 36
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CROISSANT CLASICO",
+      "qty": 2,
+      "price": 30.4,
+      "amount": 60.8
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PALOMA DE QUESO",
+      "qty": 2,
+      "price": 28,
+      "amount": 56
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "PRODUCTOS REGIONALES",
+      "sku": "",
+      "name": "BARRA DE CHOCOLATE 20G",
+      "qty": 1,
+      "price": 20,
+      "amount": 20
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "AGUA CIEL MINERAL",
+      "qty": 1,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "AGUA CIEL MINERAL",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "COCA COLA",
+      "qty": 1,
+      "price": 38.5,
+      "amount": 38.5
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "FRESCA",
+      "qty": 1,
+      "price": 38.5,
+      "amount": 38.5
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "PIPIAN ROJO",
+      "qty": 1,
+      "price": 152,
+      "amount": 152
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "ALFAJOR DULCE DE LECHE",
+      "qty": 1,
+      "price": 32,
+      "amount": 32
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "GALLETAS SNOOPY LOVER´S",
+      "qty": 1,
+      "price": 52,
+      "amount": 52
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "RED VELVET ROL",
+      "qty": 1,
+      "price": 52,
+      "amount": 52
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE COCO CON DULCE DE LECHE",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-16/SR_2026-02-16_T1142_DESKTOP-319P9AG_446e99/corte_caja_Turno_1142_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-16/SR_2026-02-16_T1142_DESKTOP-319P9AG_446e99/productosvendidos_1_1142.xls"
+  }
+}

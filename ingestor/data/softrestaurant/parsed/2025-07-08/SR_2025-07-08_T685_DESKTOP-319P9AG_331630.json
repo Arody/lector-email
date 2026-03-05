@@ -1,0 +1,208 @@
+{
+  "uniqueKey": "SR_2025-07-08_T685_DESKTOP-319P9AG_331630",
+  "email": {
+    "messageId": "<686c3df6.050a0220.119b7.a5a9@mx.google.com>",
+    "receivedAt": "2025-07-08T21:15:50.000Z"
+  },
+  "period": {
+    "from": "2025-07-08T13:22:23.000Z",
+    "to": "2025-07-08T21:15:23.000Z"
+  },
+  "totals": {
+    "subtotal": 2701.73,
+    "discounts": 0,
+    "tax": 432.27,
+    "netSale": 2701.73,
+    "grossSale": 886.75
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "685",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-07-08",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "MENÚ COLABORADOR",
+      "qty": 7,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 5,
+      "price": 50,
+      "amount": 250
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE CON LECHE",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 3,
+      "price": 70,
+      "amount": 210
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 4,
+      "price": 45,
+      "amount": 180
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "DAIQUIRI TROPICAL",
+      "qty": 1,
+      "price": 170,
+      "amount": 170
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "GIN & TONINCA DE MARACUYÁ",
+      "qty": 1,
+      "price": 120,
+      "amount": 120
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON POLLO",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENFRIJOLADAS KADMIEL",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRUTA DE TEMPORADA",
+      "qty": 1,
+      "price": 95,
+      "amount": 95
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "VASO JUGO DE NARANJA",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "CHILAQUILES DIVORCIADOS",
+      "qty": 4,
+      "price": 110,
+      "amount": 440
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "JUGO DEL DÍA",
+      "qty": 2,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "PIEZA DE HOT CAKE",
+      "qty": 1,
+      "price": 30,
+      "amount": 30
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CROISSANT CLASICO",
+      "qty": 1,
+      "price": 38,
+      "amount": 38
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PAN DE ELOTE",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+      "qty": 1,
+      "price": 36,
+      "amount": 36
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-07-08/SR_2025-07-08_T685_DESKTOP-319P9AG_331630/corte_caja_Turno_685_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-07-08/SR_2025-07-08_T685_DESKTOP-319P9AG_331630/productosvendidos_1_685.xls"
+  }
+}

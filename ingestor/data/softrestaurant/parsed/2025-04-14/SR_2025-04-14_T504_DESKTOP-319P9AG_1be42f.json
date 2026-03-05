@@ -1,0 +1,40 @@
+{
+  "uniqueKey": "SR_2025-04-14_T504_DESKTOP-319P9AG_1be42f",
+  "email": {
+    "messageId": "<67fc3447.050a0220.14ca39.7e15@mx.google.com>",
+    "receivedAt": "2025-04-14T05:07:35.000Z"
+  },
+  "period": {
+    "from": "2025-04-14T05:02:28.000Z",
+    "to": "2025-04-14T05:07:28.000Z"
+  },
+  "totals": {
+    "subtotal": 19793.1,
+    "discounts": 0,
+    "tax": 3166.9,
+    "netSale": 19793.1,
+    "grossSale": 22960
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "504",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-04-14",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "PAQ. DESAYUNOS GRUPO",
+      "qty": 164,
+      "price": 140,
+      "amount": 22960
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-14/SR_2025-04-14_T504_DESKTOP-319P9AG_1be42f/corte_caja_Turno_504_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-14/SR_2025-04-14_T504_DESKTOP-319P9AG_1be42f/productosvendidos_1_504.xls"
+  }
+}

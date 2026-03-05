@@ -1,0 +1,288 @@
+{
+  "uniqueKey": "SR_2024-11-22_TTurno__Caja_f76b6a",
+  "email": {
+    "messageId": "<673ebe84.9d0a0220.2a10fe.55b3@mx.google.com>",
+    "receivedAt": "2024-11-22T21:01:18.000Z"
+  },
+  "period": {
+    "from": "2024-11-22T14:40:00.000Z",
+    "to": "2024-11-22T21:00:37.000Z"
+  },
+  "totals": {
+    "subtotal": 3937.07,
+    "discounts": 0,
+    "tax": 629.93,
+    "netSale": 3937.07,
+    "grossSale": 3978.4
+  },
+  "meta": {
+    "sucursal": "Sucursal: AV. INSURGENTES No. 1. COL. SANTA LUCIA AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "Caja",
+    "turno": "Turno:",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2024-11-22",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 3,
+      "price": 50,
+      "amount": 150
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAPUCHINO DESLACTOSADO",
+      "qty": 2,
+      "price": 70,
+      "amount": 140
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 2,
+      "price": 65,
+      "amount": 130
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "EXTRA DE LECHE",
+      "qty": 5,
+      "price": 15,
+      "amount": 75
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "LATTE",
+      "qty": 2,
+      "price": 60,
+      "amount": 120
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "LATTE DESLACTOSADO",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES CON CECINA",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENFRIJOLADAS KADMIEL",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "FRUTA DE TEMPORADA",
+      "qty": 2,
+      "price": 95,
+      "amount": 190
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS A LA CAZUELA",
+      "qty": 1,
+      "price": 150,
+      "amount": 150
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS BENEDICTINOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS ENCARCELADOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "EXCLUSIVO HUESPEDES STA CLARA",
+      "sku": "",
+      "name": "DESAYUNO AMERICANO",
+      "qty": 1,
+      "price": 140,
+      "amount": 140
+    },
+    {
+      "group": "EXCLUSIVO HUESPEDES STA CLARA",
+      "sku": "",
+      "name": "DESAYUNO CONTINENTAL",
+      "qty": 1,
+      "price": 110,
+      "amount": 110
+    },
+    {
+      "group": "EXCLUSIVO HUESPEDES STA CLARA",
+      "sku": "",
+      "name": "DESAYUNO REGIONAL",
+      "qty": 7,
+      "price": 160,
+      "amount": 1120
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE HUEVO",
+      "qty": 2,
+      "price": 22,
+      "amount": 44
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "JUGO LUMILAL",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "XIMUY BAJ",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CONCHAS DE VAINILLA DE 50GR",
+      "qty": 1,
+      "price": 30,
+      "amount": 30
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "MANTECADA DE NUEZ",
+      "qty": 2,
+      "price": 35,
+      "amount": 70
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+      "qty": 3,
+      "price": 36,
+      "amount": 108
+    },
+    {
+      "group": "PANADERIA SALADA",
+      "sku": "",
+      "name": "PAN DE CAJA BRIOCHE",
+      "qty": 1,
+      "price": 95,
+      "amount": 95
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "ALFAJOR DULCE DE LECHE",
+      "qty": 1,
+      "price": 40,
+      "amount": 40
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "ALFAJOR MARPLATENCE",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MACARRON CHOCOLATE",
+      "qty": 1,
+      "price": 30,
+      "amount": 30
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MCARRON MARACUYA",
+      "qty": 2,
+      "price": 30,
+      "amount": 60
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MINICAKE DE ZANAHORIA",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-22/SR_2024-11-22_TTurno__Caja_f76b6a/corte_caja_Turno_212_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-22/SR_2024-11-22_TTurno__Caja_f76b6a/productosvendidos_1_212.xls"
+  }
+}

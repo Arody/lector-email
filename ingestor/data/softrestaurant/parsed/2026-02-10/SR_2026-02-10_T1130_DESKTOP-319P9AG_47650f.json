@@ -1,0 +1,240 @@
+{
+  "uniqueKey": "SR_2026-02-10_T1130_DESKTOP-319P9AG_47650f",
+  "email": {
+    "messageId": "<69896a3e.050a0220.1c7a71.6549@mx.google.com>",
+    "receivedAt": "2026-02-10T21:19:35.000Z"
+  },
+  "period": {
+    "from": "2026-02-10T13:05:54.000Z",
+    "to": "2026-02-10T21:18:59.000Z"
+  },
+  "totals": {
+    "subtotal": 4211.19,
+    "discounts": 0,
+    "tax": 673.81,
+    "netSale": 4211.19,
+    "grossSale": 2863.5
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1130",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2026-02-10",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "NACHOS CON ARRACHERA",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE CECINA",
+      "qty": 1,
+      "price": 140,
+      "amount": 140
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE REFIL",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCCINO CLASICO",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 2,
+      "price": 75,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "AGUA DE MARACUYA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "JAMAICA CON FRESA",
+      "qty": 6,
+      "price": 45,
+      "amount": 270
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "LIMONADA DE FRESA MINERAL",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "XX AMBAR",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "MARGARITA CLASICA",
+      "qty": 1,
+      "price": 140,
+      "amount": 140
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "MARGARITA FRUTAL",
+      "qty": 2,
+      "price": 150,
+      "amount": 300
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "BOWL DE FRUTA Y SUPERFOODS",
+      "qty": 1,
+      "price": 130,
+      "amount": 130
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON HUEVO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON POLLO",
+      "qty": 1,
+      "price": 180,
+      "amount": 180
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 2,
+      "price": 160,
+      "amount": 320
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "CENA DEL 14 DE FEBRERO UNA PERSONA",
+      "qty": 2,
+      "price": 650,
+      "amount": 1300
+    },
+    {
+      "group": "EXTRA BEBIDAS",
+      "sku": "",
+      "name": "EXTRA DE LECHE",
+      "qty": 1,
+      "price": 15,
+      "amount": 15
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "JUGO LUMILAL",
+      "qty": 2,
+      "price": 60,
+      "amount": 120
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "EXTRA DE HUEVO DEL DIA",
+      "qty": 2,
+      "price": 15,
+      "amount": 30
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "AGUA CIEL MINERAL",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "GALLETAS SNOOPY LOVER´S",
+      "qty": 4,
+      "price": 65,
+      "amount": 260
+    },
+    {
+      "group": "VINOS",
+      "sku": "",
+      "name": "COPA DE L.A CETTO BLANC",
+      "qty": 2,
+      "price": 125,
+      "amount": 250
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-10/SR_2026-02-10_T1130_DESKTOP-319P9AG_47650f/corte_caja_Turno_1130_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-10/SR_2026-02-10_T1130_DESKTOP-319P9AG_47650f/productosvendidos_1_1130.xls"
+  }
+}

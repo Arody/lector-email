@@ -1,0 +1,344 @@
+{
+  "uniqueKey": "SR_2025-12-02_T989_DESKTOP-319P9AG_f9524e",
+  "email": {
+    "messageId": "<692e1088.050a0220.38944f.777f@mx.google.com>",
+    "receivedAt": "2025-12-02T22:00:59.000Z"
+  },
+  "period": {
+    "from": "2025-12-02T13:56:33.000Z",
+    "to": "2025-12-02T22:00:27.000Z"
+  },
+  "totals": {
+    "subtotal": 57767.24,
+    "discounts": 0,
+    "tax": 9242.76,
+    "netSale": 57767.24,
+    "grossSale": 1233
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "989",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-12-02",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "MENÚ COLABORADOR",
+      "qty": 6,
+      "price": 0,
+      "amount": 0
+    },
+    {
+      "group": "",
+      "sku": "",
+      "name": "TACOS DE ARRACHERA",
+      "qty": 1,
+      "price": 170,
+      "amount": 170
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 3,
+      "price": 50,
+      "amount": 150
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCCINO BAYLES",
+      "qty": 2,
+      "price": 85,
+      "amount": 170
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAPUCHINO DESLACTOSADO",
+      "qty": 1,
+      "price": 70,
+      "amount": 70
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE ARTESANAL",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE CON CARDAMOMO",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE CON MALVAVISCOS",
+      "qty": 1,
+      "price": 75,
+      "amount": 75
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CHOCOLATE DESLACTOSADO",
+      "qty": 3,
+      "price": 75,
+      "amount": 225
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "ESPRESSO DOBLE",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "TÉ",
+      "qty": 2,
+      "price": 45,
+      "amount": 90
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "CHAI VAINILLA",
+      "qty": 1,
+      "price": 85,
+      "amount": 85
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA MINERAL",
+      "qty": 2,
+      "price": 50,
+      "amount": 100
+    },
+    {
+      "group": "CERVEZAS ARTESANALES SANCRIS",
+      "sku": "",
+      "name": "TZOZIL PALER ALE",
+      "qty": 1,
+      "price": 80,
+      "amount": 80
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "CHILAQUILES GOURMET CON CECINA",
+      "qty": 2,
+      "price": 190,
+      "amount": 380
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS ENCARCELADOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "TOAST CON HUEVO Y CHAMPIÑONES",
+      "qty": 1,
+      "price": 150,
+      "amount": 150
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "WAFFLES & TOCINO",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "COCTELES",
+      "qty": 35,
+      "price": 240,
+      "amount": 8400
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "COMIDA RANCHO NUEVO SIS",
+      "qty": 35,
+      "price": 300,
+      "amount": 10500
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN BUFFET",
+      "qty": 35,
+      "price": 220,
+      "amount": 7700
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN CENA",
+      "qty": 35,
+      "price": 600,
+      "amount": 21000
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN CENA NIÑOS",
+      "qty": 2,
+      "price": 240,
+      "amount": 480
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN COMIDA",
+      "qty": 35,
+      "price": 240,
+      "amount": 8400
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN COMIDA NIÑOS",
+      "qty": 2,
+      "price": 120,
+      "amount": 240
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN DESAYUNO A LA CARTA",
+      "qty": 35,
+      "price": 180,
+      "amount": 6300
+    },
+    {
+      "group": "EVENTOS",
+      "sku": "",
+      "name": "SIS AGEN DESAYUNO NIÑOS",
+      "qty": 2,
+      "price": 80,
+      "amount": 160
+    },
+    {
+      "group": "EXTRAS DE ALIMENTOS",
+      "sku": "",
+      "name": "EXTRA DE QUESO",
+      "qty": 1,
+      "price": 20,
+      "amount": 20
+    },
+    {
+      "group": "JUGOS",
+      "sku": "",
+      "name": "JUGO LUMILAL",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "PALOMA DE QUESO",
+      "qty": 2,
+      "price": 35,
+      "amount": 70
+    },
+    {
+      "group": "REFESCOS",
+      "sku": "",
+      "name": "COCA COLA ZERO",
+      "qty": 2,
+      "price": 50,
+      "amount": 100
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "ASADO COLETO",
+      "qty": 1,
+      "price": 240,
+      "amount": 240
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "MOLE CHIAPANECO",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "REGIONALES",
+      "sku": "",
+      "name": "PIPIAN ROJO",
+      "qty": 1,
+      "price": 190,
+      "amount": 190
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "CHEESE CAKE NEW YORK",
+      "qty": 1,
+      "price": 90,
+      "amount": 90
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "TARTA DE COCO CON DULCE DE LECHE",
+      "qty": 2,
+      "price": 65,
+      "amount": 130
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-12-02/SR_2025-12-02_T989_DESKTOP-319P9AG_f9524e/corte_caja_Turno_989_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-12-02/SR_2025-12-02_T989_DESKTOP-319P9AG_f9524e/productosvendidos_1_989.xls"
+  }
+}

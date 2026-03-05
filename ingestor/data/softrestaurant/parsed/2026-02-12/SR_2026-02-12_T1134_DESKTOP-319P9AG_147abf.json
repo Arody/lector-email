@@ -1,0 +1,72 @@
+{
+  "uniqueKey": "SR_2026-02-12_T1134_DESKTOP-319P9AG_147abf",
+  "email": {
+    "messageId": "<698ced91.050a0220.e43e9.259b@mx.google.com>",
+    "receivedAt": "2026-02-12T20:51:16.000Z"
+  },
+  "period": {
+    "from": "2026-02-12T13:27:52.000Z",
+    "to": "2026-02-12T20:50:30.000Z"
+  },
+  "totals": {
+    "subtotal": 711.2,
+    "discounts": 0,
+    "tax": 113.8,
+    "netSale": 711.2,
+    "grossSale": 825
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1134",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2026-02-12",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "TABLA DELICATESSEN",
+      "qty": 1,
+      "price": 280,
+      "amount": 280
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 1,
+      "price": 55,
+      "amount": 55
+    },
+    {
+      "group": "CERVEZAS",
+      "sku": "",
+      "name": "BOHEMIAS CLARA",
+      "qty": 1,
+      "price": 60,
+      "amount": 60
+    },
+    {
+      "group": "COCTELERIA",
+      "sku": "",
+      "name": "PIÑA COLADA",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "VINOS",
+      "sku": "",
+      "name": "COPA DE ALBALI",
+      "qty": 2,
+      "price": 135,
+      "amount": 270
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-12/SR_2026-02-12_T1134_DESKTOP-319P9AG_147abf/corte_caja_Turno_1134_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-12/SR_2026-02-12_T1134_DESKTOP-319P9AG_147abf/productosvendidos_1_1134.xls"
+  }
+}

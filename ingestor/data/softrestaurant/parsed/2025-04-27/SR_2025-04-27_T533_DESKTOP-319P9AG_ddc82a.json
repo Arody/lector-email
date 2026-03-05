@@ -1,0 +1,48 @@
+{
+  "uniqueKey": "SR_2025-04-27_T533_DESKTOP-319P9AG_ddc82a",
+  "email": {
+    "messageId": "<680d5457.050a0220.62fb8.d7af@mx.google.com>",
+    "receivedAt": "2025-04-27T13:08:04.000Z"
+  },
+  "period": {
+    "from": "2025-04-27T12:56:29.000Z",
+    "to": "2025-04-27T13:07:34.000Z"
+  },
+  "totals": {
+    "subtotal": 68.97,
+    "discounts": 0,
+    "tax": 11.03,
+    "netSale": 68.97,
+    "grossSale": 80
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "533",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-04-27",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "RENTA DE BAÑO",
+      "sku": "",
+      "name": "ENTRADA DE BAÑO",
+      "qty": 3,
+      "price": 10,
+      "amount": 30
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-27/SR_2025-04-27_T533_DESKTOP-319P9AG_ddc82a/corte_caja_Turno_533_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-27/SR_2025-04-27_T533_DESKTOP-319P9AG_ddc82a/productosvendidos_1_533.xls"
+  }
+}

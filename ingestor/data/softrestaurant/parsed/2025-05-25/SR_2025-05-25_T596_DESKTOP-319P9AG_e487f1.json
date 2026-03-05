@@ -1,0 +1,80 @@
+{
+  "uniqueKey": "SR_2025-05-25_T596_DESKTOP-319P9AG_e487f1",
+  "email": {
+    "messageId": "<683807f9.050a0220.3c1df.0ee6@mx.google.com>",
+    "receivedAt": "2025-05-29T07:09:13.000Z"
+  },
+  "period": {
+    "from": "2025-05-25T21:50:35.000Z",
+    "to": "2025-05-25T21:55:52.000Z"
+  },
+  "totals": {
+    "subtotal": 517.24,
+    "discounts": 27.59,
+    "tax": 78.35,
+    "netSale": 489.65,
+    "grossSale": 506
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "596",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-05-25",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "WAFFLES BELGA",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "EXTRA DE LECHE",
+      "qty": 2,
+      "price": 15,
+      "amount": 30
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "HORCHATA DE LA CASA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "JAMAICA CON FRESA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "ENCHILADAS SUIZAS",
+      "qty": 1,
+      "price": 128,
+      "amount": 128
+    },
+    {
+      "group": "DESAYUNOS",
+      "sku": "",
+      "name": "HUEVOS MOTULEÑOS",
+      "qty": 1,
+      "price": 160,
+      "amount": 160
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-05-25/SR_2025-05-25_T596_DESKTOP-319P9AG_e487f1/corte_caja_Turno_596_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-05-25/SR_2025-05-25_T596_DESKTOP-319P9AG_e487f1/productosvendidos_1_596.xls"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "uniqueKey": "SR_2025-04-25_T529_DESKTOP-319P9AG_db9596",
+  "email": {
+    "messageId": "<680b2081.050a0220.b0dcd.623f@mx.google.com>",
+    "receivedAt": "2025-04-25T21:58:58.000Z"
+  },
+  "period": {
+    "from": "2025-04-25T21:57:33.000Z",
+    "to": "2025-04-25T21:58:11.000Z"
+  },
+  "totals": {
+    "subtotal": 353.45,
+    "discounts": 0,
+    "tax": 56.55,
+    "netSale": 353.45,
+    "grossSale": 410
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "529",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-04-25",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CALDO TLALPEÑO",
+      "qty": 1,
+      "price": 120,
+      "amount": 120
+    },
+    {
+      "group": "BEBIDAS CALIENTES",
+      "sku": "",
+      "name": "CAFE AMERICANO GOURMET",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "BEBIDAS FRIAS",
+      "sku": "",
+      "name": "NARANJADA",
+      "qty": 1,
+      "price": 45,
+      "amount": 45
+    },
+    {
+      "group": "REPOSTERIA",
+      "sku": "",
+      "name": "MOSTACHON DE FRESAS",
+      "qty": 3,
+      "price": 65,
+      "amount": 195
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-25/SR_2025-04-25_T529_DESKTOP-319P9AG_db9596/corte_caja_Turno_529_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-25/SR_2025-04-25_T529_DESKTOP-319P9AG_db9596/productosvendidos_1_529.xls"
+  }
+}

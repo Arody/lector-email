@@ -1,0 +1,72 @@
+import { NextResponse } from 'next/server';
+import { promises as fs } from 'fs';
+import path from 'path';
+
+// Get the absolute path to the data folder from the ingestor
+const DATA_DIR = path.resolve(process.cwd(), '../ingestor/data/softrestaurant');
+const PARSED_DIR = path.join(DATA_DIR, 'parsed');
+
+export async function GET(request) {
+  try {
+    const { searchParams } = new URL(request.url);
+    const dateQuery = searchParams.get('date');
+
+    const reports = [];
+
+    // Helper to read directory safely
+    const safeReadDir = async (dirPath) => {
+        try {
+            return await fs.readdir(dirPath, { withFileTypes: true });
+        } catch (e) {
+            return [];
+        }
+    };
+
+    const rootEntries = await safeReadDir(PARSED_DIR);
+    
+    // Sort directories descending (newest dates first)
+    const dateDirs = rootEntries
+        .filter(dirent => dirent.isDirectory())
+        .map(dirent => dirent.name)
+        .sort()
+        .reverse();
+
+    for (const dateFolder of dateDirs) {
+        // Apply basic date filter if requested
+        if (dateQuery && dateFolder !== dateQuery) {
+            continue;
+        }
+
+        const dateFolderPath = path.join(PARSED_DIR, dateFolder);
+        const files = await safeReadDir(dateFolderPath);
+        
+        for (const file of files) {
+           if (file.isFile() && file.name.endsWith('.json')) {
+               const filePath = path.join(dateFolderPath, file.name);
+               try {
+                  const content = await fs.readFile(filePath, 'utf8');
+                  const parsed = JSON.parse(content);
+                  
+                  // For the list view, we don't need the FULL products list to save bandwidth.
+                  const summary = {
+                      uniqueKey: parsed.uniqueKey,
+                      meta: parsed.meta,
+                      businessDate: parsed.businessDate,
+                      period: parsed.period,
+                      totals: parsed.totals,
+                      email: parsed.email
+                  };
+                  reports.push(summary);
+               } catch (e) {
+                  console.error("Error reading JSON:", file.name, e);
+               }
+           }
+        }
+    }
+
+    return NextResponse.json({ success: true, count: reports.length, data: reports });
+  } catch (err) {
+    console.error('API Error:', err);
+    return NextResponse.json({ success: false, error: err.message }, { status: 500 });
+  }
+}

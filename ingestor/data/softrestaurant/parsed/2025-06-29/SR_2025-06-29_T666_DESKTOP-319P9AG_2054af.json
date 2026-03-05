@@ -1,0 +1,48 @@
+{
+  "uniqueKey": "SR_2025-06-29_T666_DESKTOP-319P9AG_2054af",
+  "email": {
+    "messageId": "<685f8f60.050a0220.139124.3ecf@mx.google.com>",
+    "receivedAt": "2025-06-29T13:59:05.000Z"
+  },
+  "period": {
+    "from": "2025-06-29T13:46:11.000Z",
+    "to": "2025-06-29T13:58:31.000Z"
+  },
+  "totals": {
+    "subtotal": 508.62,
+    "discounts": 0,
+    "tax": 81.38,
+    "netSale": 508.62,
+    "grossSale": 590
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "666",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2025-06-29",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "HUEVOS CHIAPANECOS",
+      "qty": 3,
+      "price": 160,
+      "amount": 480
+    },
+    {
+      "group": "MENU DEL DIA",
+      "sku": "",
+      "name": "CHILAQUILES DIVORCIADOS",
+      "qty": 1,
+      "price": 110,
+      "amount": 110
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-29/SR_2025-06-29_T666_DESKTOP-319P9AG_2054af/corte_caja_Turno_666_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-29/SR_2025-06-29_T666_DESKTOP-319P9AG_2054af/productosvendidos_1_666.xls"
+  }
+}

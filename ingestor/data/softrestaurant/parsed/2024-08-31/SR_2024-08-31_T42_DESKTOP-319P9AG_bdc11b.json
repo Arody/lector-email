@@ -1,0 +1,72 @@
+{
+  "uniqueKey": "SR_2024-08-31_T42_DESKTOP-319P9AG_bdc11b",
+  "email": {
+    "messageId": "<66d3260e.050a0220.2fb21c.5c20@mx.google.com>",
+    "receivedAt": "2024-08-31T14:17:50.000Z"
+  },
+  "period": {
+    "from": "2024-08-31T14:04:07.000Z",
+    "to": "2024-08-31T14:17:00.000Z"
+  },
+  "totals": {
+    "subtotal": 183.62,
+    "discounts": 0,
+    "tax": 29.38,
+    "netSale": 183.62,
+    "grossSale": 213
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES NO. 1 ESQ. CALLE DIEGO DE MAZARIEGOS,",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "42",
+    "cajero": ""
+  },
+  "payments": [],
+  "businessDate": "2024-08-31",
+  "productsSold": [
+    {
+      "group": "",
+      "sku": "",
+      "name": "CAPUCHINO",
+      "qty": 1,
+      "price": 50,
+      "amount": 50
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "BANDERILLA",
+      "qty": 1,
+      "price": 38,
+      "amount": 38
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CONCHA DE CHOCOLATE",
+      "qty": 1,
+      "price": 30,
+      "amount": 30
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "CONCHAS DE VAINILLA DE 50GR",
+      "qty": 1,
+      "price": 30,
+      "amount": 30
+    },
+    {
+      "group": "PANADERIA DULCE",
+      "sku": "",
+      "name": "MOÑO RELLENO",
+      "qty": 1,
+      "price": 65,
+      "amount": 65
+    }
+  ],
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-08-31/SR_2024-08-31_T42_DESKTOP-319P9AG_bdc11b/corte_caja_Turno_42_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-08-31/SR_2024-08-31_T42_DESKTOP-319P9AG_bdc11b/productosvendidos_1_42.xls"
+  }
+}
