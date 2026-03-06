@@ -12,8 +12,8 @@
     "subtotal": 2875.86,
     "discounts": 0,
     "tax": 460.14,
-    "netSale": 2875.86,
-    "grossSale": 908.5
+    "netSale": 2875.862,
+    "grossSale": 3336
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,186 +21,362 @@
     "turno": "219",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 6,
+    "comensales": 13,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 221.22,
+    "cuentaPromedio": 479.31
+  },
+  "servicios": {
+    "comedor": 2875.861002,
+    "domicilio": 0,
+    "rapido": 0.0002
+  },
+  "caja": {
+    "efectivoFinal": 2427.5,
+    "tarjetas": 908.5,
+    "propinasPagadas": 118.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -0.5
+  },
   "payments": [],
   "businessDate": "2024-11-26",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "NACHOS CON ARRACHERA",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "25/11/2024"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TABLA DELICATESSEN",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA MINERAL",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "NARANJADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "SODA ITALIANA BLUEBERRY",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE CON MALVADISCO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "TEA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "APEROL SPRITZ",
-      "qty": 2,
-      "price": 205,
-      "amount": 410
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "LA LLORONA",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MARGARITA CLASICA",
-      "qty": 2,
-      "price": 140,
-      "amount": 280
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MOJITO CLASICO",
-      "qty": 2,
-      "price": 140,
-      "amount": 280
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "MILANESA DE POLLO A LA NAPOLITANA",
-      "qty": 1,
-      "price": 290,
-      "amount": 290
-    },
-    {
-      "group": "MODIFICADORES DE BEBIDAS",
-      "sku": "",
-      "name": "TEA DE MANZANILLA",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 1,
-      "price": 36,
-      "amount": 36
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI AL VINO BLANCO & SALMON",
-      "qty": 1,
-      "price": 340,
-      "amount": 340
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA PAPPERONI",
-      "qty": 2,
-      "price": 170,
-      "amount": 340
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR MARPLATENCE",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE DE ZANAHORIA",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "COPA DE CLERICOT ROSADO",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29008,
+            "name": "NACHOS CON ARRACHERA",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 50,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 29009,
+            "name": "TABLA DELICATESSEN",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 50,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 470
+        }
+      },
+      {
+        "id": 6,
+        "name": "BEBIDAS",
+        "items": [
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 25,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 6006,
+            "name": "LIMONADA MINERAL",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 25,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 6002,
+            "name": "NARANJADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 25,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 6028,
+            "name": "SODA ITALIANA BLUEBERRY",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 25,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 195
+        }
+      },
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 20,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 3024,
+            "name": "CHOCOLATE CON MALVADISCO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 20,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 40,
+            "pctTotal": 7.41
+          },
+          {
+            "clave": 3006,
+            "name": "TEA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 20,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 320
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5009,
+            "name": "APEROL SPRITZ",
+            "qty": 2,
+            "price": 205,
+            "total": 410,
+            "pctGroup": 28.57,
+            "pctTotal": 7.41
+          },
+          {
+            "clave": 5020,
+            "name": "LA LLORONA",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 14.29,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 5003,
+            "name": "MARGARITA CLASICA",
+            "qty": 2,
+            "price": 140,
+            "total": 280,
+            "pctGroup": 28.57,
+            "pctTotal": 7.41
+          },
+          {
+            "clave": 5002,
+            "name": "MOJITO CLASICO",
+            "qty": 2,
+            "price": 140,
+            "total": 280,
+            "pctGroup": 28.57,
+            "pctTotal": 7.41
+          }
+        ],
+        "totals": {
+          "qty": 7,
+          "total": 1090
+        }
+      },
+      {
+        "id": 11,
+        "name": "LOS FUERTES",
+        "items": [
+          {
+            "clave": 11005,
+            "name": "MILANESA DE POLLO A LA NAPOLITANA",
+            "qty": 1,
+            "price": 290,
+            "total": 290,
+            "pctGroup": 100,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 290
+        }
+      },
+      {
+        "id": 19,
+        "name": "MODIFICADORES DE BEBIDAS",
+        "items": [
+          {
+            "clave": 19001,
+            "name": "TEA DE MANZANILLA",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 100,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 0
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 1,
+            "price": 36,
+            "total": 36,
+            "pctGroup": 100,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 36
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10008,
+            "name": "FETTUCCINI AL VINO BLANCO & SALMON",
+            "qty": 1,
+            "price": 340,
+            "total": 340,
+            "pctGroup": 100,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 340
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30003,
+            "name": "PIZZA PAPPERONI",
+            "qty": 2,
+            "price": 170,
+            "total": 340,
+            "pctGroup": 100,
+            "pctTotal": 7.41
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 340
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16023,
+            "name": "ALFAJOR MARPLATENCE",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 50,
+            "pctTotal": 3.7
+          },
+          {
+            "clave": 16007,
+            "name": "MINICAKE DE ZANAHORIA",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 115
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18019,
+            "name": "COPA DE CLERICOT ROSADO",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 100,
+            "pctTotal": 3.7
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 140
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 27,
+      "totalAmount": 3336,
+      "alimentos": {
+        "qty": 9,
+        "amount": 1591
+      },
+      "bebidas": {
+        "qty": 18,
+        "amount": 1745
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-26/SR_2024-11-26_T219_DESKTOP-319P9AG_ff665d/corte_caja_Turno_219_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-26/SR_2024-11-26_T219_DESKTOP-319P9AG_ff665d/productosvendidos_1_219.xls"

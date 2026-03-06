@@ -12,8 +12,8 @@
     "subtotal": 3867.25,
     "discounts": 0,
     "tax": 618.75,
-    "netSale": 3867.25,
-    "grossSale": 1406.1
+    "netSale": 3867.253,
+    "grossSale": 4486
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,234 +21,416 @@
     "turno": "1177",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 13,
+    "comensales": 21,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 184.15,
+    "cuentaPromedio": 297.48
+  },
+  "servicios": {
+    "comedor": 3867.251005,
+    "domicilio": 0,
+    "rapido": 0.0004
+  },
+  "caja": {
+    "efectivoFinal": 3079.9,
+    "tarjetas": 1406.1,
+    "propinasPagadas": 65.1,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0.1
+  },
   "payments": [],
   "businessDate": "2026-03-05",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 4,
-      "price": 55,
-      "amount": 220
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "46145"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE MOKA",
-      "qty": 1,
-      "price": 80,
-      "amount": 80
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "BOHEMIA OSCURA",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "XX AMBAR",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "CERVEZAS ARTESANALES SANCRIS",
-      "sku": "",
-      "name": "JAGUAR",
-      "qty": 3,
-      "price": 80,
-      "amount": 240
-    },
-    {
-      "group": "CERVEZAS ARTESANALES SANCRIS",
-      "sku": "",
-      "name": "TZOZIL PALER ALE",
-      "qty": 2,
-      "price": 80,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "BOWL DE FRUTA Y SUPERFOODS",
-      "qty": 1,
-      "price": 130,
-      "amount": 130
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRUTA DE TEMPORADA",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS A LA CAZUELA",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "TOAST CON HUEVO Y CHAMPIÑONES",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "LICORES",
-      "sku": "",
-      "name": "COPA DON JULIO REPOSADO",
-      "qty": 1,
-      "price": 170,
-      "amount": 170
-    },
-    {
-      "group": "LICORES",
-      "sku": "",
-      "name": "COPA FERNET BRANCA",
-      "qty": 1,
-      "price": 130,
-      "amount": 130
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "BRIOCHE KADMIEL",
-      "qty": 1,
-      "price": 159,
-      "amount": 159
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "CREMA DEL DIA",
-      "qty": 3,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "DESAYUNO CHIAPANECO",
-      "qty": 5,
-      "price": 139,
-      "amount": 695
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "FAJITAS DE RES A LA MEXICANA",
-      "qty": 3,
-      "price": 169,
-      "amount": 507
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "TACOS BAJA",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "TORTITAS DE ATUN CON PAPA",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "TOSTADAS DE POLLO",
-      "qty": 3,
-      "price": 119,
-      "amount": 357
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHA",
-      "qty": 1,
-      "price": 33,
-      "amount": 33
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PALOMA DE QUESO",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "AGUA CIEL MINERAL",
-      "qty": 2,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "AGUA CIEL MINERAL",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA ZERO",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "SOPA DE PAN",
-      "qty": 2,
-      "price": 150,
-      "amount": 300
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE COCO CON DULCE DE LECHE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 4,
+            "price": 55,
+            "total": 220,
+            "pctGroup": 80,
+            "pctTotal": 8.33
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 290
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 3030,
+            "name": "FRAPPE MOKA",
+            "qty": 1,
+            "price": 80,
+            "total": 80,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 80
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4008,
+            "name": "BOHEMIA OSCURA",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 66.67,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 4002,
+            "name": "XX AMBAR",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 175
+        }
+      },
+      {
+        "id": 28,
+        "name": "CERVEZAS ARTESANALES SANCRIS",
+        "items": [
+          {
+            "clave": 28004,
+            "name": "JAGUAR",
+            "qty": 3,
+            "price": 80,
+            "total": 240,
+            "pctGroup": 60,
+            "pctTotal": 6.25
+          },
+          {
+            "clave": 28002,
+            "name": "TZOZIL PALER ALE",
+            "qty": 2,
+            "price": 80,
+            "total": 160,
+            "pctGroup": 40,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 400
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7002,
+            "name": "BOWL DE FRUTA Y SUPERFOODS",
+            "qty": 1,
+            "price": 130,
+            "total": 130,
+            "pctGroup": 25,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7001,
+            "name": "FRUTA DE TEMPORADA",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 25,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7020,
+            "name": "HUEVOS A LA CAZUELA",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 25,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7014,
+            "name": "TOAST CON HUEVO Y CHAMPIÑONES",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 25,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 525
+        }
+      },
+      {
+        "id": 1,
+        "name": "LICORES",
+        "items": [
+          {
+            "clave": 1022,
+            "name": "COPA DON JULIO REPOSADO",
+            "qty": 1,
+            "price": 170,
+            "total": 170,
+            "pctGroup": 50,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 1067,
+            "name": "COPA FERNET BRANCA",
+            "qty": 1,
+            "price": 130,
+            "total": 130,
+            "pctGroup": 50,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 300
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49052,
+            "name": "BRIOCHE KADMIEL",
+            "qty": 1,
+            "price": 159,
+            "total": 159,
+            "pctGroup": 5.88,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 49069,
+            "name": "CREMA DEL DIA",
+            "qty": 3,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 17.65,
+            "pctTotal": 6.25
+          },
+          {
+            "clave": 49051,
+            "name": "DESAYUNO CHIAPANECO",
+            "qty": 5,
+            "price": 139,
+            "total": 695,
+            "pctGroup": 29.41,
+            "pctTotal": 10.42
+          },
+          {
+            "clave": 49055,
+            "name": "FAJITAS DE RES A LA MEXICANA",
+            "qty": 3,
+            "price": 169,
+            "total": 507,
+            "pctGroup": 17.65,
+            "pctTotal": 6.25
+          },
+          {
+            "clave": 49067,
+            "name": "TACOS BAJA",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 5.88,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 49066,
+            "name": "TORTITAS DE ATUN CON PAPA",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 5.88,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 49053,
+            "name": "TOSTADAS DE POLLO",
+            "qty": 3,
+            "price": 119,
+            "total": 357,
+            "pctGroup": 17.65,
+            "pctTotal": 6.25
+          }
+        ],
+        "totals": {
+          "qty": 17,
+          "total": 2038
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 41035,
+            "name": "CONCHA",
+            "qty": 1,
+            "price": 33,
+            "total": 33,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 14007,
+            "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 14040,
+            "name": "PALOMA DE QUESO",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 143
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2012,
+            "name": "AGUA CIEL MINERAL",
+            "qty": 2,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 40,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 2012,
+            "name": "AGUA CIEL MINERAL",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 2002,
+            "name": "COCA COLA ZERO",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 40,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 170
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31002,
+            "name": "SOPA DE PAN",
+            "qty": 2,
+            "price": 150,
+            "total": 300,
+            "pctGroup": 100,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 300
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16039,
+            "name": "TARTA DE COCO CON DULCE DE LECHE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 65
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 48,
+      "totalAmount": 4486,
+      "alimentos": {
+        "qty": 27,
+        "amount": 3071
+      },
+      "bebidas": {
+        "qty": 21,
+        "amount": 1415
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-05/SR_2026-03-05_T1177_DESKTOP-319P9AG_0678bd/corte_caja_Turno_1177_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-05/SR_2026-03-05_T1177_DESKTOP-319P9AG_0678bd/productosvendidos_1_1177.xls"

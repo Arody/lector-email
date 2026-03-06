@@ -12,8 +12,8 @@
     "subtotal": 2396.54,
     "discounts": 0,
     "tax": 383.46,
-    "netSale": 2396.54,
-    "grossSale": 888
+    "netSale": 2396.542,
+    "grossSale": 2780
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,138 +21,258 @@
     "turno": "1080",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 8,
+    "comensales": 13,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 184.35,
+    "cuentaPromedio": 299.57
+  },
+  "servicios": {
+    "comedor": 2310.3496,
+    "domicilio": 0,
+    "rapido": 86.203
+  },
+  "caja": {
+    "efectivoFinal": 1892,
+    "tarjetas": 888,
+    "propinasPagadas": 108,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2026-01-16",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 9,
-      "price": 55,
-      "amount": 495
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "16/01/2026"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TÉ",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE DE OREO",
-      "qty": 1,
-      "price": 80,
-      "amount": 80
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES GOURMET CON POLLO",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRITATA KADMIEL",
-      "qty": 2,
-      "price": 150,
-      "amount": 300
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS ENCARCELADOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES & TOCINO",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "JUGO LUMILAL",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "REBANADA DE ROSCA ENVINADA",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE FRUTOS DEL BOSQUE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 9,
+            "price": 55,
+            "total": 495,
+            "pctGroup": 75,
+            "pctTotal": 31.03
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 8.33,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 8.33,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 3006,
+            "name": "TÉ",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 8.33,
+            "pctTotal": 3.45
+          }
+        ],
+        "totals": {
+          "qty": 12,
+          "total": 680
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 47032,
+            "name": "FRAPPE DE OREO",
+            "qty": 1,
+            "price": 80,
+            "total": 80,
+            "pctGroup": 100,
+            "pctTotal": 3.45
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 80
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7012,
+            "name": "CHILAQUILES GOURMET CON POLLO",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 9.09,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 9.09,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 7009,
+            "name": "FRITATA KADMIEL",
+            "qty": 2,
+            "price": 150,
+            "total": 300,
+            "pctGroup": 18.18,
+            "pctTotal": 6.9
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 18.18,
+            "pctTotal": 6.9
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 9.09,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 18.18,
+            "pctTotal": 6.9
+          },
+          {
+            "clave": 7005,
+            "name": "WAFFLES & TOCINO",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 18.18,
+            "pctTotal": 6.9
+          }
+        ],
+        "totals": {
+          "qty": 11,
+          "total": 1760
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6023,
+            "name": "JUGO LUMILAL",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 100,
+            "pctTotal": 6.9
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 120
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14122,
+            "name": "REBANADA DE ROSCA ENVINADA",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 50,
+            "pctTotal": 3.45
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 50,
+            "pctTotal": 3.45
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 80
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16003,
+            "name": "TARTA DE FRUTOS DEL BOSQUE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 3.45
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 29,
+      "totalAmount": 2780,
+      "alimentos": {
+        "qty": 14,
+        "amount": 1900
+      },
+      "bebidas": {
+        "qty": 15,
+        "amount": 880
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-16/SR_2026-01-16_T1080_DESKTOP-319P9AG_316fb0/corte_caja_Turno_1080_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-16/SR_2026-01-16_T1080_DESKTOP-319P9AG_316fb0/productosvendidos_1_1080.xls"

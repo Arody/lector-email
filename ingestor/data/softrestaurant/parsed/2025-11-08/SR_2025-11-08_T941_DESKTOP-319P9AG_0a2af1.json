@@ -13,7 +13,7 @@
     "discounts": 0,
     "tax": 828.42,
     "netSale": 5177.58,
-    "grossSale": 2865.5
+    "grossSale": 6006
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,314 +21,506 @@
     "turno": "941",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 16,
+    "comensales": 40,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 129.44,
+    "cuentaPromedio": 323.6
+  },
+  "servicios": {
+    "comedor": 5177.581008,
+    "domicilio": 0,
+    "rapido": 0.0004
+  },
+  "caja": {
+    "efectivoFinal": 3140.5,
+    "tarjetas": 2865.5,
+    "propinasPagadas": 276.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0.5
+  },
   "payments": [],
   "businessDate": "2025-11-08",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 8,
-      "price": 50,
-      "amount": 400
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45880"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE CON LECHE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 3,
-      "price": 70,
-      "amount": 210
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 3,
-      "price": 60,
-      "amount": 180
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 4,
-      "price": 70,
-      "amount": 280
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "ESPRESSO CORTADO",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 3,
-      "price": 60,
-      "amount": 180
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA DE FRESA NATURAL",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "NARANJADA MINERAL",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "INDIO",
-      "qty": 3,
-      "price": 55,
-      "amount": 165
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MOJITO CLASICO",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "BOWL DE FRUTA Y SUPERFOODS",
-      "qty": 1,
-      "price": 130,
-      "amount": 130
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CROISSANT CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRENCH TOAST",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRUTA DE TEMPORADA",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS BENEDICTINOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS ENCARCELADOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "TOAST CON HUEVO Y CHAMPIÑONES",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES & TOCINO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES BELGA CON FRUTA Y MIEL",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "JUGO LUMILAL",
-      "qty": 3,
-      "price": 60,
-      "amount": 180
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO JUGO DE NARANJA",
-      "qty": 3,
-      "price": 60,
-      "amount": 180
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "CHILAQUILES DIVORCIADOS CON POLLO",
-      "qty": 3,
-      "price": 129,
-      "amount": 387
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "COSTILLA A LA BBQ",
-      "qty": 1,
-      "price": 135,
-      "amount": 135
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "EMPANADAS DE  PLÁTANO",
-      "qty": 1,
-      "price": 99,
-      "amount": 99
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "HUEVOS CON FLOR DE CALABAZA",
-      "qty": 1,
-      "price": 110,
-      "amount": 110
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 3,
-      "price": 40,
-      "amount": 120
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT ALMENDRA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "MANTECADA DE NUEZ",
-      "qty": 2,
-      "price": 35,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PALOMA DE QUESO",
-      "qty": 2,
-      "price": 35,
-      "amount": 70
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA CUATRO QUESOS",
-      "qty": 1,
-      "price": 220,
-      "amount": 220
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA HAWAIANA",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA PAPPERONI",
-      "qty": 1,
-      "price": 170,
-      "amount": 170
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 8,
+            "price": 50,
+            "total": 400,
+            "pctGroup": 32,
+            "pctTotal": 11.43
+          },
+          {
+            "clave": 46029,
+            "name": "CAFE CON LECHE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 4,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 3,
+            "price": 70,
+            "total": 210,
+            "pctGroup": 12,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 3,
+            "price": 60,
+            "total": 180,
+            "pctGroup": 12,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 4,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 4,
+            "price": 70,
+            "total": 280,
+            "pctGroup": 16,
+            "pctTotal": 5.71
+          },
+          {
+            "clave": 3041,
+            "name": "ESPRESSO CORTADO",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 8,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 3,
+            "price": 60,
+            "total": 180,
+            "pctGroup": 12,
+            "pctTotal": 4.29
+          }
+        ],
+        "totals": {
+          "qty": 25,
+          "total": 1500
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6018,
+            "name": "LIMONADA DE FRESA NATURAL",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 6007,
+            "name": "NARANJADA MINERAL",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 50,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 95
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4005,
+            "name": "INDIO",
+            "qty": 3,
+            "price": 55,
+            "total": 165,
+            "pctGroup": 100,
+            "pctTotal": 4.29
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 165
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5002,
+            "name": "MOJITO CLASICO",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 100,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 140
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7002,
+            "name": "BOWL DE FRUTA Y SUPERFOODS",
+            "qty": 1,
+            "price": 130,
+            "total": 130,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7018,
+            "name": "CROISSANT CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7015,
+            "name": "FRENCH TOAST",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7001,
+            "name": "FRUTA DE TEMPORADA",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7022,
+            "name": "HUEVOS BENEDICTINOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 15.38,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 23.08,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7014,
+            "name": "TOAST CON HUEVO Y CHAMPIÑONES",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7005,
+            "name": "WAFFLES & TOCINO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 7003,
+            "name": "WAFFLES BELGA CON FRUTA Y MIEL",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 7.69,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 13,
+          "total": 1975
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6023,
+            "name": "JUGO LUMILAL",
+            "qty": 3,
+            "price": 60,
+            "total": 180,
+            "pctGroup": 50,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 3,
+            "price": 60,
+            "total": 180,
+            "pctGroup": 50,
+            "pctTotal": 4.29
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 360
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49048,
+            "name": "CHILAQUILES DIVORCIADOS CON POLLO",
+            "qty": 3,
+            "price": 129,
+            "total": 387,
+            "pctGroup": 50,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 49044,
+            "name": "COSTILLA A LA BBQ",
+            "qty": 1,
+            "price": 135,
+            "total": 135,
+            "pctGroup": 16.67,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 49046,
+            "name": "EMPANADAS DE  PLÁTANO",
+            "qty": 1,
+            "price": 99,
+            "total": 99,
+            "pctGroup": 16.67,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 49047,
+            "name": "HUEVOS CON FLOR DE CALABAZA",
+            "qty": 1,
+            "price": 110,
+            "total": 110,
+            "pctGroup": 16.67,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 731
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 3,
+            "price": 40,
+            "total": 120,
+            "pctGroup": 33.33,
+            "pctTotal": 4.29
+          },
+          {
+            "clave": 14003,
+            "name": "CROISSANT ALMENDRA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 11.11,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 14007,
+            "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 11.11,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 14030,
+            "name": "MANTECADA DE NUEZ",
+            "qty": 2,
+            "price": 35,
+            "total": 70,
+            "pctGroup": 22.22,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 14040,
+            "name": "PALOMA DE QUESO",
+            "qty": 2,
+            "price": 35,
+            "total": 70,
+            "pctGroup": 22.22,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 380
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30005,
+            "name": "PIZZA CUATRO QUESOS",
+            "qty": 1,
+            "price": 220,
+            "total": 220,
+            "pctGroup": 33.33,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 30006,
+            "name": "PIZZA HAWAIANA",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 33.33,
+            "pctTotal": 1.43
+          },
+          {
+            "clave": 30003,
+            "name": "PIZZA PAPPERONI",
+            "qty": 1,
+            "price": 170,
+            "total": 170,
+            "pctGroup": 33.33,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 570
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2001,
+            "name": "COCA COLA",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 100,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 50
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 100,
+            "pctTotal": 1.43
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 40
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 70,
+      "totalAmount": 6006,
+      "alimentos": {
+        "qty": 32,
+        "amount": 3696
+      },
+      "bebidas": {
+        "qty": 38,
+        "amount": 2310
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-11-08/SR_2025-11-08_T941_DESKTOP-319P9AG_0a2af1/corte_caja_Turno_941_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-11-08/SR_2025-11-08_T941_DESKTOP-319P9AG_0a2af1/productosvendidos_1_941.xls"

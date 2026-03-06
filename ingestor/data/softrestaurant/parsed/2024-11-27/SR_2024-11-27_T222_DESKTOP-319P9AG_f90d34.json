@@ -12,8 +12,8 @@
     "subtotal": 719.83,
     "discounts": 27.59,
     "tax": 110.76,
-    "netSale": 692.24,
-    "grossSale": 313
+    "netSale": 692.241,
+    "grossSale": 803
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,82 +21,185 @@
     "turno": "222",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 5,
+    "comensales": 6,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 115.37,
+    "cuentaPromedio": 138.45
+  },
+  "servicios": {
+    "comedor": 581.908,
+    "domicilio": 0,
+    "rapido": 137.9319
+  },
+  "caja": {
+    "efectivoFinal": 490,
+    "tarjetas": 313,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2024-11-27",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "27/11/2024"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENFRIJOLADAS KADMIEL",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "TACO DE DULCE DE LECHE",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "PANADERIA SALADA",
-      "sku": "",
-      "name": "BAGUETTE FRANCESA",
-      "qty": 4,
-      "price": 32,
-      "amount": 128
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE FRUTOS DEL BOSQUE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
+    "groups": [
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 16.67,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 33.33,
+            "pctTotal": 15.38
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 16.67,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 400
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7008,
+            "name": "ENFRIJOLADAS KADMIEL",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 180
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14041,
+            "name": "TACO DE DULCE DE LECHE",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 35
+        }
+      },
+      {
+        "id": 15,
+        "name": "PANADERIA SALADA",
+        "items": [
+          {
+            "clave": 15001,
+            "name": "BAGUETTE FRANCESA",
+            "qty": 4,
+            "price": 32,
+            "total": 128,
+            "pctGroup": 100,
+            "pctTotal": 30.77
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 128
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16003,
+            "name": "TARTA DE FRUTOS DEL BOSQUE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 13,
+      "totalAmount": 803,
+      "alimentos": {
+        "qty": 7,
+        "amount": 403
+      },
+      "bebidas": {
+        "qty": 6,
+        "amount": 400
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-27/SR_2024-11-27_T222_DESKTOP-319P9AG_f90d34/corte_caja_Turno_222_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-11-27/SR_2024-11-27_T222_DESKTOP-319P9AG_f90d34/productosvendidos_1_222.xls"

@@ -12,8 +12,8 @@
     "subtotal": 4564.66,
     "discounts": 238.37,
     "tax": 692.21,
-    "netSale": 4326.29,
-    "grossSale": 2238.5
+    "netSale": 4326.292,
+    "grossSale": 5018.5
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,298 +21,508 @@
     "turno": "368",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 14,
+    "comensales": 22,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 196.65499,
+    "cuentaPromedio": 309.02
+  },
+  "servicios": {
+    "comedor": 4261.2193,
+    "domicilio": 0,
+    "rapido": 303.456
+  },
+  "caja": {
+    "efectivoFinal": 2280.5,
+    "tarjetas": 2238.50301,
+    "propinasPagadas": 203.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -3.5
+  },
   "payments": [],
   "businessDate": "2025-02-07",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "PASTEL CORTESIA",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45840"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TABLA DELICATESSEN",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CAMARÓN",
-      "qty": 1,
-      "price": 170,
-      "amount": 170
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CECINA",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE POLLO",
-      "qty": 1,
-      "price": 96,
-      "amount": 96
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "AGUA DE MARACUYA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "JAMAICA CON FRESA",
-      "qty": 1,
-      "price": 31.5,
-      "amount": 31.5
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "NARANJADA MINERAL",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 4,
-      "price": 70,
-      "amount": 280
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "TEA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "CERVEZAS ARTESANALES SANCRIS",
-      "sku": "",
-      "name": "TZOZIL AMBAR",
-      "qty": 1,
-      "price": 80,
-      "amount": 80
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON CECINA",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON POLLO",
-      "qty": 4,
-      "price": 180,
-      "amount": 720
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES GOURMET",
-      "qty": 1,
-      "price": 112,
-      "amount": 112
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CROISSANT CON HUEVO",
-      "qty": 1,
-      "price": 128,
-      "amount": 128
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS BENEDICTINOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 1,
-      "price": 128,
-      "amount": 128
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "TOAST DE SALMON",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES BELGA CON FRUTA Y MIEL",
-      "qty": 1,
-      "price": 128,
-      "amount": 128
-    },
-    {
-      "group": "EXCLUSIVO HUESPEDES STA CLARA",
-      "sku": "",
-      "name": "DESAYUNO AMERICANO",
-      "qty": 4,
-      "price": 140,
-      "amount": 560
-    },
-    {
-      "group": "FEBRERO Y SAN VALENTIN",
-      "sku": "",
-      "name": "CAJA ALFAJORES 3P",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "FRAPPES",
-      "sku": "",
-      "name": "FRAPPE MOKA",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "INFANTIL",
-      "sku": "",
-      "name": "HAMBURGUESA MINI CON PAPAS",
-      "qty": 2,
-      "price": 128,
-      "amount": 256
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO JUGO DE NARANJA",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO JUGO DE NARANJA",
-      "qty": 2,
-      "price": 42,
-      "amount": 84
-    },
-    {
-      "group": "MODIFICADORES DE BEBIDAS",
-      "sku": "",
-      "name": "TEA DE HIEBABUENA",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "BRIOCHE DE COCO Y PIÑA",
-      "qty": 1,
-      "price": 42,
-      "amount": 42
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 1,
-      "price": 38,
-      "amount": 38
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "PLATAFORMAS DIGITALES",
-      "sku": "",
-      "name": "TACOS DE CECINA",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 12014,
+            "name": "PASTEL CORTESIA",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 29009,
+            "name": "TABLA DELICATESSEN",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 29012,
+            "name": "TACOS DE CAMARÓN",
+            "qty": 1,
+            "price": 170,
+            "total": 170,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 29011,
+            "name": "TACOS DE CECINA",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 29001,
+            "name": "TACOS DE POLLO",
+            "qty": 1,
+            "price": 96,
+            "total": 96,
+            "pctGroup": 20,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 686
+        }
+      },
+      {
+        "id": 6,
+        "name": "BEBIDAS",
+        "items": [
+          {
+            "clave": 6020,
+            "name": "AGUA DE MARACUYA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 6021,
+            "name": "JAMAICA CON FRESA",
+            "qty": 1,
+            "price": 31.5,
+            "total": 31.5,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 6007,
+            "name": "NARANJADA MINERAL",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 126.5
+        }
+      },
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 4,
+            "price": 70,
+            "total": 280,
+            "pctGroup": 40,
+            "pctTotal": 8.33
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 3006,
+            "name": "TEA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 10,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 10,
+          "total": 610
+        }
+      },
+      {
+        "id": 28,
+        "name": "CERVEZAS ARTESANALES SANCRIS",
+        "items": [
+          {
+            "clave": 28001,
+            "name": "TZOZIL AMBAR",
+            "qty": 1,
+            "price": 80,
+            "total": 80,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 80
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7013,
+            "name": "CHILAQUILES CON CECINA",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7016,
+            "name": "CHILAQUILES CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7012,
+            "name": "CHILAQUILES CON POLLO",
+            "qty": 4,
+            "price": 180,
+            "total": 720,
+            "pctGroup": 33.33,
+            "pctTotal": 8.33
+          },
+          {
+            "clave": 7011,
+            "name": "CHILAQUILES GOURMET",
+            "qty": 1,
+            "price": 112,
+            "total": 112,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7018,
+            "name": "CROISSANT CON HUEVO",
+            "qty": 1,
+            "price": 128,
+            "total": 128,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7022,
+            "name": "HUEVOS BENEDICTINOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 1,
+            "price": 128,
+            "total": 128,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7006,
+            "name": "TOAST DE SALMON",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 7003,
+            "name": "WAFFLES BELGA CON FRUTA Y MIEL",
+            "qty": 1,
+            "price": 128,
+            "total": 128,
+            "pctGroup": 8.33,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 12,
+          "total": 1906
+        }
+      },
+      {
+        "id": 34,
+        "name": "EXCLUSIVO HUESPEDES STA CLARA",
+        "items": [
+          {
+            "clave": 34006,
+            "name": "DESAYUNO AMERICANO",
+            "qty": 4,
+            "price": 140,
+            "total": 560,
+            "pctGroup": 100,
+            "pctTotal": 8.33
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 560
+        }
+      },
+      {
+        "id": 42,
+        "name": "FEBRERO Y SAN VALENTIN",
+        "items": [
+          {
+            "clave": 42008,
+            "name": "CAJA ALFAJORES 3P",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 27,
+        "name": "FRAPPES",
+        "items": [
+          {
+            "clave": 3030,
+            "name": "FRAPPE MOKA",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 100,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 150
+        }
+      },
+      {
+        "id": 32,
+        "name": "INFANTIL",
+        "items": [
+          {
+            "clave": 32003,
+            "name": "HAMBURGUESA MINI CON PAPAS",
+            "qty": 2,
+            "price": 128,
+            "total": 256,
+            "pctGroup": 100,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 256
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 2,
+            "price": 42,
+            "total": 84,
+            "pctGroup": 66.67,
+            "pctTotal": 4.17
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 144
+        }
+      },
+      {
+        "id": 19,
+        "name": "MODIFICADORES DE BEBIDAS",
+        "items": [
+          {
+            "clave": 19004,
+            "name": "TEA DE HIEBABUENA",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 0
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14020,
+            "name": "BRIOCHE DE COCO Y PIÑA",
+            "qty": 1,
+            "price": 42,
+            "total": 42,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 1,
+            "price": 38,
+            "total": 38,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          },
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 33.33,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 150
+        }
+      },
+      {
+        "id": 41,
+        "name": "PLATAFORMAS DIGITALES",
+        "items": [
+          {
+            "clave": 41024,
+            "name": "TACOS DE CECINA",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 100,
+            "pctTotal": 2.08
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 190
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 48,
+      "totalAmount": 5018.5,
+      "alimentos": {
+        "qty": 26,
+        "amount": 3558
+      },
+      "bebidas": {
+        "qty": 20,
+        "amount": 1110.5
+      },
+      "otros": {
+        "qty": 2,
+        "amount": 350
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-02-07/SR_2025-02-07_T368_DESKTOP-319P9AG_dea1b4/corte_caja_Turno_368_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-02-07/SR_2025-02-07_T368_DESKTOP-319P9AG_dea1b4/productosvendidos_1_368.xls"

@@ -12,8 +12,8 @@
     "subtotal": 3550.86,
     "discounts": 0,
     "tax": 568.14,
-    "netSale": 3550.86,
-    "grossSale": 1355.3
+    "netSale": 3550.863,
+    "grossSale": 4119
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,210 +21,359 @@
     "turno": "903",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 10,
+    "comensales": 23,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 154.39,
+    "cuentaPromedio": 355.09
+  },
+  "servicios": {
+    "comedor": 3550.861007,
+    "domicilio": 0,
+    "rapido": 0.0003
+  },
+  "caja": {
+    "efectivoFinal": 3763.7,
+    "tarjetas": 1355.3,
+    "propinasPagadas": 65.3,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-10-21",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 3,
-      "price": 50,
-      "amount": 150
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "21/10/2025"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 7,
-      "price": 70,
-      "amount": 490
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO BAYLES",
-      "qty": 2,
-      "price": 85,
-      "amount": 170
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 3,
-      "price": 75,
-      "amount": 225
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 3,
-      "price": 65,
-      "amount": 195
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "EXPRESSO",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TÉ",
-      "qty": 2,
-      "price": 45,
-      "amount": 90
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS BENEDICTINOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS ENCARCELADOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES BELGA CON FRUTA Y MIEL",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO JUGO DE NARANJA",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "XUCH",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "SOPES DE POLLO Y CHICHARRON",
-      "qty": 3,
-      "price": 139,
-      "amount": 417
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHA",
-      "qty": 1,
-      "price": 33,
-      "amount": 33
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT ALMENDRA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PRODUCTOS REGIONALES",
-      "sku": "",
-      "name": "BARRA DE CHOCOLATE 20G",
-      "qty": 1,
-      "price": 25,
-      "amount": 25
-    },
-    {
-      "group": "PROMOCIONES",
-      "sku": "",
-      "name": "CERVEZA ARTESANAL+NUCÚ",
-      "qty": 1,
-      "price": 149,
-      "amount": 149
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MACARRON CHOCOLATE",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE COCO CON DULCE DE LECHE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 3,
+            "price": 50,
+            "total": 150,
+            "pctGroup": 12.5,
+            "pctTotal": 6.38
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 7,
+            "price": 70,
+            "total": 490,
+            "pctGroup": 29.17,
+            "pctTotal": 14.89
+          },
+          {
+            "clave": 3034,
+            "name": "CAPUCCINO BAYLES",
+            "qty": 2,
+            "price": 85,
+            "total": 170,
+            "pctGroup": 8.33,
+            "pctTotal": 4.26
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 3,
+            "price": 75,
+            "total": 225,
+            "pctGroup": 12.5,
+            "pctTotal": 6.38
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 3,
+            "price": 65,
+            "total": 195,
+            "pctGroup": 12.5,
+            "pctTotal": 6.38
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 4.17,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 3004,
+            "name": "EXPRESSO",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 8.33,
+            "pctTotal": 4.26
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 4.17,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 3006,
+            "name": "TÉ",
+            "qty": 2,
+            "price": 45,
+            "total": 90,
+            "pctGroup": 8.33,
+            "pctTotal": 4.26
+          }
+        ],
+        "totals": {
+          "qty": 24,
+          "total": 1555
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7022,
+            "name": "HUEVOS BENEDICTINOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 10,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 30,
+            "pctTotal": 6.38
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 20,
+            "pctTotal": 4.26
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 30,
+            "pctTotal": 6.38
+          },
+          {
+            "clave": 7003,
+            "name": "WAFFLES BELGA CON FRUTA Y MIEL",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 10,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 10,
+          "total": 1600
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 26002,
+            "name": "XUCH",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 120
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49049,
+            "name": "SOPES DE POLLO Y CHICHARRON",
+            "qty": 3,
+            "price": 139,
+            "total": 417,
+            "pctGroup": 100,
+            "pctTotal": 6.38
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 417
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 25,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 41035,
+            "name": "CONCHA",
+            "qty": 1,
+            "price": 33,
+            "total": 33,
+            "pctGroup": 25,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 14003,
+            "name": "CROISSANT ALMENDRA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 25,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 25,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 158
+        }
+      },
+      {
+        "id": 17,
+        "name": "PRODUCTOS REGIONALES",
+        "items": [
+          {
+            "clave": 17023,
+            "name": "BARRA DE CHOCOLATE 20G",
+            "qty": 1,
+            "price": 25,
+            "total": 25,
+            "pctGroup": 100,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 25
+        }
+      },
+      {
+        "id": 20,
+        "name": "PROMOCIONES",
+        "items": [
+          {
+            "clave": 20024,
+            "name": "CERVEZA ARTESANAL+NUCÚ",
+            "qty": 1,
+            "price": 149,
+            "total": 149,
+            "pctGroup": 100,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 149
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16016,
+            "name": "MACARRON CHOCOLATE",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 50,
+            "pctTotal": 2.13
+          },
+          {
+            "clave": 16039,
+            "name": "TARTA DE COCO CON DULCE DE LECHE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 50,
+            "pctTotal": 2.13
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 95
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 47,
+      "totalAmount": 4119,
+      "alimentos": {
+        "qty": 20,
+        "amount": 2295
+      },
+      "bebidas": {
+        "qty": 27,
+        "amount": 1824
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-10-21/SR_2025-10-21_T903_DESKTOP-319P9AG_be0461/corte_caja_Turno_903_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-10-21/SR_2025-10-21_T903_DESKTOP-319P9AG_be0461/productosvendidos_1_903.xls"

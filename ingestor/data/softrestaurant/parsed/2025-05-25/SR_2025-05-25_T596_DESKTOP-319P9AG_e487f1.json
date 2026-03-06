@@ -12,8 +12,8 @@
     "subtotal": 517.24,
     "discounts": 27.59,
     "tax": 78.35,
-    "netSale": 489.65,
-    "grossSale": 506
+    "netSale": 489.651,
+    "grossSale": 568
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,58 +21,148 @@
     "turno": "596",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 2,
+    "comensales": 3,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 163.22128,
+    "cuentaPromedio": 244.83
+  },
+  "servicios": {
+    "comedor": 517.241002,
+    "domicilio": 0,
+    "rapido": 0.0001
+  },
+  "caja": {
+    "efectivoFinal": 0,
+    "tarjetas": 506,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-05-25",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "WAFFLES BELGA",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "29/05/2025"
     },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "EXTRA DE LECHE",
-      "qty": 2,
-      "price": 15,
-      "amount": 30
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "HORCHATA DE LA CASA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "JAMAICA CON FRESA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 1,
-      "price": 128,
-      "amount": 128
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29003,
+            "name": "WAFFLES BELGA",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 14.29
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 463043,
+            "name": "EXTRA DE LECHE",
+            "qty": 2,
+            "price": 15,
+            "total": 30,
+            "pctGroup": 100,
+            "pctTotal": 28.57
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 30
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6026,
+            "name": "HORCHATA DE LA CASA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 14.29
+          },
+          {
+            "clave": 6021,
+            "name": "JAMAICA CON FRESA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 14.29
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 90
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 1,
+            "price": 128,
+            "total": 128,
+            "pctGroup": 50,
+            "pctTotal": 14.29
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 50,
+            "pctTotal": 14.29
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 288
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 7,
+      "totalAmount": 568,
+      "alimentos": {
+        "qty": 3,
+        "amount": 448
+      },
+      "bebidas": {
+        "qty": 4,
+        "amount": 120
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-05-25/SR_2025-05-25_T596_DESKTOP-319P9AG_e487f1/corte_caja_Turno_596_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-05-25/SR_2025-05-25_T596_DESKTOP-319P9AG_e487f1/productosvendidos_1_596.xls"

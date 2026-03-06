@@ -80,13 +80,34 @@ class PdfParserService {
       period: { from: null, to: null },
       totals: { subtotal: 0, discounts: 0, tax: 0, netSale: 0, grossSale: 0 },
       meta: { sucursal: '', caja: '', turno: '', cajero: '' },
+      metrics: { cuentas: 0, comensales: 0, cuentasCanceladas: 0, ticketPromedio: 0, cuentaPromedio: 0 },
+      servicios: { comedor: 0, domicilio: 0, rapido: 0 },
+      caja: {
+        efectivoFinal: 0,
+        tarjetas: 0,
+        propinasPagadas: 0,
+        declaracionTotal: 0,
+        faltante: 0,
+        sobrante: 0
+      },
       payments: []
     };
 
     // Helper functions for parsing money
     const parseMoney = (str) => {
       if (!str) return 0;
-      return parseFloat(str.replace(/[\$,]/g, '')) || 0;
+      let cleanStr = str.replace(/[^\d.,-]/g, '').trim();
+      if (!cleanStr) return 0;
+      const lastComma = cleanStr.lastIndexOf(',');
+      const lastDot = cleanStr.lastIndexOf('.');
+      if (lastComma > lastDot) cleanStr = cleanStr.replace(/\./g, '').replace(',', '.');
+      else cleanStr = cleanStr.replace(/,/g, '');
+      return parseFloat(cleanStr) || 0;
+    };
+
+    const parseNumber = (str) => {
+      if (!str) return 0;
+      return parseInt(str.replace(/[^\d-]/g, ''), 10) || 0;
     };
 
     // Extract DEL and AL
@@ -117,6 +138,66 @@ class PdfParserService {
             result.totals.grossSale = parseMoney(line.split(':')[1]) || parseMoney(textLines[i+1]) || parseMoney(textLines[i-1]);
         }
 
+      // --- NEW METRICS ---
+
+      // Traffic / Promedios
+      if (line.includes('CUENTA PROMEDIO')) {
+        result.metrics.cuentaPromedio = parseMoney(textLines[i + 1]) || parseMoney(textLines[i + 2]);
+      }
+      if (line.includes('TICKET PROMEDIO')) {
+        result.metrics.ticketPromedio = parseMoney(textLines[i + 1]) || parseMoney(textLines[i + 2]);
+      }
+      if (line.includes('Total de cuentas')) {
+        const match = line.match(/Total de cuentas\s+(\d+)/);
+        if (match) result.metrics.cuentas = parseNumber(match[1]);
+      }
+      if (line.includes('# De comensales')) {
+        result.metrics.comensales = parseNumber(line.split('comensales')[1]) || parseNumber(textLines[i + 1]);
+      }
+      if (line.includes('Cuentas canceladas')) {
+        const match = line.match(/Cuentas canceladas\s+(\d+)/);
+        if (match) result.metrics.cuentasCanceladas = parseNumber(match[1]);
+      }
+
+      // Servicios
+      if (line.includes('COMEDOR:') && !line.includes('VENTAS POR ÁREA')) {
+        result.servicios.comedor = parseMoney(line.split('COMEDOR:')[1]);
+      }
+      if (line.includes('DOMICILIO:')) {
+        result.servicios.domicilio = parseMoney(line.split('DOMICILIO:')[1]);
+      }
+      if (line.includes('RÁPIDO:')) {
+        result.servicios.rapido = parseMoney(line.split('RÁPIDO:')[1]);
+      }
+
+      // Caja / Flujo
+      if (line.includes('EFECTIVO FINAL:')) {
+        result.caja.efectivoFinal = parseMoney(line.split('EFECTIVO FINAL:')[1]);
+      }
+      if (line.includes('-PROPINAS PAGADAS:')) {
+        result.caja.propinasPagadas = parseMoney(line.split('-PROPINAS PAGADAS:')[1]);
+      }
+      // Buscar '+TARJETA:' cerca del resumen de cajero (No confundir con la línea suelta "TARJETA:")
+      if (line.includes('+TARJETA:')) {
+        result.caja.tarjetas = parseMoney(line.split('+TARJETA:')[1]);
+      } else if (line.includes('TARJETA:') && result.caja.tarjetas === 0) {
+        // Fallback en "DECLARACIÓN DE CAJERO -> TARJETA:"
+        const nextOrCurr = parseMoney(line.split('TARJETA:')[1]);
+        if (nextOrCurr > 0) result.caja.tarjetas = nextOrCurr;
+      }
+
+      // Declaración / Cuadre
+      if (line.includes('SOBRANTE:')) {
+        result.caja.sobrante = parseMoney(line.split('(+)')[1] || line.split('SOBRANTE:')[1]);
+      }
+      if (line.includes('FALTANTE:') && !line.includes('FACTURADO')) {
+        result.caja.faltante = parseMoney(line.split('(-)')[1] || line.split('FALTANTE:')[1]);
+      }
+      // Total cajero
+      if (line.includes('TOTAL:') && result.caja.declaracionTotal === 0 && textLines[i - 1]?.includes('OTROS:')) {
+        result.caja.declaracionTotal = parseMoney(line.split('TOTAL:')[1]);
+      }
+
         // Meta info
         if (line.startsWith('Sucursal:')) {
             result.meta.sucursal = line.replace('Sucursal:', '').trim() || (textLines[i+1] || '').trim();
@@ -138,8 +219,12 @@ class PdfParserService {
     if (result.totals.subtotal > 0 && result.totals.netSale > 0) {
         result.totals.discounts = Number((result.totals.subtotal - result.totals.netSale).toFixed(2));
     }
-    if (result.totals.grossSale === 0 && result.totals.netSale > 0) {
+
+    // El usuario solicita que la Venta Total sea siempre Venta Neta + Impuestos
+    if (result.totals.netSale > 0) {
         result.totals.grossSale = Number((result.totals.netSale + result.totals.tax).toFixed(2));
+    } else if (result.totals.grossSale === 0 && result.totals.subtotal > 0) {
+      result.totals.grossSale = Number((result.totals.subtotal + result.totals.tax).toFixed(2));
     }
 
     // Business date calculation based on AL date and cutoff hour

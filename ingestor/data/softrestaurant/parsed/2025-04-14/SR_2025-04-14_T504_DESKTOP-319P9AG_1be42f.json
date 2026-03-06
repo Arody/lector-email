@@ -21,18 +21,73 @@
     "turno": "504",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 1,
+    "comensales": 11,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 1799.372296,
+    "cuentaPromedio": 19793.1
+  },
+  "servicios": {
+    "comedor": 19793.10100164,
+    "domicilio": 0,
+    "rapido": 0
+  },
+  "caja": {
+    "efectivoFinal": 0,
+    "tarjetas": 0.0019793,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-04-14",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "PAQ. DESAYUNOS GRUPO",
-      "qty": 164,
-      "price": 140,
-      "amount": 22960
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "13/04/2025"
+    },
+    "groups": [
+      {
+        "id": 52,
+        "name": "CONVENIOS",
+        "items": [
+          {
+            "clave": 52006,
+            "name": "PAQ. DESAYUNOS GRUPO",
+            "qty": 164,
+            "price": 140,
+            "total": 22960,
+            "pctGroup": 100,
+            "pctTotal": 100
+          }
+        ],
+        "totals": {
+          "qty": 164,
+          "total": 22960
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 164,
+      "totalAmount": 22960,
+      "alimentos": {
+        "qty": 0,
+        "amount": 0
+      },
+      "bebidas": {
+        "qty": 0,
+        "amount": 0
+      },
+      "otros": {
+        "qty": 164,
+        "amount": 22960
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-14/SR_2025-04-14_T504_DESKTOP-319P9AG_1be42f/corte_caja_Turno_504_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-14/SR_2025-04-14_T504_DESKTOP-319P9AG_1be42f/productosvendidos_1_504.xls"

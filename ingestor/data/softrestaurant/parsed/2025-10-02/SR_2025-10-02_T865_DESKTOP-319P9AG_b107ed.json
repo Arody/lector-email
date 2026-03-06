@@ -12,7 +12,7 @@
     "subtotal": 1148.27,
     "discounts": 0,
     "tax": 183.73,
-    "netSale": 1148.27,
+    "netSale": 1148.271,
     "grossSale": 1332
   },
   "meta": {
@@ -21,122 +21,240 @@
     "turno": "865",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 4,
+    "comensales": 6,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 191.3831,
+    "cuentaPromedio": 287.07
+  },
+  "servicios": {
+    "comedor": 1051.7291,
+    "domicilio": 0,
+    "rapido": 96.558
+  },
+  "caja": {
+    "efectivoFinal": 1022,
+    "tarjetas": 0,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-10-02",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45698"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "EXTRA DE LECHE",
-      "qty": 1,
-      "price": 15,
-      "amount": 15
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "ENCHILADAS TRICOLOR",
-      "qty": 2,
-      "price": 150,
-      "amount": 300
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 2,
-      "price": 38,
-      "amount": 76
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 1,
-      "price": 36,
-      "amount": 36
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA LIGHT",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 50,
+            "pctTotal": 11.76
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 25,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 463043,
+            "name": "EXTRA DE LECHE",
+            "qty": 1,
+            "price": 15,
+            "total": 15,
+            "pctGroup": 25,
+            "pctTotal": 5.88
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 190
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 33.33,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 33.33,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 33.33,
+            "pctTotal": 5.88
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 480
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49038,
+            "name": "ENCHILADAS TRICOLOR",
+            "qty": 2,
+            "price": 150,
+            "total": 300,
+            "pctGroup": 100,
+            "pctTotal": 11.76
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 300
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 2,
+            "price": 38,
+            "total": 76,
+            "pctGroup": 40,
+            "pctTotal": 11.76
+          },
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 20,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 1,
+            "price": 36,
+            "total": 36,
+            "pctGroup": 20,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 20,
+            "pctTotal": 5.88
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 222
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2001,
+            "name": "COCA COLA",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 50,
+            "pctTotal": 5.88
+          },
+          {
+            "clave": 2003,
+            "name": "COCA COLA LIGHT",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 50,
+            "pctTotal": 5.88
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 100
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 100,
+            "pctTotal": 5.88
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 40
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 17,
+      "totalAmount": 1332,
+      "alimentos": {
+        "qty": 11,
+        "amount": 1042
+      },
+      "bebidas": {
+        "qty": 6,
+        "amount": 290
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-10-02/SR_2025-10-02_T865_DESKTOP-319P9AG_b107ed/corte_caja_Turno_865_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-10-02/SR_2025-10-02_T865_DESKTOP-319P9AG_b107ed/productosvendidos_1_865.xls"

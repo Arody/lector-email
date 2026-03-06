@@ -1,9 +1,9 @@
 {
   "status": "completed",
-  "total": 1107,
-  "processed": 350,
-  "skipped": 752,
-  "errors": 5,
-  "startedAt": "2026-03-05T22:36:54.628Z",
-  "lastUpdate": "2026-03-05T22:55:37.719Z"
+  "total": 1108,
+  "processed": 1,
+  "skipped": 1105,
+  "errors": 2,
+  "startedAt": "2026-03-06T14:52:00.110Z",
+  "lastUpdate": "2026-03-06T15:05:51.075Z"
 }

@@ -12,8 +12,8 @@
     "subtotal": 3097.41,
     "discounts": 0,
     "tax": 495.59,
-    "netSale": 3097.41,
-    "grossSale": 3601.6
+    "netSale": 3097.412,
+    "grossSale": 3593
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,202 +21,350 @@
     "turno": "431",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 11,
+    "comensales": 15,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 206.49,
+    "cuentaPromedio": 281.58
+  },
+  "servicios": {
+    "comedor": 3088.7999,
+    "domicilio": 0,
+    "rapido": 8.62
+  },
+  "caja": {
+    "efectivoFinal": 1464.4,
+    "tarjetas": 2128.6,
+    "propinasPagadas": 202.6,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 1472.6
+  },
   "payments": [],
   "businessDate": "2025-03-10",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 8,
-      "price": 50,
-      "amount": 400
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45933"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCHINO ROMPOPE",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "EXPRESSO",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 2,
-      "price": 45,
-      "amount": 90
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "NARANJADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON CECINA",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON POLLO",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRITATA KADMIEL",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS A LA CAZUELA",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "TOAST CON HUEVO Y CHAMPIÑONES",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "JUGO LUMILAL",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "CHILAQUILES DEL DIA",
-      "qty": 2,
-      "price": 99,
-      "amount": 198
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "DESAYUNO REGIONAL DEL DIA",
-      "qty": 5,
-      "price": 149,
-      "amount": 745
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "DONA AZUCARADA",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "DONA DE CHISPAS DE CHOCOLATE",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "GALLETA 8M",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "RENTA DE BAÑO",
-      "sku": "",
-      "name": "ENTRADA DE BAÑO",
-      "qty": 1,
-      "price": 10,
-      "amount": 10
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 8,
+            "price": 50,
+            "total": 400,
+            "pctGroup": 57.14,
+            "pctTotal": 20
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 14.29,
+            "pctTotal": 5
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 14.29,
+            "pctTotal": 5
+          },
+          {
+            "clave": 3014,
+            "name": "CAPUCHINO ROMPOPE",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 7.14,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 3004,
+            "name": "EXPRESSO",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 7.14,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 14,
+          "total": 805
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 2,
+            "price": 45,
+            "total": 90,
+            "pctGroup": 66.67,
+            "pctTotal": 5
+          },
+          {
+            "clave": 6002,
+            "name": "NARANJADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 135
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7013,
+            "name": "CHILAQUILES CON CECINA",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7016,
+            "name": "CHILAQUILES CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7012,
+            "name": "CHILAQUILES CON POLLO",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 22.22,
+            "pctTotal": 5
+          },
+          {
+            "clave": 7009,
+            "name": "FRITATA KADMIEL",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7020,
+            "name": "HUEVOS A LA CAZUELA",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 7014,
+            "name": "TOAST CON HUEVO Y CHAMPIÑONES",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 11.11,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 1460
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6023,
+            "name": "JUGO LUMILAL",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49001,
+            "name": "CHILAQUILES DEL DIA",
+            "qty": 2,
+            "price": 99,
+            "total": 198,
+            "pctGroup": 28.57,
+            "pctTotal": 5
+          },
+          {
+            "clave": 49004,
+            "name": "DESAYUNO REGIONAL DEL DIA",
+            "qty": 5,
+            "price": 149,
+            "total": 745,
+            "pctGroup": 71.43,
+            "pctTotal": 12.5
+          }
+        ],
+        "totals": {
+          "qty": 7,
+          "total": 943
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 25,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 14073,
+            "name": "DONA AZUCARADA",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 25,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 14071,
+            "name": "DONA DE CHISPAS DE CHOCOLATE",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 25,
+            "pctTotal": 2.5
+          },
+          {
+            "clave": 14070,
+            "name": "GALLETA 8M",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 25,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 140
+        }
+      },
+      {
+        "id": 39,
+        "name": "RENTA DE BAÑO",
+        "items": [
+          {
+            "clave": 39001,
+            "name": "ENTRADA DE BAÑO",
+            "qty": 1,
+            "price": 10,
+            "total": 10,
+            "pctGroup": 100,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 10
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 100,
+            "pctTotal": 2.5
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 40
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 40,
+      "totalAmount": 3593,
+      "alimentos": {
+        "qty": 21,
+        "amount": 2583
+      },
+      "bebidas": {
+        "qty": 19,
+        "amount": 1010
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-03-10/SR_2025-03-10_T431_DESKTOP-319P9AG_14c725/corte_caja_Turno_431_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-03-10/SR_2025-03-10_T431_DESKTOP-319P9AG_14c725/productosvendidos_1_431.xls"

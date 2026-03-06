@@ -12,7 +12,7 @@
     "subtotal": 4564.67,
     "discounts": 0,
     "tax": 730.33,
-    "netSale": 4564.67,
+    "netSale": 4564.672,
     "grossSale": 5295
   },
   "meta": {
@@ -21,218 +21,378 @@
     "turno": "1063",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 15,
+    "comensales": 24,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 190.1935,
+    "cuentaPromedio": 304.31
+  },
+  "servicios": {
+    "comedor": 4564.671004,
+    "domicilio": 0,
+    "rapido": 0.0004
+  },
+  "caja": {
+    "efectivoFinal": 3052.5,
+    "tarjetas": 1892.5,
+    "propinasPagadas": 117.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -2243
+  },
   "payments": [],
   "businessDate": "2026-01-08",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "NACHOS CON ARRACHERA",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "46204"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE ARRACHERA",
-      "qty": 4,
-      "price": 170,
-      "amount": 680
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 4,
-      "price": 55,
-      "amount": 220
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 2,
-      "price": 70,
-      "amount": 140
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 4,
-      "price": 65,
-      "amount": 260
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 2,
-      "price": 85,
-      "amount": 170
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "TÉ",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "AGUA DE MARACUYA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE DE CARAMELO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "JAMAICA CON FRESA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "LICORES",
-      "sku": "",
-      "name": "COPA ETIQUETA NEGRA",
-      "qty": 1,
-      "price": 195,
-      "amount": 195
-    },
-    {
-      "group": "MOCKTALS",
-      "sku": "",
-      "name": "JAMAICA SPRITZ",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "REBANADA DE ROSCA DE NUTELLA",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "REBANADA DE ROSCA TRADICIONAL",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA ENVINADA IND 250 G 1 MUÑECO",
-      "qty": 4,
-      "price": 120,
-      "amount": 480
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA ENVINADA MED 1 KG 3 MUÑECOS",
-      "qty": 1,
-      "price": 520,
-      "amount": 520
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TIRAMISU IND 1 MUÑECO",
-      "qty": 2,
-      "price": 230,
-      "amount": 460
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL IND 1 MUÑECO",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL MED 10PX 5 MUÑECOS",
-      "qty": 1,
-      "price": 430,
-      "amount": 430
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "LASAGNA BOLOGNESA",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "MANZANA",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "PANQUE DE FRUTOS CONFITADOS",
-      "qty": 1,
-      "price": 260,
-      "amount": 260
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29008,
+            "name": "NACHOS CON ARRACHERA",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 20,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 29010,
+            "name": "TACOS DE ARRACHERA",
+            "qty": 4,
+            "price": 170,
+            "total": 680,
+            "pctGroup": 80,
+            "pctTotal": 9.52
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 870
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 4,
+            "price": 55,
+            "total": 220,
+            "pctGroup": 26.67,
+            "pctTotal": 9.52
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 6.67,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 2,
+            "price": 70,
+            "total": 140,
+            "pctGroup": 13.33,
+            "pctTotal": 4.76
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 4,
+            "price": 65,
+            "total": 260,
+            "pctGroup": 26.67,
+            "pctTotal": 9.52
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 6.67,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 2,
+            "price": 85,
+            "total": 170,
+            "pctGroup": 13.33,
+            "pctTotal": 4.76
+          },
+          {
+            "clave": 3006,
+            "name": "TÉ",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 6.67,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 15,
+          "total": 980
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6020,
+            "name": "AGUA DE MARACUYA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 27006,
+            "name": "FRAPPE DE CARAMELO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 33.33,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 6021,
+            "name": "JAMAICA CON FRESA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 165
+        }
+      },
+      {
+        "id": 1,
+        "name": "LICORES",
+        "items": [
+          {
+            "clave": 1044,
+            "name": "COPA ETIQUETA NEGRA",
+            "qty": 1,
+            "price": 195,
+            "total": 195,
+            "pctGroup": 100,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 195
+        }
+      },
+      {
+        "id": 38,
+        "name": "MOCKTALS",
+        "items": [
+          {
+            "clave": 38005,
+            "name": "JAMAICA SPRITZ",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 100,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 75
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14123,
+            "name": "REBANADA DE ROSCA DE NUTELLA",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 9.09,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 14120,
+            "name": "REBANADA DE ROSCA TRADICIONAL",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 9.09,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 14112,
+            "name": "ROSCA ENVINADA IND 250 G 1 MUÑECO",
+            "qty": 4,
+            "price": 120,
+            "total": 480,
+            "pctGroup": 36.36,
+            "pctTotal": 9.52
+          },
+          {
+            "clave": 14111,
+            "name": "ROSCA ENVINADA MED 1 KG 3 MUÑECOS",
+            "qty": 1,
+            "price": 520,
+            "total": 520,
+            "pctGroup": 9.09,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 14117,
+            "name": "ROSCA TIRAMISU IND 1 MUÑECO",
+            "qty": 2,
+            "price": 230,
+            "total": 460,
+            "pctGroup": 18.18,
+            "pctTotal": 4.76
+          },
+          {
+            "clave": 14109,
+            "name": "ROSCA TRADICIONAL IND 1 MUÑECO",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 9.09,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 14108,
+            "name": "ROSCA TRADICIONAL MED 10PX 5 MUÑECOS",
+            "qty": 1,
+            "price": 430,
+            "total": 430,
+            "pctGroup": 9.09,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 11,
+          "total": 2080
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10007,
+            "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 50,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 10003,
+            "name": "LASAGNA BOLOGNESA",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 50,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 560
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2001,
+            "name": "COCA COLA",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 33.33,
+            "pctTotal": 2.38
+          },
+          {
+            "clave": 2004,
+            "name": "MANZANA",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 66.67,
+            "pctTotal": 4.76
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 110
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16093,
+            "name": "PANQUE DE FRUTOS CONFITADOS",
+            "qty": 1,
+            "price": 260,
+            "total": 260,
+            "pctGroup": 100,
+            "pctTotal": 2.38
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 260
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 42,
+      "totalAmount": 5295,
+      "alimentos": {
+        "qty": 19,
+        "amount": 3770
+      },
+      "bebidas": {
+        "qty": 23,
+        "amount": 1525
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-08/SR_2026-01-08_T1063_DESKTOP-319P9AG_f8aaef/corte_caja_Turno_1063_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-08/SR_2026-01-08_T1063_DESKTOP-319P9AG_f8aaef/productosvendidos_1_1063.xls"

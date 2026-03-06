@@ -12,8 +12,8 @@
     "subtotal": 2537.08,
     "discounts": 71.98,
     "tax": 394.4,
-    "netSale": 2465.1,
-    "grossSale": 2208
+    "netSale": 2465.102,
+    "grossSale": 2859.5
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,186 +21,372 @@
     "turno": "1176",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 7,
+    "comensales": 16,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 154.07,
+    "cuentaPromedio": 352.16
+  },
+  "servicios": {
+    "comedor": 2489.6798,
+    "domicilio": 0,
+    "rapido": 47.411
+  },
+  "caja": {
+    "efectivoFinal": 651,
+    "tarjetas": 2208.5,
+    "propinasPagadas": 215.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -0.5
+  },
   "payments": [],
   "businessDate": "2026-03-05",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE CON LECHE",
-      "qty": 3,
-      "price": 65,
-      "amount": 195
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "46115"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 1,
-      "price": 52.5,
-      "amount": 52.5
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "EXPRESSO",
-      "qty": 3,
-      "price": 50,
-      "amount": 150
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "BOHEMIA OSCURA",
-      "qty": 4,
-      "price": 60,
-      "amount": 240
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "XX AMBAR",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "CERVEZAS ARTESANALES SANCRIS",
-      "sku": "",
-      "name": "JAGUAR",
-      "qty": 2,
-      "price": 80,
-      "amount": 160
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "OLD FASHIONED",
-      "qty": 1,
-      "price": 126,
-      "amount": 126
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE PAPAS A LA FRANCESA",
-      "qty": 1,
-      "price": 28,
-      "amount": 28
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "FAJITAS DE RES A LA MEXICANA",
-      "qty": 2,
-      "price": 169,
-      "amount": 338
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "PECHUGA DESHEBRADA",
-      "qty": 2,
-      "price": 35,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "LASAGNA BOLOGNESA",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA HAWAIANA",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "AGUA CIEL MINERAL",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "MOLE CHIAPANECO",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "PIPIAN ROJO",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "SOPA DE PAN",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESECAKE DE CHOCOLATE",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE FRUTOS DEL BOSQUE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 46029,
+            "name": "CAFE CON LECHE",
+            "qty": 3,
+            "price": 65,
+            "total": 195,
+            "pctGroup": 33.33,
+            "pctTotal": 9.38
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 1,
+            "price": 52.5,
+            "total": 52.5,
+            "pctGroup": 11.11,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 11.11,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 11.11,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3004,
+            "name": "EXPRESSO",
+            "qty": 3,
+            "price": 50,
+            "total": 150,
+            "pctGroup": 33.33,
+            "pctTotal": 9.38
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 542.5
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4008,
+            "name": "BOHEMIA OSCURA",
+            "qty": 4,
+            "price": 60,
+            "total": 240,
+            "pctGroup": 80,
+            "pctTotal": 12.5
+          },
+          {
+            "clave": 4002,
+            "name": "XX AMBAR",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 20,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 295
+        }
+      },
+      {
+        "id": 28,
+        "name": "CERVEZAS ARTESANALES SANCRIS",
+        "items": [
+          {
+            "clave": 28004,
+            "name": "JAGUAR",
+            "qty": 2,
+            "price": 80,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 6.25
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 160
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5027,
+            "name": "OLD FASHIONED",
+            "qty": 1,
+            "price": 126,
+            "total": 126,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 126
+        }
+      },
+      {
+        "id": 13,
+        "name": "EXTRAS DE ALIMENTOS",
+        "items": [
+          {
+            "clave": 13008,
+            "name": "EXTRA DE PAPAS A LA FRANCESA",
+            "qty": 1,
+            "price": 28,
+            "total": 28,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 28
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49055,
+            "name": "FAJITAS DE RES A LA MEXICANA",
+            "qty": 2,
+            "price": 169,
+            "total": 338,
+            "pctGroup": 50,
+            "pctTotal": 6.25
+          },
+          {
+            "clave": 49056,
+            "name": "PECHUGA DESHEBRADA",
+            "qty": 2,
+            "price": 35,
+            "total": 70,
+            "pctGroup": 50,
+            "pctTotal": 6.25
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 408
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 40
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10003,
+            "name": "LASAGNA BOLOGNESA",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 280
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30006,
+            "name": "PIZZA HAWAIANA",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 180
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2012,
+            "name": "AGUA CIEL MINERAL",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 2001,
+            "name": "COCA COLA",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 50,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 115
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31003,
+            "name": "MOLE CHIAPANECO",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 31005,
+            "name": "PIPIAN ROJO",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 31002,
+            "name": "SOPA DE PAN",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 530
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16059,
+            "name": "CHEESECAKE DE CHOCOLATE",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 50,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 16003,
+            "name": "TARTA DE FRUTOS DEL BOSQUE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 155
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 32,
+      "totalAmount": 2859.5,
+      "alimentos": {
+        "qty": 13,
+        "amount": 1621
+      },
+      "bebidas": {
+        "qty": 19,
+        "amount": 1238.5
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-05/SR_2026-03-05_T1176_DESKTOP-319P9AG_63e0b3/corte_caja_Turno_1176_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-05/SR_2026-03-05_T1176_DESKTOP-319P9AG_63e0b3/productosvendidos_1_1176.xls"

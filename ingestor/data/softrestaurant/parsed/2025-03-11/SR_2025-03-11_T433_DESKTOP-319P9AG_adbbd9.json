@@ -12,8 +12,8 @@
     "subtotal": 3751.72,
     "discounts": 0,
     "tax": 600.28,
-    "netSale": 3751.72,
-    "grossSale": 1465.2
+    "netSale": 3751.722,
+    "grossSale": 4352
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,258 +21,453 @@
     "turno": "433",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 12,
+    "comensales": 21,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 178.65,
+    "cuentaPromedio": 312.64
+  },
+  "servicios": {
+    "comedor": 3751.721004,
+    "domicilio": 0,
+    "rapido": 0.0003
+  },
+  "caja": {
+    "efectivoFinal": 2886.8,
+    "tarjetas": 1465.2,
+    "propinasPagadas": 133.2,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 2.2
+  },
   "payments": [],
   "businessDate": "2025-03-11",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CECINA",
-      "qty": 2,
-      "price": 140,
-      "amount": 280
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45964"
     },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 4,
-      "price": 50,
-      "amount": 200
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE CON LECHE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 2,
-      "price": 70,
-      "amount": 140
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "PRENSA FRANCESA 750ML",
-      "qty": 1,
-      "price": 110,
-      "amount": 110
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "AGUA DE MARACUYA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "JAMAICA CON FRESA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "DAIQUIRI CLASICO",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON CECINA",
-      "qty": 2,
-      "price": 190,
-      "amount": 380
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CROISSANT CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRITATA KADMIEL",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS ENCARCELADOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "TOAST CON HUEVO Y CHAMPIÑONES",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "EXCLUSIVO HUESPEDES STA CLARA",
-      "sku": "",
-      "name": "DESAYUNO REGIONAL SANTA CLARA",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE HUEVO",
-      "qty": 1,
-      "price": 22,
-      "amount": 22
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE QUESO",
-      "qty": 1,
-      "price": 20,
-      "amount": 20
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "XIMUY BAJ",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "XUCH",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "DESAYUNO REGIONAL DEL DIA",
-      "qty": 3,
-      "price": 149,
-      "amount": 447
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "PIEZA DE PAN MEXICANO",
-      "qty": 2,
-      "price": 25,
-      "amount": 50
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 1,
-      "price": 38,
-      "amount": 38
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "SODAS",
-      "sku": "",
-      "name": "SODA ITALIANA DE MARACUYA",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29011,
+            "name": "TACOS DE CECINA",
+            "qty": 2,
+            "price": 140,
+            "total": 280,
+            "pctGroup": 100,
+            "pctTotal": 4.44
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 280
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 4,
+            "price": 50,
+            "total": 200,
+            "pctGroup": 30.77,
+            "pctTotal": 8.89
+          },
+          {
+            "clave": 46029,
+            "name": "CAFE CON LECHE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 7.69,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 2,
+            "price": 70,
+            "total": 140,
+            "pctGroup": 15.38,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 15.38,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 15.38,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 7.69,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 46031,
+            "name": "PRENSA FRANCESA 750ML",
+            "qty": 1,
+            "price": 110,
+            "total": 110,
+            "pctGroup": 7.69,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 13,
+          "total": 855
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6020,
+            "name": "AGUA DE MARACUYA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 6021,
+            "name": "JAMAICA CON FRESA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 33.33,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 135
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5001,
+            "name": "DAIQUIRI CLASICO",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 100,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 140
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7013,
+            "name": "CHILAQUILES CON CECINA",
+            "qty": 2,
+            "price": 190,
+            "total": 380,
+            "pctGroup": 18.18,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 7016,
+            "name": "CHILAQUILES CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 9.09,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 7018,
+            "name": "CROISSANT CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 9.09,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 18.18,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 7009,
+            "name": "FRITATA KADMIEL",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 9.09,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 18.18,
+            "pctTotal": 4.44
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 9.09,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 7014,
+            "name": "TOAST CON HUEVO Y CHAMPIÑONES",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 9.09,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 11,
+          "total": 1800
+        }
+      },
+      {
+        "id": 34,
+        "name": "EXCLUSIVO HUESPEDES STA CLARA",
+        "items": [
+          {
+            "clave": 34003,
+            "name": "DESAYUNO REGIONAL SANTA CLARA",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 100,
+            "pctTotal": 4.44
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 320
+        }
+      },
+      {
+        "id": 13,
+        "name": "EXTRAS DE ALIMENTOS",
+        "items": [
+          {
+            "clave": 13005,
+            "name": "EXTRA DE HUEVO",
+            "qty": 1,
+            "price": 22,
+            "total": 22,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 13021,
+            "name": "EXTRA DE QUESO",
+            "qty": 1,
+            "price": 20,
+            "total": 20,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 42
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6025,
+            "name": "XIMUY BAJ",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 26002,
+            "name": "XUCH",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 120
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49004,
+            "name": "DESAYUNO REGIONAL DEL DIA",
+            "qty": 3,
+            "price": 149,
+            "total": 447,
+            "pctGroup": 60,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 49009,
+            "name": "PIEZA DE PAN MEXICANO",
+            "qty": 2,
+            "price": 25,
+            "total": 50,
+            "pctGroup": 40,
+            "pctTotal": 4.44
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 497
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          },
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 1,
+            "price": 38,
+            "total": 38,
+            "pctGroup": 50,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 68
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 100,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 40
+        }
+      },
+      {
+        "id": 25,
+        "name": "SODAS",
+        "items": [
+          {
+            "clave": 25001,
+            "name": "SODA ITALIANA DE MARACUYA",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 100,
+            "pctTotal": 2.22
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 55
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 45,
+      "totalAmount": 4352,
+      "alimentos": {
+        "qty": 25,
+        "amount": 3047
+      },
+      "bebidas": {
+        "qty": 20,
+        "amount": 1305
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-03-11/SR_2025-03-11_T433_DESKTOP-319P9AG_adbbd9/corte_caja_Turno_433_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-03-11/SR_2025-03-11_T433_DESKTOP-319P9AG_adbbd9/productosvendidos_1_433.xls"

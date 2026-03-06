@@ -12,8 +12,8 @@
     "subtotal": 1143.1,
     "discounts": 22.41,
     "tax": 179.31,
-    "netSale": 1120.69,
-    "grossSale": 228
+    "netSale": 1120.691,
+    "grossSale": 1300
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,82 +21,185 @@
     "turno": "346",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 7,
+    "comensales": 10,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 112.0752,
+    "cuentaPromedio": 160.1
+  },
+  "servicios": {
+    "comedor": 935.3481,
+    "domicilio": 0,
+    "rapido": 207.7618
+  },
+  "caja": {
+    "efectivoFinal": 1020,
+    "tarjetas": 228,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -52
+  },
   "payments": [],
   "businessDate": "2025-01-27",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "27/01/2025"
     },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "EXCLUSIVO HUESPEDES STA CLARA",
-      "sku": "",
-      "name": "CAFE O TE REFIL HOTEL SC",
-      "qty": 2,
-      "price": 140,
-      "amount": 280
-    },
-    {
-      "group": "EXCLUSIVO HUESPEDES STA CLARA",
-      "sku": "",
-      "name": "DESAYUNO REGIONAL",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 1,
-      "price": 36,
-      "amount": 36
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROL NEW YORK DE AVELLANA",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE CHOCOLATE",
-      "qty": 1,
-      "price": 52,
-      "amount": 52
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE CHOCOLATE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE COCO CON DULCE DE LECHE",
-      "qty": 1,
-      "price": 52,
-      "amount": 52
+    "groups": [
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 100,
+            "pctTotal": 15.38
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 100
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 34,
+        "name": "EXCLUSIVO HUESPEDES STA CLARA",
+        "items": [
+          {
+            "clave": 34002,
+            "name": "CAFE O TE REFIL HOTEL SC",
+            "qty": 2,
+            "price": 140,
+            "total": 280,
+            "pctGroup": 40,
+            "pctTotal": 15.38
+          },
+          {
+            "clave": 34003,
+            "name": "DESAYUNO REGIONAL",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 60,
+            "pctTotal": 23.08
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 760
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 1,
+            "price": 36,
+            "total": 36,
+            "pctGroup": 50,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 14010,
+            "name": "ROL NEW YORK DE AVELLANA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 50,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 111
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16005,
+            "name": "TARTA DE CHOCOLATE",
+            "qty": 1,
+            "price": 52,
+            "total": 52,
+            "pctGroup": 33.33,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 16005,
+            "name": "TARTA DE CHOCOLATE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 33.33,
+            "pctTotal": 7.69
+          },
+          {
+            "clave": 16039,
+            "name": "TARTA DE COCO CON DULCE DE LECHE",
+            "qty": 1,
+            "price": 52,
+            "total": 52,
+            "pctGroup": 33.33,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 169
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 13,
+      "totalAmount": 1300,
+      "alimentos": {
+        "qty": 11,
+        "amount": 1200
+      },
+      "bebidas": {
+        "qty": 2,
+        "amount": 100
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-01-27/SR_2025-01-27_T346_DESKTOP-319P9AG_ef5c11/corte_caja_Turno_346_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-01-27/SR_2025-01-27_T346_DESKTOP-319P9AG_ef5c11/productosvendidos_1_346.xls"

@@ -12,8 +12,8 @@
     "subtotal": 5318.1,
     "discounts": 0,
     "tax": 850.9,
-    "netSale": 5318.1,
-    "grossSale": 2317.7
+    "netSale": 5318.103,
+    "grossSale": 6169
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,266 +21,462 @@
     "turno": "480",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 17,
+    "comensales": 33,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 161.15,
+    "cuentaPromedio": 312.83
+  },
+  "servicios": {
+    "comedor": 5244.8398,
+    "domicilio": 0,
+    "rapido": 73.281
+  },
+  "caja": {
+    "efectivoFinal": 3851.3,
+    "tarjetas": 2317.7,
+    "propinasPagadas": 210.7,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0.7
+  },
   "payments": [],
   "businessDate": "2025-04-03",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 3,
-      "price": 50,
-      "amount": 150
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45720"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 3,
-      "price": 70,
-      "amount": 210
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "EXTRA DE LECHE",
-      "qty": 3,
-      "price": 15,
-      "amount": 45
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA DE FRESA MINERAL",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "NARANJADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "BOHEMIAS CLARA",
-      "qty": 4,
-      "price": 60,
-      "amount": 240
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "INDIO",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MOJITO CLASICO",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "BOWL DE FRUTA Y SUPERFOODS",
-      "qty": 1,
-      "price": 130,
-      "amount": 130
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CHILAQUILES GOURMET CON HUEVO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "CROISSANT CON HUEVO",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRUTA DE TEMPORADA",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 6,
-      "price": 160,
-      "amount": 960
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS ENCARCELADOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS MOTULEÑOS",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE QUESO",
-      "qty": 1,
-      "price": 20,
-      "amount": 20
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE SALSA DE CHILAQUILES",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "JUGO LUMILAL",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO DE JUGO DE MANZANA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "VASO JUGO DE NARANJA",
-      "qty": 4,
-      "price": 60,
-      "amount": 240
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "CHILAQUILES DEL DIA",
-      "qty": 13,
-      "price": 99,
-      "amount": 1287
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "DESAYUNO AMERICANO DEL DIA",
-      "qty": 1,
-      "price": 129,
-      "amount": 129
-    },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "EXTRA DE POLLO DEL DIA",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 3,
-      "price": 30,
-      "amount": 90
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 1,
-      "price": 38,
-      "amount": 38
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "MANTECADA DE NUEZ",
-      "qty": 3,
-      "price": 35,
-      "amount": 105
-    },
-    {
-      "group": "RENTA DE BAÑO",
-      "sku": "",
-      "name": "ENTRADA DE BAÑO",
-      "qty": 1,
-      "price": 10,
-      "amount": 10
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE FRUTOS DEL BOSQUE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "CLERICOT TINTO 750 ML",
-      "qty": 1,
-      "price": 390,
-      "amount": 390
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 3,
+            "price": 50,
+            "total": 150,
+            "pctGroup": 23.08,
+            "pctTotal": 4.23
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 3,
+            "price": 70,
+            "total": 210,
+            "pctGroup": 23.08,
+            "pctTotal": 4.23
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 15.38,
+            "pctTotal": 2.82
+          },
+          {
+            "clave": 463043,
+            "name": "EXTRA DE LECHE",
+            "qty": 3,
+            "price": 15,
+            "total": 45,
+            "pctGroup": 23.08,
+            "pctTotal": 4.23
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 15.38,
+            "pctTotal": 2.82
+          }
+        ],
+        "totals": {
+          "qty": 13,
+          "total": 685
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6019,
+            "name": "LIMONADA DE FRESA MINERAL",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 50,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 6002,
+            "name": "NARANJADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 95
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4009,
+            "name": "BOHEMIAS CLARA",
+            "qty": 4,
+            "price": 60,
+            "total": 240,
+            "pctGroup": 80,
+            "pctTotal": 5.63
+          },
+          {
+            "clave": 4005,
+            "name": "INDIO",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 20,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 295
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5002,
+            "name": "MOJITO CLASICO",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 100,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 140
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7002,
+            "name": "BOWL DE FRUTA Y SUPERFOODS",
+            "qty": 1,
+            "price": 130,
+            "total": 130,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 7016,
+            "name": "CHILAQUILES GOURMET CON HUEVO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 7018,
+            "name": "CROISSANT CON HUEVO",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 13.33,
+            "pctTotal": 2.82
+          },
+          {
+            "clave": 7001,
+            "name": "FRUTA DE TEMPORADA",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 6,
+            "price": 160,
+            "total": 960,
+            "pctGroup": 40,
+            "pctTotal": 8.45
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 7021,
+            "name": "HUEVOS MOTULEÑOS",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 20,
+            "pctTotal": 4.23
+          }
+        ],
+        "totals": {
+          "qty": 15,
+          "total": 2305
+        }
+      },
+      {
+        "id": 13,
+        "name": "EXTRAS DE ALIMENTOS",
+        "items": [
+          {
+            "clave": 13021,
+            "name": "EXTRA DE QUESO",
+            "qty": 1,
+            "price": 20,
+            "total": 20,
+            "pctGroup": 50,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 13020,
+            "name": "EXTRA DE SALSA DE CHILAQUILES",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 50,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 60
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6023,
+            "name": "JUGO LUMILAL",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 28.57,
+            "pctTotal": 2.82
+          },
+          {
+            "clave": 6009,
+            "name": "VASO DE JUGO DE MANZANA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 14.29,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 4,
+            "price": 60,
+            "total": 240,
+            "pctGroup": 57.14,
+            "pctTotal": 5.63
+          }
+        ],
+        "totals": {
+          "qty": 7,
+          "total": 405
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49001,
+            "name": "CHILAQUILES DEL DIA",
+            "qty": 13,
+            "price": 99,
+            "total": 1287,
+            "pctGroup": 86.67,
+            "pctTotal": 18.31
+          },
+          {
+            "clave": 49002,
+            "name": "DESAYUNO AMERICANO DEL DIA",
+            "qty": 1,
+            "price": 129,
+            "total": 129,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 49011,
+            "name": "EXTRA DE POLLO DEL DIA",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 6.67,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 15,
+          "total": 1451
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 12.5,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 3,
+            "price": 30,
+            "total": 90,
+            "pctGroup": 37.5,
+            "pctTotal": 4.23
+          },
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 1,
+            "price": 38,
+            "total": 38,
+            "pctGroup": 12.5,
+            "pctTotal": 1.41
+          },
+          {
+            "clave": 14030,
+            "name": "MANTECADA DE NUEZ",
+            "qty": 3,
+            "price": 35,
+            "total": 105,
+            "pctGroup": 37.5,
+            "pctTotal": 4.23
+          }
+        ],
+        "totals": {
+          "qty": 8,
+          "total": 273
+        }
+      },
+      {
+        "id": 39,
+        "name": "RENTA DE BAÑO",
+        "items": [
+          {
+            "clave": 39001,
+            "name": "ENTRADA DE BAÑO",
+            "qty": 1,
+            "price": 10,
+            "total": 10,
+            "pctGroup": 100,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 10
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16003,
+            "name": "TARTA DE FRUTOS DEL BOSQUE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18023,
+            "name": "CLERICOT TINTO 750 ML",
+            "qty": 1,
+            "price": 390,
+            "total": 390,
+            "pctGroup": 100,
+            "pctTotal": 1.41
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 390
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 71,
+      "totalAmount": 6169,
+      "alimentos": {
+        "qty": 41,
+        "amount": 4149
+      },
+      "bebidas": {
+        "qty": 30,
+        "amount": 2020
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-03/SR_2025-04-03_T480_DESKTOP-319P9AG_57e607/corte_caja_Turno_480_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-03/SR_2025-04-03_T480_DESKTOP-319P9AG_57e607/productosvendidos_1_480.xls"

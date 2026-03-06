@@ -12,7 +12,7 @@
     "subtotal": 711.2,
     "discounts": 0,
     "tax": 113.8,
-    "netSale": 711.2,
+    "netSale": 711.201,
     "grossSale": 825
   },
   "meta": {
@@ -21,50 +21,149 @@
     "turno": "1134",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 2,
+    "comensales": 3,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 237.07,
+    "cuentaPromedio": 355.6
+  },
+  "servicios": {
+    "comedor": 711.201002,
+    "domicilio": 0,
+    "rapido": 0.0001
+  },
+  "caja": {
+    "efectivoFinal": 825,
+    "tarjetas": 0,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2026-02-12",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "TABLA DELICATESSEN",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "46358"
     },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "BOHEMIAS CLARA",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "PIÑA COLADA",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "COPA DE ALBALI",
-      "qty": 2,
-      "price": 135,
-      "amount": 270
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29009,
+            "name": "TABLA DELICATESSEN",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 100,
+            "pctTotal": 16.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 280
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 100,
+            "pctTotal": 16.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 55
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4009,
+            "name": "BOHEMIAS CLARA",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 16.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5015,
+            "name": "PIÑA COLADA",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 16.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18009,
+            "name": "COPA DE ALBALI",
+            "qty": 2,
+            "price": 135,
+            "total": 270,
+            "pctGroup": 100,
+            "pctTotal": 33.33
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 270
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 6,
+      "totalAmount": 825,
+      "alimentos": {
+        "qty": 1,
+        "amount": 280
+      },
+      "bebidas": {
+        "qty": 5,
+        "amount": 545
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-12/SR_2026-02-12_T1134_DESKTOP-319P9AG_147abf/corte_caja_Turno_1134_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-02-12/SR_2026-02-12_T1134_DESKTOP-319P9AG_147abf/productosvendidos_1_1134.xls"

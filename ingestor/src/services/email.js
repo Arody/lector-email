@@ -122,7 +122,7 @@ class EmailService {
              receivedAt: parsedEmail.date ? parsedEmail.date.toISOString() : new Date().toISOString() 
           },
           ...parsedData, // Inject businessDate, period, meta, totals, payments
-          productsSold: productsSold,
+          productsSold: productsSold, // Now contains { header, groups, summary }
           files: {
              pdfPath: pdfPath,
              xlsPath: xlsPath

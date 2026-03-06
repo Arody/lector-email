@@ -12,7 +12,7 @@
     "subtotal": 183.62,
     "discounts": 0,
     "tax": 29.38,
-    "netSale": 183.62,
+    "netSale": 183.621,
     "grossSale": 213
   },
   "meta": {
@@ -21,50 +21,119 @@
     "turno": "42",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 1,
+    "comensales": 1,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 183.62,
+    "cuentaPromedio": 183.62
+  },
+  "servicios": {
+    "comedor": 0.0001,
+    "domicilio": 0,
+    "rapido": 183.621001
+  },
+  "caja": {
+    "efectivoFinal": 213,
+    "tarjetas": 0,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2024-08-31",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCHINO",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "31/08/2024"
     },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "BANDERILLA",
-      "qty": 1,
-      "price": 38,
-      "amount": 38
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHA DE CHOCOLATE",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "MOÑO RELLENO",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
+    "groups": [
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3002,
+            "name": "CAPUCHINO",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 100,
+            "pctTotal": 20
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 50
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14001,
+            "name": "BANDERILLA",
+            "qty": 1,
+            "price": 38,
+            "total": 38,
+            "pctGroup": 25,
+            "pctTotal": 20
+          },
+          {
+            "clave": 14022,
+            "name": "CONCHA DE CHOCOLATE",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 25,
+            "pctTotal": 20
+          },
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 25,
+            "pctTotal": 20
+          },
+          {
+            "clave": 14006,
+            "name": "MOÑO RELLENO",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 25,
+            "pctTotal": 20
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 163
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 5,
+      "totalAmount": 213,
+      "alimentos": {
+        "qty": 4,
+        "amount": 163
+      },
+      "bebidas": {
+        "qty": 1,
+        "amount": 50
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-08-31/SR_2024-08-31_T42_DESKTOP-319P9AG_bdc11b/corte_caja_Turno_42_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-08-31/SR_2024-08-31_T42_DESKTOP-319P9AG_bdc11b/productosvendidos_1_42.xls"

@@ -9,11 +9,11 @@
     "to": "2024-10-28T21:39:27.000Z"
   },
   "totals": {
-    "subtotal": 587.93,
+    "subtotal": 587.931,
     "discounts": 586.93,
     "tax": 94.07,
-    "netSale": 1,
-    "grossSale": 431
+    "netSale": 1.0011,
+    "grossSale": 95.07
   },
   "meta": {
     "sucursal": "Sucursal: AV. INSURGENTES No. 1. COL. SANTA LUCIA AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,74 +21,176 @@
     "turno": "Turno:",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 6,
+    "comensales": 0,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 83.9983,
+    "cuentaPromedio": 97.9997
+  },
+  "servicios": {
+    "comedor": 258.6243,
+    "domicilio": 0.0002,
+    "rapido": 329.3156
+  },
+  "caja": {
+    "efectivoFinal": 251,
+    "tarjetas": 431,
+    "propinasPagadas": 45,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2024-10-28",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "28/10/2024"
     },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "FRUTA DE TEMPORADA",
-      "qty": 2,
-      "price": 90,
-      "amount": 180
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "WAFFLES CON FRUTA Y MIEL",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "(CHOCOLATIN) PAIN AU CHOCOLAT",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "LA CATRINA (FRESAS CON CREMA)",
-      "qty": 1,
-      "price": 110,
-      "amount": 110
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 2,
-      "price": 36,
-      "amount": 72
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MOSTACHON DE FRESAS",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
+    "groups": [
+      {
+        "id": 6,
+        "name": "BEBIDAS",
+        "items": [
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 100,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 45
+        }
+      },
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 100,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 50
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7001,
+            "name": "FRUTA DE TEMPORADA",
+            "qty": 2,
+            "price": 90,
+            "total": 180,
+            "pctGroup": 66.67,
+            "pctTotal": 20
+          },
+          {
+            "clave": 7003,
+            "name": "WAFFLES CON FRUTA Y MIEL",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 33.33,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 300
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "(CHOCOLATIN) PAIN AU CHOCOLAT",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 25,
+            "pctTotal": 10
+          },
+          {
+            "clave": 14031,
+            "name": "LA CATRINA (FRESAS CON CREMA)",
+            "qty": 1,
+            "price": 110,
+            "total": 110,
+            "pctGroup": 25,
+            "pctTotal": 10
+          },
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 2,
+            "price": 36,
+            "total": 72,
+            "pctGroup": 50,
+            "pctTotal": 20
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 222
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16001,
+            "name": "MOSTACHON DE FRESAS",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 100,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 65
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 10,
+      "totalAmount": 682,
+      "alimentos": {
+        "qty": 8,
+        "amount": 587
+      },
+      "bebidas": {
+        "qty": 2,
+        "amount": 95
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-10-28/SR_2024-10-28_TTurno__Caja_8a4522/corte_caja_Turno_162_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-10-28/SR_2024-10-28_TTurno__Caja_8a4522/productosvendidos_1_162.xls"

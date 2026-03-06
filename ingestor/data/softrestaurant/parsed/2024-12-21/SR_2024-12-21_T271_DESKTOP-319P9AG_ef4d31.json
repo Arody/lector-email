@@ -10,10 +10,10 @@
   },
   "totals": {
     "subtotal": 18394.83,
-    "discounts": 224.14,
+    "discounts": 224.13,
     "tax": 2907.31,
-    "netSale": 18170.69,
-    "grossSale": 6397.6
+    "netSale": 18170.697,
+    "grossSale": 21078.01
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,682 +21,1000 @@
     "turno": "271",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 40,
+    "comensales": 96,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 189.28,
+    "cuentaPromedio": 454.27
+  },
+  "servicios": {
+    "comedor": 17964.6697,
+    "domicilio": 0,
+    "rapido": 430.172
+  },
+  "caja": {
+    "efectivoFinal": 14680.4,
+    "tarjetas": 6397.60136,
+    "propinasPagadas": 246.6,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -1192.4
+  },
   "payments": [],
   "businessDate": "2024-12-21",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "NACHOS CON ARRACHERA",
-      "qty": 4,
-      "price": 190,
-      "amount": 760
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "SANDWICH DE JAMON SERRANO",
-      "qty": 2,
-      "price": 190,
-      "amount": 380
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE ARRACHERA",
-      "qty": 7,
-      "price": 170,
-      "amount": 1190
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CAMARÓN",
-      "qty": 4,
-      "price": 170,
-      "amount": 680
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CECINA",
-      "qty": 3,
-      "price": 140,
-      "amount": 420
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE POLLO",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "WAFFLES SMORE´S",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "AGUA CIEL NATURAL",
-      "qty": 5,
-      "price": 40,
-      "amount": 200
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA DE FRESA NATURAL",
-      "qty": 2,
-      "price": 45,
-      "amount": 90
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA MINERAL",
-      "qty": 4,
-      "price": 50,
-      "amount": 200
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "NARANJADA",
-      "qty": 3,
-      "price": 45,
-      "amount": 135
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "SODA ITALIANA DE MARACUYA",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "SODA ITALIANA FRESA",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "XMAS SUNRISE",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 16,
-      "price": 50,
-      "amount": 800
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 12,
-      "price": 60,
-      "amount": 720
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAPUCHINO AMARETO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAPUCHINO DE VAINILLA",
-      "qty": 8,
-      "price": 75,
-      "amount": 600
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 17,
-      "price": 65,
-      "amount": 1105
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE CON CARDAMOMO",
-      "qty": 3,
-      "price": 75,
-      "amount": 225
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE CON MALVADISCO",
-      "qty": 7,
-      "price": 75,
-      "amount": 525
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE DESLACTOSADO",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "EXPRESSO",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "FRAPPE CHOCOLATE BLANCO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "FRAPPE MOKA",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "TEA",
-      "qty": 4,
-      "price": 45,
-      "amount": 180
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "BOHEMIA OSCURA",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "INDIO",
-      "qty": 4,
-      "price": 55,
-      "amount": 220
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "MICHELADA",
-      "qty": 5,
-      "price": 25,
-      "amount": 125
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "XX AMBAR",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "XX LAGER",
-      "qty": 2,
-      "price": 55,
-      "amount": 110
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "DON REYES",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "NEGRONI",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "VINO CALIENTE",
-      "qty": 2,
-      "price": 120,
-      "amount": 240
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE NUTELLA",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE PAPAS A LA FRANCESA",
-      "qty": 3,
-      "price": 35,
-      "amount": 105
-    },
-    {
-      "group": "INFANTIL",
-      "sku": "",
-      "name": "HAMBURGUESA MINI CON PAPAS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "INFANTIL",
-      "sku": "",
-      "name": "PASTA ALFREDO CON POLLO",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "INFANTIL",
-      "sku": "",
-      "name": "QUESADILLA DE JAMON Y QUESO MANCHEGO",
-      "qty": 2,
-      "price": 76,
-      "amount": 152
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "ARRACHERA",
-      "qty": 1,
-      "price": 320,
-      "amount": 320
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "MILANESA DE POLLO A LA NAPOLITANA",
-      "qty": 1,
-      "price": 290,
-      "amount": 290
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "RISSOTO DE PLATANO MACHO Y CAMARONES",
-      "qty": 2,
-      "price": 320,
-      "amount": 640
-    },
-    {
-      "group": "MODIFICADORES DE BEBIDAS",
-      "sku": "",
-      "name": "TEA DE FRUTOS ROJOS",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "MODIFICADORES DE BEBIDAS",
-      "sku": "",
-      "name": "TEA DE MANZANILLA",
-      "qty": 3,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "OBSEQUIOS",
-      "sku": "",
-      "name": "CUBO DE GALLETAS NAVIDEÑAS 180GR",
-      "qty": 1,
-      "price": 150,
-      "amount": 150
-    },
-    {
-      "group": "OTROS",
-      "sku": "",
-      "name": "VASO DE  CARTON KADMIEL 12 OZ",
-      "qty": 1,
-      "price": 8,
-      "amount": 8
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "(CHOCOLATIN) PAIN AU CHOCOLAT",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "BANDERILLA",
-      "qty": 2,
-      "price": 35,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 3,
-      "price": 38,
-      "amount": 114
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "GALLETAS ROYAL ICE",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 6,
-      "price": 36,
-      "amount": 216
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROL NEW YORK DE AVELLANA",
-      "qty": 4,
-      "price": 75,
-      "amount": 300
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
-      "qty": 1,
-      "price": 224,
-      "amount": 224
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
-      "qty": 2,
-      "price": 280,
-      "amount": 560
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FUSSILLI A LA BOLOGNESA",
-      "qty": 1,
-      "price": 192,
-      "amount": 192
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA COLETA",
-      "qty": 2,
-      "price": 190,
-      "amount": 380
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA CUATRO QUESOS",
-      "qty": 2,
-      "price": 220,
-      "amount": 440
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA HAWAIANA",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA PAPPERONI",
-      "qty": 4,
-      "price": 170,
-      "amount": 680
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA LIGHT",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "COCA COLA ZERO",
-      "qty": 5,
-      "price": 50,
-      "amount": 250
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "MANZANA",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "PERRIER",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "MOLE CHIAPANECO",
-      "qty": 3,
-      "price": 190,
-      "amount": 570
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 2,
-      "price": 40,
-      "amount": 80
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CAKE TRUFA DE CHOCOLATE",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESE CAKE NEW YORK",
-      "qty": 2,
-      "price": 90,
-      "amount": 180
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MACARRON CHOCOLATE",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MCARRON MARACUYA",
-      "qty": 2,
-      "price": 30,
-      "amount": 60
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE DE ZANAHORIA",
-      "qty": 5,
-      "price": 60,
-      "amount": 300
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE RED VELVET",
-      "qty": 2,
-      "price": 85,
-      "amount": 170
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ROSCA DE ELOTE CON ROMPOPE",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE CHOCOLATE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "TISANAS",
-      "sku": "",
-      "name": "TISANA FRESA KIWI MORA",
-      "qty": 6,
-      "price": 75,
-      "amount": 450
-    },
-    {
-      "group": "TISANAS",
-      "sku": "",
-      "name": "TISANA MANZANA, FRESA, BUGAMBILIA ANIS",
-      "qty": 6,
-      "price": 75,
-      "amount": 450
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "CLERICOT TINTO 750 ML",
-      "qty": 1,
-      "price": 312,
-      "amount": 312
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "CLERICOT TINTO 750 ML",
-      "qty": 2,
-      "price": 390,
-      "amount": 780
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "20/12/2024"
+    },
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29008,
+            "name": "NACHOS CON ARRACHERA",
+            "qty": 4,
+            "price": 190,
+            "total": 760,
+            "pctGroup": 17.39,
+            "pctTotal": 1.68
+          },
+          {
+            "clave": 12005,
+            "name": "SANDWICH DE JAMON SERRANO",
+            "qty": 2,
+            "price": 190,
+            "total": 380,
+            "pctGroup": 8.7,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 29010,
+            "name": "TACOS DE ARRACHERA",
+            "qty": 7,
+            "price": 170,
+            "total": 1190,
+            "pctGroup": 30.43,
+            "pctTotal": 2.94
+          },
+          {
+            "clave": 29012,
+            "name": "TACOS DE CAMARÓN",
+            "qty": 4,
+            "price": 170,
+            "total": 680,
+            "pctGroup": 17.39,
+            "pctTotal": 1.68
+          },
+          {
+            "clave": 29011,
+            "name": "TACOS DE CECINA",
+            "qty": 3,
+            "price": 140,
+            "total": 420,
+            "pctGroup": 13.04,
+            "pctTotal": 1.26
+          },
+          {
+            "clave": 29001,
+            "name": "TACOS DE POLLO",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 4.35,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 29002,
+            "name": "WAFFLES SMORE´S",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 8.7,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 23,
+          "total": 3870
+        }
+      },
+      {
+        "id": 6,
+        "name": "BEBIDAS",
+        "items": [
+          {
+            "clave": 6005,
+            "name": "AGUA CIEL NATURAL",
+            "qty": 5,
+            "price": 40,
+            "total": 200,
+            "pctGroup": 25,
+            "pctTotal": 2.1
+          },
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 5,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 6018,
+            "name": "LIMONADA DE FRESA NATURAL",
+            "qty": 2,
+            "price": 45,
+            "total": 90,
+            "pctGroup": 10,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 6006,
+            "name": "LIMONADA MINERAL",
+            "qty": 4,
+            "price": 50,
+            "total": 200,
+            "pctGroup": 20,
+            "pctTotal": 1.68
+          },
+          {
+            "clave": 6002,
+            "name": "NARANJADA",
+            "qty": 3,
+            "price": 45,
+            "total": 135,
+            "pctGroup": 15,
+            "pctTotal": 1.26
+          },
+          {
+            "clave": 6011,
+            "name": "SODA ITALIANA DE MARACUYA",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 10,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 6003,
+            "name": "SODA ITALIANA FRESA",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 10,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 6030,
+            "name": "XMAS SUNRISE",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 5,
+            "pctTotal": 0.42
+          }
+        ],
+        "totals": {
+          "qty": 20,
+          "total": 1040
+        }
+      },
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 16,
+            "price": 50,
+            "total": 800,
+            "pctGroup": 20.51,
+            "pctTotal": 6.72
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 12,
+            "price": 60,
+            "total": 720,
+            "pctGroup": 15.38,
+            "pctTotal": 5.04
+          },
+          {
+            "clave": 3028,
+            "name": "CAPUCHINO AMARETO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3009,
+            "name": "CAPUCHINO DE VAINILLA",
+            "qty": 8,
+            "price": 75,
+            "total": 600,
+            "pctGroup": 10.26,
+            "pctTotal": 3.36
+          },
+          {
+            "clave": 3003,
+            "name": "CHOCOLATE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 17,
+            "price": 65,
+            "total": 1105,
+            "pctGroup": 21.79,
+            "pctTotal": 7.14
+          },
+          {
+            "clave": 3023,
+            "name": "CHOCOLATE CON CARDAMOMO",
+            "qty": 3,
+            "price": 75,
+            "total": 225,
+            "pctGroup": 3.85,
+            "pctTotal": 1.26
+          },
+          {
+            "clave": 3024,
+            "name": "CHOCOLATE CON MALVADISCO",
+            "qty": 7,
+            "price": 75,
+            "total": 525,
+            "pctGroup": 8.97,
+            "pctTotal": 2.94
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3016,
+            "name": "CHOCOLATE DESLACTOSADO",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 2.56,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 3004,
+            "name": "EXPRESSO",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3031,
+            "name": "FRAPPE CHOCOLATE BLANCO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3030,
+            "name": "FRAPPE MOKA",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 2.56,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 1.28,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 3006,
+            "name": "TEA",
+            "qty": 4,
+            "price": 45,
+            "total": 180,
+            "pctGroup": 5.13,
+            "pctTotal": 1.68
+          }
+        ],
+        "totals": {
+          "qty": 78,
+          "total": 4880
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4008,
+            "name": "BOHEMIA OSCURA",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 13.33,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 4005,
+            "name": "INDIO",
+            "qty": 4,
+            "price": 55,
+            "total": 220,
+            "pctGroup": 26.67,
+            "pctTotal": 1.68
+          },
+          {
+            "clave": 4012,
+            "name": "MICHELADA",
+            "qty": 5,
+            "price": 25,
+            "total": 125,
+            "pctGroup": 33.33,
+            "pctTotal": 2.1
+          },
+          {
+            "clave": 4002,
+            "name": "XX AMBAR",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 13.33,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 4001,
+            "name": "XX LAGER",
+            "qty": 2,
+            "price": 55,
+            "total": 110,
+            "pctGroup": 13.33,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 15,
+          "total": 685
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5030,
+            "name": "DON REYES",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 5006,
+            "name": "NEGRONI",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 5046,
+            "name": "VINO CALIENTE",
+            "qty": 2,
+            "price": 120,
+            "total": 240,
+            "pctGroup": 50,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 600
+        }
+      },
+      {
+        "id": 13,
+        "name": "EXTRAS DE ALIMENTOS",
+        "items": [
+          {
+            "clave": 13011,
+            "name": "EXTRA DE NUTELLA",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 13008,
+            "name": "EXTRA DE PAPAS A LA FRANCESA",
+            "qty": 3,
+            "price": 35,
+            "total": 105,
+            "pctGroup": 75,
+            "pctTotal": 1.26
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 140
+        }
+      },
+      {
+        "id": 32,
+        "name": "INFANTIL",
+        "items": [
+          {
+            "clave": 32003,
+            "name": "HAMBURGUESA MINI CON PAPAS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 40,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 32002,
+            "name": "PASTA ALFREDO CON POLLO",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 20,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 32001,
+            "name": "QUESADILLA DE JAMON Y QUESO MANCHEGO",
+            "qty": 2,
+            "price": 76,
+            "total": 152,
+            "pctGroup": 40,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 632
+        }
+      },
+      {
+        "id": 11,
+        "name": "LOS FUERTES",
+        "items": [
+          {
+            "clave": 11006,
+            "name": "ARRACHERA",
+            "qty": 1,
+            "price": 320,
+            "total": 320,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 11005,
+            "name": "MILANESA DE POLLO A LA NAPOLITANA",
+            "qty": 1,
+            "price": 290,
+            "total": 290,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 11001,
+            "name": "RISSOTO DE PLATANO MACHO Y CAMARONES",
+            "qty": 2,
+            "price": 320,
+            "total": 640,
+            "pctGroup": 50,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 1250
+        }
+      },
+      {
+        "id": 19,
+        "name": "MODIFICADORES DE BEBIDAS",
+        "items": [
+          {
+            "clave": 19002,
+            "name": "TEA DE FRUTOS ROJOS",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 19001,
+            "name": "TEA DE MANZANILLA",
+            "qty": 3,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 75,
+            "pctTotal": 1.26
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 0
+        }
+      },
+      {
+        "id": 37,
+        "name": "OBSEQUIOS",
+        "items": [
+          {
+            "clave": 37003,
+            "name": "CUBO DE GALLETAS NAVIDEÑAS 180GR",
+            "qty": 1,
+            "price": 150,
+            "total": 150,
+            "pctGroup": 100,
+            "pctTotal": 0.42
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 150
+        }
+      },
+      {
+        "id": 24,
+        "name": "OTROS",
+        "items": [
+          {
+            "clave": 24003,
+            "name": "VASO DE  CARTON KADMIEL 12 OZ",
+            "qty": 1,
+            "price": 8,
+            "total": 8,
+            "pctGroup": 100,
+            "pctTotal": 0.42
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 8
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "(CHOCOLATIN) PAIN AU CHOCOLAT",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 5.26,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 14001,
+            "name": "BANDERILLA",
+            "qty": 2,
+            "price": 35,
+            "total": 70,
+            "pctGroup": 10.53,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 3,
+            "price": 38,
+            "total": 114,
+            "pctGroup": 15.79,
+            "pctTotal": 1.26
+          },
+          {
+            "clave": 14043,
+            "name": "GALLETAS ROYAL ICE",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 10.53,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 5.26,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 6,
+            "price": 36,
+            "total": 216,
+            "pctGroup": 31.58,
+            "pctTotal": 2.52
+          },
+          {
+            "clave": 14010,
+            "name": "ROL NEW YORK DE AVELLANA",
+            "qty": 4,
+            "price": 75,
+            "total": 300,
+            "pctGroup": 21.05,
+            "pctTotal": 1.68
+          }
+        ],
+        "totals": {
+          "qty": 19,
+          "total": 940
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10007,
+            "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
+            "qty": 1,
+            "price": 224,
+            "total": 224,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 10007,
+            "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
+            "qty": 2,
+            "price": 280,
+            "total": 560,
+            "pctGroup": 50,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 10006,
+            "name": "FUSSILLI A LA BOLOGNESA",
+            "qty": 1,
+            "price": 192,
+            "total": 192,
+            "pctGroup": 25,
+            "pctTotal": 0.42
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 976
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30004,
+            "name": "PIZZA COLETA",
+            "qty": 2,
+            "price": 190,
+            "total": 380,
+            "pctGroup": 22.22,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 30005,
+            "name": "PIZZA CUATRO QUESOS",
+            "qty": 2,
+            "price": 220,
+            "total": 440,
+            "pctGroup": 22.22,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 30006,
+            "name": "PIZZA HAWAIANA",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 11.11,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 30003,
+            "name": "PIZZA PAPPERONI",
+            "qty": 4,
+            "price": 170,
+            "total": 680,
+            "pctGroup": 44.44,
+            "pctTotal": 1.68
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 1680
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2001,
+            "name": "COCA COLA",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 16.67,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 2003,
+            "name": "COCA COLA LIGHT",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 16.67,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 2002,
+            "name": "COCA COLA ZERO",
+            "qty": 5,
+            "price": 50,
+            "total": 250,
+            "pctGroup": 41.67,
+            "pctTotal": 2.1
+          },
+          {
+            "clave": 2004,
+            "name": "MANZANA",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 8.33,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 2009,
+            "name": "PERRIER",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 16.67,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 12,
+          "total": 650
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31003,
+            "name": "MOLE CHIAPANECO",
+            "qty": 3,
+            "price": 190,
+            "total": 570,
+            "pctGroup": 100,
+            "pctTotal": 1.26
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 570
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 2,
+            "price": 40,
+            "total": 80,
+            "pctGroup": 11.76,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 16009,
+            "name": "CAKE TRUFA DE CHOCOLATE",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 5.88,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 16010,
+            "name": "CHEESE CAKE NEW YORK",
+            "qty": 2,
+            "price": 90,
+            "total": 180,
+            "pctGroup": 11.76,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 16016,
+            "name": "MACARRON CHOCOLATE",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 5.88,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 16015,
+            "name": "MCARRON MARACUYA",
+            "qty": 2,
+            "price": 30,
+            "total": 60,
+            "pctGroup": 11.76,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 16007,
+            "name": "MINICAKE DE ZANAHORIA",
+            "qty": 5,
+            "price": 60,
+            "total": 300,
+            "pctGroup": 29.41,
+            "pctTotal": 2.1
+          },
+          {
+            "clave": 16008,
+            "name": "MINICAKE RED VELVET",
+            "qty": 2,
+            "price": 85,
+            "total": 170,
+            "pctGroup": 11.76,
+            "pctTotal": 0.84
+          },
+          {
+            "clave": 16011,
+            "name": "ROSCA DE ELOTE CON ROMPOPE",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 5.88,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 16005,
+            "name": "TARTA DE CHOCOLATE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 5.88,
+            "pctTotal": 0.42
+          }
+        ],
+        "totals": {
+          "qty": 17,
+          "total": 1015
+        }
+      },
+      {
+        "id": 33,
+        "name": "TISANAS",
+        "items": [
+          {
+            "clave": 33002,
+            "name": "TISANA FRESA KIWI MORA",
+            "qty": 6,
+            "price": 75,
+            "total": 450,
+            "pctGroup": 50,
+            "pctTotal": 2.52
+          },
+          {
+            "clave": 33001,
+            "name": "TISANA MANZANA, FRESA, BUGAMBILIA ANIS",
+            "qty": 6,
+            "price": 75,
+            "total": 450,
+            "pctGroup": 50,
+            "pctTotal": 2.52
+          }
+        ],
+        "totals": {
+          "qty": 12,
+          "total": 900
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18023,
+            "name": "CLERICOT TINTO 750 ML",
+            "qty": 1,
+            "price": 312,
+            "total": 312,
+            "pctGroup": 33.33,
+            "pctTotal": 0.42
+          },
+          {
+            "clave": 18023,
+            "name": "CLERICOT TINTO 750 ML",
+            "qty": 2,
+            "price": 390,
+            "total": 780,
+            "pctGroup": 66.67,
+            "pctTotal": 0.84
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 1092
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 238,
+      "totalAmount": 21078,
+      "alimentos": {
+        "qty": 88,
+        "amount": 11073
+      },
+      "bebidas": {
+        "qty": 148,
+        "amount": 9847
+      },
+      "otros": {
+        "qty": 2,
+        "amount": 158
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-12-21/SR_2024-12-21_T271_DESKTOP-319P9AG_ef4d31/corte_caja_Turno_271_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-12-21/SR_2024-12-21_T271_DESKTOP-319P9AG_ef4d31/productosvendidos_1_271.xls"

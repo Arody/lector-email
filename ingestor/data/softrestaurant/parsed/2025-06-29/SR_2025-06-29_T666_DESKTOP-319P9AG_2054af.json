@@ -21,26 +21,92 @@
     "turno": "666",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 1,
+    "comensales": 1,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 508.62,
+    "cuentaPromedio": 508.62
+  },
+  "servicios": {
+    "comedor": 508.621003,
+    "domicilio": 0,
+    "rapido": 0.0001
+  },
+  "caja": {
+    "efectivoFinal": 0,
+    "tarjetas": 590,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -590
+  },
   "payments": [],
   "businessDate": "2025-06-29",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "29/06/2025"
     },
-    {
-      "group": "MENU DEL DIA",
-      "sku": "",
-      "name": "CHILAQUILES DIVORCIADOS",
-      "qty": 1,
-      "price": 110,
-      "amount": 110
+    "groups": [
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 100,
+            "pctTotal": 75
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 480
+        }
+      },
+      {
+        "id": 49,
+        "name": "MENU DEL DIA",
+        "items": [
+          {
+            "clave": 49021,
+            "name": "CHILAQUILES DIVORCIADOS",
+            "qty": 1,
+            "price": 110,
+            "total": 110,
+            "pctGroup": 100,
+            "pctTotal": 25
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 110
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 4,
+      "totalAmount": 590,
+      "alimentos": {
+        "qty": 4,
+        "amount": 590
+      },
+      "bebidas": {
+        "qty": 0,
+        "amount": 0
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-29/SR_2025-06-29_T666_DESKTOP-319P9AG_2054af/corte_caja_Turno_666_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-06-29/SR_2025-06-29_T666_DESKTOP-319P9AG_2054af/productosvendidos_1_666.xls"

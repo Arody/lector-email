@@ -11,9 +11,9 @@
   "totals": {
     "subtotal": 1897.41,
     "discounts": 38.96,
-    "tax": 0,
-    "netSale": 1858.45,
-    "grossSale": 1980.38
+    "tax": 297.35,
+    "netSale": 1858.451,
+    "grossSale": 2155.8
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,122 +21,250 @@
     "turno": "234",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 5,
+    "comensales": 8,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 232.31,
+    "cuentaPromedio": 371.69
+  },
+  "servicios": {
+    "comedor": 1841.3897,
+    "domicilio": 0,
+    "rapido": 56.032
+  },
+  "caja": {
+    "efectivoFinal": 175.42,
+    "tarjetas": 1980.38,
+    "propinasPagadas": 234.58,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 2.58
+  },
   "payments": [],
   "businessDate": "2024-12-03",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45334"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO KALHUA",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE CON MALVADISCO",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TEA",
-      "qty": 1,
-      "price": 27,
-      "amount": 27
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "NEW YORK STEAK & FRIES",
-      "qty": 1,
-      "price": 380,
-      "amount": 380
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "T-BONE",
-      "qty": 1,
-      "price": 430,
-      "amount": 430
-    },
-    {
-      "group": "MODIFICADORES DE BEBIDAS",
-      "sku": "",
-      "name": "TEA DE MENTA VERDE",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
-      "qty": 1,
-      "price": 28.8,
-      "amount": 28.8
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
-      "qty": 1,
-      "price": 280,
-      "amount": 280
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESE CAKE NEW YORK",
-      "qty": 1,
-      "price": 90,
-      "amount": 90
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESECAKE DE LOTUS",
-      "qty": 1,
-      "price": 135,
-      "amount": 135
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MOSTACHON DE FRESAS",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "CLERICOT TINTO 750 ML",
-      "qty": 1,
-      "price": 390,
-      "amount": 390
+    "groups": [
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 16.67,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 3033,
+            "name": "CAPUCCINO KALHUA",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 16.67,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 16.67,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 3024,
+            "name": "CHOCOLATE CON MALVADISCO",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 33.33,
+            "pctTotal": 13.33
+          },
+          {
+            "clave": 3006,
+            "name": "TEA",
+            "qty": 1,
+            "price": 27,
+            "total": 27,
+            "pctGroup": 16.67,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 357
+        }
+      },
+      {
+        "id": 11,
+        "name": "LOS FUERTES",
+        "items": [
+          {
+            "clave": 11004,
+            "name": "NEW YORK STEAK & FRIES",
+            "qty": 1,
+            "price": 380,
+            "total": 380,
+            "pctGroup": 50,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 11007,
+            "name": "T-BONE",
+            "qty": 1,
+            "price": 430,
+            "total": 430,
+            "pctGroup": 50,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 810
+        }
+      },
+      {
+        "id": 19,
+        "name": "MODIFICADORES DE BEBIDAS",
+        "items": [
+          {
+            "clave": 19003,
+            "name": "TEA DE MENTA VERDE",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 100,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 0
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14016,
+            "name": "PANQUE DE NARANJA Y ALMENDRA REBANADA",
+            "qty": 1,
+            "price": 28.8,
+            "total": 28.8,
+            "pctGroup": 100,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 28.8
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10007,
+            "name": "FETTUCCINI AL PESTO DE PEPITA & POLLO",
+            "qty": 1,
+            "price": 280,
+            "total": 280,
+            "pctGroup": 100,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 280
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16010,
+            "name": "CHEESE CAKE NEW YORK",
+            "qty": 1,
+            "price": 90,
+            "total": 90,
+            "pctGroup": 33.33,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 16035,
+            "name": "CHEESECAKE DE LOTUS",
+            "qty": 1,
+            "price": 135,
+            "total": 135,
+            "pctGroup": 33.33,
+            "pctTotal": 6.67
+          },
+          {
+            "clave": 16001,
+            "name": "MOSTACHON DE FRESAS",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 33.33,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 290
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18023,
+            "name": "CLERICOT TINTO 750 ML",
+            "qty": 1,
+            "price": 390,
+            "total": 390,
+            "pctGroup": 100,
+            "pctTotal": 6.67
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 390
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 15,
+      "totalAmount": 2155.8,
+      "alimentos": {
+        "qty": 7,
+        "amount": 1408.8
+      },
+      "bebidas": {
+        "qty": 8,
+        "amount": 747
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-12-03/SR_2024-12-03_T234_DESKTOP-319P9AG_487789/corte_caja_Turno_234_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2024-12-03/SR_2024-12-03_T234_DESKTOP-319P9AG_487789/productosvendidos_1_234.xls"

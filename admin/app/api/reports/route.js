@@ -5,12 +5,14 @@ import path from 'path';
 // Get the absolute path to the data folder from the ingestor
 const DATA_DIR = path.resolve(process.cwd(), '../ingestor/data/softrestaurant');
 const PARSED_DIR = path.join(DATA_DIR, 'parsed');
+const RAW_DIR = path.join(DATA_DIR, 'raw');
 
 export async function GET(request) {
   try {
     const { searchParams } = new URL(request.url);
       const dateFrom = searchParams.get('dateFrom');
       const dateTo = searchParams.get('dateTo');
+    const exportMode = searchParams.get('export') === 'true';
 
     const reports = [];
 
@@ -47,6 +49,15 @@ export async function GET(request) {
                   const content = await fs.readFile(filePath, 'utf8');
                   const parsed = JSON.parse(content);
                   
+                 // Check raw files completeness
+                 const rawDirPath = path.join(RAW_DIR, dateFolder, parsed.uniqueKey);
+                 let hasPdf = false, hasXls = false;
+                 try {
+                   const rawFiles = await fs.readdir(rawDirPath);
+                   hasPdf = rawFiles.some(f => f.toLowerCase().endsWith('.pdf'));
+                   hasXls = rawFiles.some(f => f.toLowerCase().endsWith('.xls') || f.toLowerCase().endsWith('.xlsx'));
+                 } catch { }
+
                   // For the list view, we don't need the FULL products list to save bandwidth.
                   const summary = {
                       uniqueKey: parsed.uniqueKey,
@@ -54,7 +65,12 @@ export async function GET(request) {
                       businessDate: parsed.businessDate,
                       period: parsed.period,
                       totals: parsed.totals,
-                      email: parsed.email
+                    metrics: parsed.metrics,
+                    servicios: parsed.servicios,
+                    caja: parsed.caja,
+                    productsSold: exportMode ? parsed.productsSold : undefined,
+                    email: parsed.email,
+                    hasRawFiles: { pdf: hasPdf, xls: hasXls }
                   };
                   reports.push(summary);
                } catch (e) {

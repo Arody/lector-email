@@ -21,34 +21,101 @@
     "turno": "812",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 1,
+    "comensales": 1,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 203.45,
+    "cuentaPromedio": 203.45
+  },
+  "servicios": {
+    "comedor": 203.451002,
+    "domicilio": 0,
+    "rapido": 0.0001
+  },
+  "caja": {
+    "efectivoFinal": 236,
+    "tarjetas": 0,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-09-07",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 2,
-      "price": 38,
-      "amount": 76
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45817"
     },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "FLAN DE LA CASA",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TIRAMISU A LA CARTA",
-      "qty": 1,
-      "price": 90,
-      "amount": 90
+    "groups": [
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 2,
+            "price": 38,
+            "total": 76,
+            "pctGroup": 100,
+            "pctTotal": 50
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 76
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16061,
+            "name": "FLAN DE LA CASA",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 50,
+            "pctTotal": 25
+          },
+          {
+            "clave": 16040,
+            "name": "TIRAMISU A LA CARTA",
+            "qty": 1,
+            "price": 90,
+            "total": 90,
+            "pctGroup": 50,
+            "pctTotal": 25
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 160
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 4,
+      "totalAmount": 236,
+      "alimentos": {
+        "qty": 4,
+        "amount": 236
+      },
+      "bebidas": {
+        "qty": 0,
+        "amount": 0
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-07/SR_2025-09-07_T812_DESKTOP-319P9AG_c2b3ba/corte_caja_Turno_812_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-07/SR_2025-09-07_T812_DESKTOP-319P9AG_c2b3ba/productosvendidos_1_812.xls"

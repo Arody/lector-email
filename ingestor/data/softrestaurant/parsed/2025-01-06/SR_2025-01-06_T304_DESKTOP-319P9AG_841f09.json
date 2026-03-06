@@ -12,8 +12,8 @@
     "subtotal": 10779.48,
     "discounts": 343.1,
     "tax": 1570.62,
-    "netSale": 10436.38,
-    "grossSale": 2561
+    "netSale": 10436.384,
+    "grossSale": 12007
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,314 +21,516 @@
     "turno": "304",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 39,
+    "comensales": 49,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 212.99,
+    "cuentaPromedio": 267.6
+  },
+  "servicios": {
+    "comedor": 3116.3828,
+    "domicilio": 0.0002,
+    "rapido": 7663.1071
+  },
+  "caja": {
+    "efectivoFinal": 9033.5,
+    "tarjetas": 2973.5,
+    "propinasPagadas": 118.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -510
+  },
   "payments": [],
   "businessDate": "2025-01-06",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CAMARÓN",
-      "qty": 1,
-      "price": 170,
-      "amount": 170
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45809"
     },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "JAMAICA CON FRESA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "BEBIDAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 3,
-      "price": 70,
-      "amount": 210
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 52,
-      "amount": 104
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE CON CARDAMOMO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "CHOCOLATE CON MALVADISCO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "CAFES",
-      "sku": "",
-      "name": "LATTE",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "ENCHILADAS SUIZAS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "DESAYUNOS",
-      "sku": "",
-      "name": "HUEVOS CHIAPANECOS",
-      "qty": 2,
-      "price": 160,
-      "amount": 320
-    },
-    {
-      "group": "ENTRADAS",
-      "sku": "",
-      "name": "ENSALADA DE FRUTOS ROJOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "EXCLUSIVO HUESPEDES STA CLARA",
-      "sku": "",
-      "name": "DESAYUNO REGIONAL",
-      "qty": 4,
-      "price": 160,
-      "amount": 640
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "XIMUY BAJ",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 1,
-      "price": 30,
-      "amount": 30
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT ALMENDRA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA DE CHOCOLATE MEDIANA",
-      "qty": 1,
-      "price": 464,
-      "amount": 464
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA DE NUTELLA IND",
-      "qty": 1,
-      "price": 88,
-      "amount": 88
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA DE NUTELLA IND",
-      "qty": 1,
-      "price": 110,
-      "amount": 110
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA ENVINADA IND 2 PX",
-      "qty": 11,
-      "price": 110,
-      "amount": 1210
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA ENVINADA MED 16 PX",
-      "qty": 2,
-      "price": 520,
-      "amount": 1040
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA FRESAS CON CREMA IND 2PX",
-      "qty": 3,
-      "price": 220,
-      "amount": 660
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA FRESAS CON CREMA MED 8 PX",
-      "qty": 1,
-      "price": 620,
-      "amount": 620
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA GLASEADA IND",
-      "qty": 3,
-      "price": 160,
-      "amount": 480
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA GLASEADA MED",
-      "qty": 2,
-      "price": 460,
-      "amount": 920
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL FAMILIAR 15 PX",
-      "qty": 2,
-      "price": 540,
-      "amount": 1080
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL IND 2PX",
-      "qty": 3,
-      "price": 90,
-      "amount": 270
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL MED 10 PX",
-      "qty": 2,
-      "price": 390,
-      "amount": 780
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRADICIONAL MED 10 PX",
-      "qty": 3,
-      "price": 312,
-      "amount": 936
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROSCA TRUFA DE CHOCOLATE IND",
-      "qty": 1,
-      "price": 220,
-      "amount": 220
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA DE LA CASA",
-      "qty": 1,
-      "price": 220,
-      "amount": 220
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINI ALFAJOR",
-      "qty": 4,
-      "price": 20,
-      "amount": 80
-    },
-    {
-      "group": "SODAS",
-      "sku": "",
-      "name": "BLUEBERRY",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "SODAS",
-      "sku": "",
-      "name": "FRESA",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
-    },
-    {
-      "group": "TISANAS",
-      "sku": "",
-      "name": "TISANA CARDAMOMO MENTA LAVANDA LIMON",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29012,
+            "name": "TACOS DE CAMARÓN",
+            "qty": 1,
+            "price": 170,
+            "total": 170,
+            "pctGroup": 100,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 170
+        }
+      },
+      {
+        "id": 6,
+        "name": "BEBIDAS",
+        "items": [
+          {
+            "clave": 6021,
+            "name": "JAMAICA CON FRESA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 50,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 90
+        }
+      },
+      {
+        "id": 3,
+        "name": "CAFES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 9.09,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 3,
+            "price": 70,
+            "total": 210,
+            "pctGroup": 27.27,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 52,
+            "total": 104,
+            "pctGroup": 18.18,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 18.18,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 3023,
+            "name": "CHOCOLATE CON CARDAMOMO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 9.09,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 3024,
+            "name": "CHOCOLATE CON MALVADISCO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 9.09,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 3018,
+            "name": "LATTE",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 9.09,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 11,
+          "total": 704
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7023,
+            "name": "ENCHILADAS SUIZAS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 50,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 2,
+            "price": 160,
+            "total": 320,
+            "pctGroup": 50,
+            "pctTotal": 2.78
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 640
+        }
+      },
+      {
+        "id": 8,
+        "name": "ENTRADAS",
+        "items": [
+          {
+            "clave": 8008,
+            "name": "ENSALADA DE FRUTOS ROJOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 34,
+        "name": "EXCLUSIVO HUESPEDES STA CLARA",
+        "items": [
+          {
+            "clave": 34003,
+            "name": "DESAYUNO REGIONAL",
+            "qty": 4,
+            "price": 160,
+            "total": 640,
+            "pctGroup": 100,
+            "pctTotal": 5.56
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 640
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6025,
+            "name": "XIMUY BAJ",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 1,
+            "price": 30,
+            "total": 30,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14003,
+            "name": "CROISSANT ALMENDRA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 1229013,
+            "name": "ROSCA DE CHOCOLATE MEDIANA",
+            "qty": 1,
+            "price": 464,
+            "total": 464,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14047,
+            "name": "ROSCA DE NUTELLA IND",
+            "qty": 1,
+            "price": 88,
+            "total": 88,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14047,
+            "name": "ROSCA DE NUTELLA IND",
+            "qty": 1,
+            "price": 110,
+            "total": 110,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14057,
+            "name": "ROSCA ENVINADA IND 2 PX",
+            "qty": 11,
+            "price": 110,
+            "total": 1210,
+            "pctGroup": 27.5,
+            "pctTotal": 15.28
+          },
+          {
+            "clave": 14055,
+            "name": "ROSCA ENVINADA MED 16 PX",
+            "qty": 2,
+            "price": 520,
+            "total": 1040,
+            "pctGroup": 5,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 14052,
+            "name": "ROSCA FRESAS CON CREMA IND 2PX",
+            "qty": 3,
+            "price": 220,
+            "total": 660,
+            "pctGroup": 7.5,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 14053,
+            "name": "ROSCA FRESAS CON CREMA MED 8 PX",
+            "qty": 1,
+            "price": 620,
+            "total": 620,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 14060,
+            "name": "ROSCA GLASEADA IND",
+            "qty": 3,
+            "price": 160,
+            "total": 480,
+            "pctGroup": 7.5,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 14061,
+            "name": "ROSCA GLASEADA MED",
+            "qty": 2,
+            "price": 460,
+            "total": 920,
+            "pctGroup": 5,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 14049,
+            "name": "ROSCA TRADICIONAL FAMILIAR 15 PX",
+            "qty": 2,
+            "price": 540,
+            "total": 1080,
+            "pctGroup": 5,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 14046,
+            "name": "ROSCA TRADICIONAL IND 2PX",
+            "qty": 3,
+            "price": 90,
+            "total": 270,
+            "pctGroup": 7.5,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 14048,
+            "name": "ROSCA TRADICIONAL MED 10 PX",
+            "qty": 2,
+            "price": 390,
+            "total": 780,
+            "pctGroup": 5,
+            "pctTotal": 2.78
+          },
+          {
+            "clave": 14048,
+            "name": "ROSCA TRADICIONAL MED 10 PX",
+            "qty": 3,
+            "price": 312,
+            "total": 936,
+            "pctGroup": 7.5,
+            "pctTotal": 4.17
+          },
+          {
+            "clave": 14050,
+            "name": "ROSCA TRUFA DE CHOCOLATE IND",
+            "qty": 1,
+            "price": 220,
+            "total": 220,
+            "pctGroup": 2.5,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 40,
+          "total": 9063
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30001,
+            "name": "PIZZA DE LA CASA",
+            "qty": 1,
+            "price": 220,
+            "total": 220,
+            "pctGroup": 100,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 220
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16047,
+            "name": "MINI ALFAJOR",
+            "qty": 4,
+            "price": 20,
+            "total": 80,
+            "pctGroup": 100,
+            "pctTotal": 5.56
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 80
+        }
+      },
+      {
+        "id": 25,
+        "name": "SODAS",
+        "items": [
+          {
+            "clave": 25003,
+            "name": "BLUEBERRY",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 50,
+            "pctTotal": 1.39
+          },
+          {
+            "clave": 25002,
+            "name": "FRESA",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 50,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 110
+        }
+      },
+      {
+        "id": 33,
+        "name": "TISANAS",
+        "items": [
+          {
+            "clave": 33004,
+            "name": "TISANA CARDAMOMO MENTA LAVANDA LIMON",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 100,
+            "pctTotal": 1.39
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 70
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 72,
+      "totalAmount": 12007,
+      "alimentos": {
+        "qty": 55,
+        "amount": 10973
+      },
+      "bebidas": {
+        "qty": 17,
+        "amount": 1034
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-01-06/SR_2025-01-06_T304_DESKTOP-319P9AG_841f09/corte_caja_Turno_304_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-01-06/SR_2025-01-06_T304_DESKTOP-319P9AG_841f09/productosvendidos_1_304.xls"

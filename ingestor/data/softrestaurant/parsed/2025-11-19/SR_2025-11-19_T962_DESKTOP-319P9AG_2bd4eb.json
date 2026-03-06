@@ -12,8 +12,8 @@
     "subtotal": 4633.62,
     "discounts": 29.31,
     "tax": 736.69,
-    "netSale": 4604.31,
-    "grossSale": 2026.25
+    "netSale": 4604.313,
+    "grossSale": 5341
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,258 +21,453 @@
     "turno": "962",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 13,
+    "comensales": 25,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 184.17136,
+    "cuentaPromedio": 354.18
+  },
+  "servicios": {
+    "comedor": 4581.9098,
+    "domicilio": 0,
+    "rapido": 51.721
+  },
+  "caja": {
+    "efectivoFinal": 3178.75,
+    "tarjetas": 2026.25215,
+    "propinasPagadas": 226.25,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-11-19",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE CECINA",
-      "qty": 1,
-      "price": 140,
-      "amount": 140
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "18/11/2025"
     },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 9,
-      "price": 50,
-      "amount": 450
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO BAYLES",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO GOURMET",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 2,
-      "price": 70,
-      "amount": 140
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "TÉ",
-      "qty": 3,
-      "price": 45,
-      "amount": 135
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "AGUA DE MARACUYA",
-      "qty": 2,
-      "price": 45,
-      "amount": 90
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE DE CAFE",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE MOKA",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "HORCHATA DE LA CASA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "CERVEZAS",
-      "sku": "",
-      "name": "HEINEKEN 0",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "GIN TONIC",
-      "qty": 1,
-      "price": 165,
-      "amount": 165
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MARGARITA CLASICA",
-      "qty": 3,
-      "price": 140,
-      "amount": 420
-    },
-    {
-      "group": "CONVENIOS",
-      "sku": "",
-      "name": "CAFE REFIL",
-      "qty": 5,
-      "price": 50,
-      "amount": 250
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 2,
-      "price": 40,
-      "amount": 80
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA PAPPERONI",
-      "qty": 1,
-      "price": 136,
-      "amount": 136
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA PAPPERONI",
-      "qty": 1,
-      "price": 170,
-      "amount": 170
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "SPRITE",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "REFESCOS",
-      "sku": "",
-      "name": "TOPO CHICO GASIFICADO",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "MOLE CHIAPANECO",
-      "qty": 5,
-      "price": 190,
-      "amount": 950
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CUPCAKE GOURMET",
-      "qty": 2,
-      "price": 45,
-      "amount": 90
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE DE ZANAHORIA",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE RED VELVET",
-      "qty": 2,
-      "price": 85,
-      "amount": 170
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MOSTACHON DE FRESAS",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE CHOCOLATE",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "COPA DE CANTAGUA",
-      "qty": 4,
-      "price": 140,
-      "amount": 560
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 29011,
+            "name": "TACOS DE CECINA",
+            "qty": 1,
+            "price": 140,
+            "total": 140,
+            "pctGroup": 100,
+            "pctTotal": 1.54
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 140
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 9,
+            "price": 50,
+            "total": 450,
+            "pctGroup": 42.86,
+            "pctTotal": 13.85
+          },
+          {
+            "clave": 3034,
+            "name": "CAPUCCINO BAYLES",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 4.76,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 9.52,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 3035,
+            "name": "CAPUCCINO GOURMET",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 4.76,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 2,
+            "price": 70,
+            "total": 140,
+            "pctGroup": 9.52,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 9.52,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 4.76,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 3006,
+            "name": "TÉ",
+            "qty": 3,
+            "price": 45,
+            "total": 135,
+            "pctGroup": 14.29,
+            "pctTotal": 4.62
+          }
+        ],
+        "totals": {
+          "qty": 21,
+          "total": 1210
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6020,
+            "name": "AGUA DE MARACUYA",
+            "qty": 2,
+            "price": 45,
+            "total": 90,
+            "pctGroup": 33.33,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 27001,
+            "name": "FRAPPE DE CAFE",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 33.33,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 3030,
+            "name": "FRAPPE MOKA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 6026,
+            "name": "HORCHATA DE LA CASA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 16.67,
+            "pctTotal": 1.54
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 360
+        }
+      },
+      {
+        "id": 4,
+        "name": "CERVEZAS",
+        "items": [
+          {
+            "clave": 4006,
+            "name": "HEINEKEN 0",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 100,
+            "pctTotal": 3.08
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 100
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5029,
+            "name": "GIN TONIC",
+            "qty": 1,
+            "price": 165,
+            "total": 165,
+            "pctGroup": 25,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 5003,
+            "name": "MARGARITA CLASICA",
+            "qty": 3,
+            "price": 140,
+            "total": 420,
+            "pctGroup": 75,
+            "pctTotal": 4.62
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 585
+        }
+      },
+      {
+        "id": 52,
+        "name": "CONVENIOS",
+        "items": [
+          {
+            "clave": 52010,
+            "name": "CAFE REFIL",
+            "qty": 5,
+            "price": 50,
+            "total": 250,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 250
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 25,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 14007,
+            "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 25,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 2,
+            "price": 40,
+            "total": 80,
+            "pctGroup": 50,
+            "pctTotal": 3.08
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 195
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30003,
+            "name": "PIZZA PAPPERONI",
+            "qty": 1,
+            "price": 136,
+            "total": 136,
+            "pctGroup": 50,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 30003,
+            "name": "PIZZA PAPPERONI",
+            "qty": 1,
+            "price": 170,
+            "total": 170,
+            "pctGroup": 50,
+            "pctTotal": 1.54
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 306
+        }
+      },
+      {
+        "id": 2,
+        "name": "REFESCOS",
+        "items": [
+          {
+            "clave": 2007,
+            "name": "SPRITE",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 50,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 2008,
+            "name": "TOPO CHICO GASIFICADO",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 50,
+            "pctTotal": 1.54
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 110
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31003,
+            "name": "MOLE CHIAPANECO",
+            "qty": 5,
+            "price": 190,
+            "total": 950,
+            "pctGroup": 100,
+            "pctTotal": 7.69
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 950
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16052,
+            "name": "CUPCAKE GOURMET",
+            "qty": 2,
+            "price": 45,
+            "total": 90,
+            "pctGroup": 22.22,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 16007,
+            "name": "MINICAKE DE ZANAHORIA",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 22.22,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 16008,
+            "name": "MINICAKE RED VELVET",
+            "qty": 2,
+            "price": 85,
+            "total": 170,
+            "pctGroup": 22.22,
+            "pctTotal": 3.08
+          },
+          {
+            "clave": 16001,
+            "name": "MOSTACHON DE FRESAS",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 11.11,
+            "pctTotal": 1.54
+          },
+          {
+            "clave": 16005,
+            "name": "TARTA DE CHOCOLATE",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 22.22,
+            "pctTotal": 3.08
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 575
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18008,
+            "name": "COPA DE CANTAGUA",
+            "qty": 4,
+            "price": 140,
+            "total": 560,
+            "pctGroup": 100,
+            "pctTotal": 6.15
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 560
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 65,
+      "totalAmount": 5341,
+      "alimentos": {
+        "qty": 21,
+        "amount": 2166
+      },
+      "bebidas": {
+        "qty": 39,
+        "amount": 2925
+      },
+      "otros": {
+        "qty": 5,
+        "amount": 250
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-11-19/SR_2025-11-19_T962_DESKTOP-319P9AG_2bd4eb/corte_caja_Turno_962_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-11-19/SR_2025-11-19_T962_DESKTOP-319P9AG_2bd4eb/productosvendidos_1_962.xls"

@@ -12,8 +12,8 @@
     "subtotal": 2903.46,
     "discounts": 28.97,
     "tax": 459.91,
-    "netSale": 2874.49,
-    "grossSale": 1953.5
+    "netSale": 2874.492,
+    "grossSale": 3334.4
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,210 +21,379 @@
     "turno": "860",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 10,
+    "comensales": 14,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 205.32134,
+    "cuentaPromedio": 287.45
+  },
+  "servicios": {
+    "comedor": 2800.0196,
+    "domicilio": 0,
+    "rapido": 103.453
+  },
+  "caja": {
+    "efectivoFinal": 1246.5,
+    "tarjetas": 1953.5,
+    "propinasPagadas": 163.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0.5
+  },
   "payments": [],
   "businessDate": "2025-09-30",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "MENÚ COLABORADOR",
-      "qty": 1,
-      "price": 0,
-      "amount": 0
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "29/09/2025"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "TACOS DE POLLO",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE CON CARDAMOMO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "CHOCOLATE CON MALVADISCO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS CALIENTES",
-      "sku": "",
-      "name": "LATTE DESLACTOSADO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "AGUA CIEL NATURAL",
-      "qty": 3,
-      "price": 40,
-      "amount": 120
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA",
-      "qty": 1,
-      "price": 45,
-      "amount": 45
-    },
-    {
-      "group": "EXTRAS DE ALIMENTOS",
-      "sku": "",
-      "name": "EXTRA DE PAPAS A LA FRANCESA",
-      "qty": 1,
-      "price": 35,
-      "amount": 35
-    },
-    {
-      "group": "FRAPPES",
-      "sku": "",
-      "name": "CAFE",
-      "qty": 2,
-      "price": 75,
-      "amount": 150
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 1,
-      "price": 32,
-      "amount": 32
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CONCHAS DE VAINILLA DE 50GR",
-      "qty": 3,
-      "price": 24,
-      "amount": 72
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "CROISSANT CLASICO",
-      "qty": 1,
-      "price": 30.4,
-      "amount": 30.4
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "MANTECADA DE NUEZ",
-      "qty": 2,
-      "price": 35,
-      "amount": 70
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN DE MUERTO TRADICIONAL (C/AZUCAR)",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN DE MUETO DE CARDAMOMO",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA HAWAIANA",
-      "qty": 1,
-      "price": 180,
-      "amount": 180
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "PIPIAN ROJO",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "SOPA DE PAN",
-      "qty": 2,
-      "price": 150,
-      "amount": 300
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "PAN DE MUERTO NUTELLA",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "PAY DE QUESO",
-      "qty": 1,
-      "price": 60,
-      "amount": 60
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE COCO CON DULCE DE LECHE",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "CLERICOT TINTO 750 ML",
-      "qty": 2,
-      "price": 390,
-      "amount": 780
-    },
-    {
-      "group": "VINOS",
-      "sku": "",
-      "name": "COPA DE ADOBE MERLOT",
-      "qty": 2,
-      "price": 220,
-      "amount": 440
+    "groups": [
+      {
+        "id": 12,
+        "name": "A TODA HORA",
+        "items": [
+          {
+            "clave": 12046,
+            "name": "MENÚ COLABORADOR",
+            "qty": 1,
+            "price": 0,
+            "total": 0,
+            "pctGroup": 50,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 29001,
+            "name": "TACOS DE POLLO",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 50,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 120
+        }
+      },
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 16.67,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 33.33,
+            "pctTotal": 5.71
+          },
+          {
+            "clave": 3023,
+            "name": "CHOCOLATE CON CARDAMOMO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 3024,
+            "name": "CHOCOLATE CON MALVADISCO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 3017,
+            "name": "LATTE DESLACTOSADO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 415
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6005,
+            "name": "AGUA CIEL NATURAL",
+            "qty": 3,
+            "price": 40,
+            "total": 120,
+            "pctGroup": 75,
+            "pctTotal": 8.57
+          },
+          {
+            "clave": 6001,
+            "name": "LIMONADA",
+            "qty": 1,
+            "price": 45,
+            "total": 45,
+            "pctGroup": 25,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 165
+        }
+      },
+      {
+        "id": 13,
+        "name": "EXTRAS DE ALIMENTOS",
+        "items": [
+          {
+            "clave": 13008,
+            "name": "EXTRA DE PAPAS A LA FRANCESA",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 100,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 35
+        }
+      },
+      {
+        "id": 27,
+        "name": "FRAPPES",
+        "items": [
+          {
+            "clave": 27001,
+            "name": "CAFE",
+            "qty": 2,
+            "price": 75,
+            "total": 150,
+            "pctGroup": 100,
+            "pctTotal": 5.71
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 150
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 1,
+            "price": 32,
+            "total": 32,
+            "pctGroup": 11.11,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 14013,
+            "name": "CONCHAS DE VAINILLA DE 50GR",
+            "qty": 3,
+            "price": 24,
+            "total": 72,
+            "pctGroup": 33.33,
+            "pctTotal": 8.57
+          },
+          {
+            "clave": 14002,
+            "name": "CROISSANT CLASICO",
+            "qty": 1,
+            "price": 30.4,
+            "total": 30.4,
+            "pctGroup": 11.11,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 14030,
+            "name": "MANTECADA DE NUEZ",
+            "qty": 2,
+            "price": 35,
+            "total": 70,
+            "pctGroup": 22.22,
+            "pctTotal": 5.71
+          },
+          {
+            "clave": 14027,
+            "name": "PAN DE MUERTO TRADICIONAL (C/AZUCAR)",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 11.11,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 14091,
+            "name": "PAN DE MUETO DE CARDAMOMO",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 11.11,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 9,
+          "total": 314.4
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30006,
+            "name": "PIZZA HAWAIANA",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 100,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 180
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31005,
+            "name": "PIPIAN ROJO",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 33.33,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 31002,
+            "name": "SOPA DE PAN",
+            "qty": 2,
+            "price": 150,
+            "total": 300,
+            "pctGroup": 66.67,
+            "pctTotal": 5.71
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 490
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16077,
+            "name": "PAN DE MUERTO NUTELLA",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 33.33,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 16081,
+            "name": "PAY DE QUESO",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 33.33,
+            "pctTotal": 2.86
+          },
+          {
+            "clave": 16039,
+            "name": "TARTA DE COCO CON DULCE DE LECHE",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 33.33,
+            "pctTotal": 2.86
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 245
+        }
+      },
+      {
+        "id": 18,
+        "name": "VINOS",
+        "items": [
+          {
+            "clave": 18023,
+            "name": "CLERICOT TINTO 750 ML",
+            "qty": 2,
+            "price": 390,
+            "total": 780,
+            "pctGroup": 50,
+            "pctTotal": 5.71
+          },
+          {
+            "clave": 18035,
+            "name": "COPA DE ADOBE MERLOT",
+            "qty": 2,
+            "price": 220,
+            "total": 440,
+            "pctGroup": 50,
+            "pctTotal": 5.71
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 1220
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 35,
+      "totalAmount": 3334.4,
+      "alimentos": {
+        "qty": 19,
+        "amount": 1384.4
+      },
+      "bebidas": {
+        "qty": 16,
+        "amount": 1950
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-30/SR_2025-09-30_T860_DESKTOP-319P9AG_14f518/corte_caja_Turno_860_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-09-30/SR_2025-09-30_T860_DESKTOP-319P9AG_14f518/productosvendidos_1_860.xls"

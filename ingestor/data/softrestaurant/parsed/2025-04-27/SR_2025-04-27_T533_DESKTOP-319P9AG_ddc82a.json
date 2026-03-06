@@ -21,26 +21,92 @@
     "turno": "533",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 2,
+    "comensales": 2,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 34.49,
+    "cuentaPromedio": 34.49
+  },
+  "servicios": {
+    "comedor": 0.0003,
+    "domicilio": 0,
+    "rapido": 68.971001
+  },
+  "caja": {
+    "efectivoFinal": 30,
+    "tarjetas": 50,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": -80
+  },
   "payments": [],
   "businessDate": "2025-04-27",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 50,
-      "amount": 50
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "27/04/2025"
     },
-    {
-      "group": "RENTA DE BAÑO",
-      "sku": "",
-      "name": "ENTRADA DE BAÑO",
-      "qty": 3,
-      "price": 10,
-      "amount": 30
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 50,
+            "total": 50,
+            "pctGroup": 100,
+            "pctTotal": 25
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 50
+        }
+      },
+      {
+        "id": 39,
+        "name": "RENTA DE BAÑO",
+        "items": [
+          {
+            "clave": 39001,
+            "name": "ENTRADA DE BAÑO",
+            "qty": 3,
+            "price": 10,
+            "total": 30,
+            "pctGroup": 100,
+            "pctTotal": 75
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 30
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 4,
+      "totalAmount": 80,
+      "alimentos": {
+        "qty": 0,
+        "amount": 0
+      },
+      "bebidas": {
+        "qty": 4,
+        "amount": 80
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-27/SR_2025-04-27_T533_DESKTOP-319P9AG_ddc82a/corte_caja_Turno_533_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-27/SR_2025-04-27_T533_DESKTOP-319P9AG_ddc82a/productosvendidos_1_533.xls"

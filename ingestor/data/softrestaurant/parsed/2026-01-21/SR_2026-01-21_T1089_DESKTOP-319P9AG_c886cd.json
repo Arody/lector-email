@@ -12,8 +12,8 @@
     "subtotal": 3090.52,
     "discounts": 0,
     "tax": 494.48,
-    "netSale": 3090.52,
-    "grossSale": 2998.5
+    "netSale": 3090.522,
+    "grossSale": 3585
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,194 +21,371 @@
     "turno": "1089",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 8,
+    "comensales": 15,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 206.03,
+    "cuentaPromedio": 386.32
+  },
+  "servicios": {
+    "comedor": 2900.8693,
+    "domicilio": 0,
+    "rapido": 189.666
+  },
+  "caja": {
+    "efectivoFinal": 586.5,
+    "tarjetas": 2998.5,
+    "propinasPagadas": 258.5,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0.5
+  },
   "payments": [],
   "businessDate": "2026-01-21",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAFE AMERICANO GOURMET",
-      "qty": 1,
-      "price": 55,
-      "amount": 55
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "20/01/2026"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO CLASICO",
-      "qty": 4,
-      "price": 60,
-      "amount": 240
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCCINO KALHUA",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CAPUCHINO DESLACTOSADO",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATE ARTESANAL",
-      "qty": 1,
-      "price": 65,
-      "amount": 65
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "AGUA DE MARACUYA",
-      "qty": 3,
-      "price": 45,
-      "amount": 135
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "FRAPPE DE CARAMELO",
-      "qty": 1,
-      "price": 75,
-      "amount": 75
-    },
-    {
-      "group": "BEBIDAS FRIAS",
-      "sku": "",
-      "name": "LIMONADA MINERAL",
-      "qty": 2,
-      "price": 50,
-      "amount": 100
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "GIN TONIC",
-      "qty": 1,
-      "price": 130,
-      "amount": 130
-    },
-    {
-      "group": "COCTELERIA",
-      "sku": "",
-      "name": "MARGARITA FRUTAL",
-      "qty": 3,
-      "price": 150,
-      "amount": 450
-    },
-    {
-      "group": "ENTRADAS",
-      "sku": "",
-      "name": "ENSALADA DE FRUTOS ROJOS",
-      "qty": 1,
-      "price": 160,
-      "amount": 160
-    },
-    {
-      "group": "JUGOS",
-      "sku": "",
-      "name": "XIMUY BAJ",
-      "qty": 2,
-      "price": 60,
-      "amount": 120
-    },
-    {
-      "group": "LOS FUERTES",
-      "sku": "",
-      "name": "T-BONE",
-      "qty": 1,
-      "price": 430,
-      "amount": 430
-    },
-    {
-      "group": "PANADERIA DULCE",
-      "sku": "",
-      "name": "PAN SUIZO RELLENO DE CHOCOLATE",
-      "qty": 1,
-      "price": 70,
-      "amount": 70
-    },
-    {
-      "group": "PASTAS",
-      "sku": "",
-      "name": "FETTUCCINI DE QUESOS ARTESANALES",
-      "qty": 1,
-      "price": 220,
-      "amount": 220
-    },
-    {
-      "group": "PIZZAS",
-      "sku": "",
-      "name": "PIZZA DE LA CASA",
-      "qty": 1,
-      "price": 220,
-      "amount": 220
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "ASADO COLETO",
-      "qty": 1,
-      "price": 240,
-      "amount": 240
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "CREMA DE CHIPILIN",
-      "qty": 1,
-      "price": 120,
-      "amount": 120
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "MOLE CHIAPANECO",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "REGIONALES",
-      "sku": "",
-      "name": "PIPIAN VERDE",
-      "qty": 1,
-      "price": 190,
-      "amount": 190
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "ALFAJOR DULCE DE LECHE",
-      "qty": 1,
-      "price": 40,
-      "amount": 40
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESECAKE DE CHOCOLATE",
-      "qty": 1,
-      "price": 95,
-      "amount": 95
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE RED VELVET",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 1,
+            "price": 55,
+            "total": 55,
+            "pctGroup": 12.5,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3002,
+            "name": "CAPUCCINO CLASICO",
+            "qty": 4,
+            "price": 60,
+            "total": 240,
+            "pctGroup": 50,
+            "pctTotal": 12.5
+          },
+          {
+            "clave": 3033,
+            "name": "CAPUCCINO KALHUA",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 12.5,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3015,
+            "name": "CAPUCHINO DESLACTOSADO",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 12.5,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 3021,
+            "name": "CHOCOLATE ARTESANAL",
+            "qty": 1,
+            "price": 65,
+            "total": 65,
+            "pctGroup": 12.5,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 8,
+          "total": 515
+        }
+      },
+      {
+        "id": 47,
+        "name": "BEBIDAS FRIAS",
+        "items": [
+          {
+            "clave": 6020,
+            "name": "AGUA DE MARACUYA",
+            "qty": 3,
+            "price": 45,
+            "total": 135,
+            "pctGroup": 50,
+            "pctTotal": 9.38
+          },
+          {
+            "clave": 27006,
+            "name": "FRAPPE DE CARAMELO",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 16.67,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 6006,
+            "name": "LIMONADA MINERAL",
+            "qty": 2,
+            "price": 50,
+            "total": 100,
+            "pctGroup": 33.33,
+            "pctTotal": 6.25
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 310
+        }
+      },
+      {
+        "id": 5,
+        "name": "COCTELERIA",
+        "items": [
+          {
+            "clave": 5029,
+            "name": "GIN TONIC",
+            "qty": 1,
+            "price": 130,
+            "total": 130,
+            "pctGroup": 25,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 5023,
+            "name": "MARGARITA FRUTAL",
+            "qty": 3,
+            "price": 150,
+            "total": 450,
+            "pctGroup": 75,
+            "pctTotal": 9.38
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 580
+        }
+      },
+      {
+        "id": 8,
+        "name": "ENTRADAS",
+        "items": [
+          {
+            "clave": 8008,
+            "name": "ENSALADA DE FRUTOS ROJOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 160
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6025,
+            "name": "XIMUY BAJ",
+            "qty": 2,
+            "price": 60,
+            "total": 120,
+            "pctGroup": 100,
+            "pctTotal": 6.25
+          }
+        ],
+        "totals": {
+          "qty": 2,
+          "total": 120
+        }
+      },
+      {
+        "id": 11,
+        "name": "LOS FUERTES",
+        "items": [
+          {
+            "clave": 11007,
+            "name": "T-BONE",
+            "qty": 1,
+            "price": 430,
+            "total": 430,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 430
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 1,
+            "price": 70,
+            "total": 70,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 70
+        }
+      },
+      {
+        "id": 10,
+        "name": "PASTAS",
+        "items": [
+          {
+            "clave": 10005,
+            "name": "FETTUCCINI DE QUESOS ARTESANALES",
+            "qty": 1,
+            "price": 220,
+            "total": 220,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 220
+        }
+      },
+      {
+        "id": 30,
+        "name": "PIZZAS",
+        "items": [
+          {
+            "clave": 30001,
+            "name": "PIZZA DE LA CASA",
+            "qty": 1,
+            "price": 220,
+            "total": 220,
+            "pctGroup": 100,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 220
+        }
+      },
+      {
+        "id": 31,
+        "name": "REGIONALES",
+        "items": [
+          {
+            "clave": 31004,
+            "name": "ASADO COLETO",
+            "qty": 1,
+            "price": 240,
+            "total": 240,
+            "pctGroup": 25,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 31001,
+            "name": "CREMA DE CHIPILIN",
+            "qty": 1,
+            "price": 120,
+            "total": 120,
+            "pctGroup": 25,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 31003,
+            "name": "MOLE CHIAPANECO",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 25,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 31006,
+            "name": "PIPIAN VERDE",
+            "qty": 1,
+            "price": 190,
+            "total": 190,
+            "pctGroup": 25,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 740
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16013,
+            "name": "ALFAJOR DULCE DE LECHE",
+            "qty": 1,
+            "price": 40,
+            "total": 40,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 16059,
+            "name": "CHEESECAKE DE CHOCOLATE",
+            "qty": 1,
+            "price": 95,
+            "total": 95,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          },
+          {
+            "clave": 16008,
+            "name": "MINICAKE RED VELVET",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 33.33,
+            "pctTotal": 3.13
+          }
+        ],
+        "totals": {
+          "qty": 3,
+          "total": 220
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 32,
+      "totalAmount": 3585,
+      "alimentos": {
+        "qty": 12,
+        "amount": 2060
+      },
+      "bebidas": {
+        "qty": 20,
+        "amount": 1525
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-21/SR_2026-01-21_T1089_DESKTOP-319P9AG_c886cd/corte_caja_Turno_1089_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-01-21/SR_2026-01-21_T1089_DESKTOP-319P9AG_c886cd/productosvendidos_1_1089.xls"

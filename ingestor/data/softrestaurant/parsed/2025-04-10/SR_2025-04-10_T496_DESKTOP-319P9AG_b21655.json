@@ -12,8 +12,8 @@
     "subtotal": 400.86,
     "discounts": 0,
     "tax": 64.14,
-    "netSale": 400.86,
-    "grossSale": 40
+    "netSale": 400.861,
+    "grossSale": 465
   },
   "meta": {
     "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
@@ -21,50 +21,119 @@
     "turno": "496",
     "cajero": ""
   },
+  "metrics": {
+    "cuentas": 6,
+    "comensales": 6,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 66.81,
+    "cuentaPromedio": 66.81
+  },
+  "servicios": {
+    "comedor": 0.0002,
+    "domicilio": 0,
+    "rapido": 400.861002
+  },
+  "caja": {
+    "efectivoFinal": 425,
+    "tarjetas": 40,
+    "propinasPagadas": 0,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
   "payments": [],
   "businessDate": "2025-04-10",
-  "productsSold": [
-    {
-      "group": "",
-      "sku": "",
-      "name": "CHOCOLATIN",
-      "qty": 2,
-      "price": 40,
-      "amount": 80
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "45965"
     },
-    {
-      "group": "",
-      "sku": "",
-      "name": "ROLL DE ARANDANO Y NUEZ",
-      "qty": 2,
-      "price": 40,
-      "amount": 80
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "CHEESE CAKE NEW YORK",
-      "qty": 1,
-      "price": 90,
-      "amount": 90
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "MINICAKE RED VELVET",
-      "qty": 1,
-      "price": 85,
-      "amount": 85
-    },
-    {
-      "group": "REPOSTERIA",
-      "sku": "",
-      "name": "TARTA DE CHOCOLATE",
-      "qty": 2,
-      "price": 65,
-      "amount": 130
+    "groups": [
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 14005,
+            "name": "CHOCOLATIN",
+            "qty": 2,
+            "price": 40,
+            "total": 80,
+            "pctGroup": 50,
+            "pctTotal": 25
+          },
+          {
+            "clave": 14004,
+            "name": "ROLL DE ARANDANO Y NUEZ",
+            "qty": 2,
+            "price": 40,
+            "total": 80,
+            "pctGroup": 50,
+            "pctTotal": 25
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 160
+        }
+      },
+      {
+        "id": 16,
+        "name": "REPOSTERIA",
+        "items": [
+          {
+            "clave": 16010,
+            "name": "CHEESE CAKE NEW YORK",
+            "qty": 1,
+            "price": 90,
+            "total": 90,
+            "pctGroup": 25,
+            "pctTotal": 12.5
+          },
+          {
+            "clave": 16008,
+            "name": "MINICAKE RED VELVET",
+            "qty": 1,
+            "price": 85,
+            "total": 85,
+            "pctGroup": 25,
+            "pctTotal": 12.5
+          },
+          {
+            "clave": 16005,
+            "name": "TARTA DE CHOCOLATE",
+            "qty": 2,
+            "price": 65,
+            "total": 130,
+            "pctGroup": 50,
+            "pctTotal": 25
+          }
+        ],
+        "totals": {
+          "qty": 4,
+          "total": 305
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 8,
+      "totalAmount": 465,
+      "alimentos": {
+        "qty": 8,
+        "amount": 465
+      },
+      "bebidas": {
+        "qty": 0,
+        "amount": 0
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
     }
-  ],
+  },
   "files": {
     "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-10/SR_2025-04-10_T496_DESKTOP-319P9AG_b21655/corte_caja_Turno_496_Empresa_1.pdf",
     "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2025-04-10/SR_2025-04-10_T496_DESKTOP-319P9AG_b21655/productosvendidos_1_496.xls"
