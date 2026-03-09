@@ -25,15 +25,33 @@ export async function GET() {
 }
 
 // POST: Start backfill
-export async function POST() {
+export async function POST(req) {
   const progress = await getProgress();
 
   if (progress.status === 'processing' || progress.status === 'searching' || progress.status === 'connecting') {
     return NextResponse.json({ success: false, error: 'Backfill ya está en ejecución', data: progress }, { status: 409 });
   }
 
+  let startDate = null;
+  let endDate = null;
+  try {
+    const body = await req.json();
+    startDate = body.startDate;
+    endDate = body.endDate;
+  } catch (e) {
+    // Ignorar si no hay body
+  }
+
+  const args = ['src/backfill-runner.js'];
+  if (startDate) {
+    args.push('--start', startDate);
+  }
+  if (endDate) {
+    args.push('--end', endDate);
+  }
+
   // Spawn the backfill runner as a detached child process
-  const child = spawn('node', ['src/backfill-runner.js'], {
+  const child = spawn('node', args, {
     cwd: INGESTOR_DIR,
     detached: true,
     stdio: ['ignore', 'pipe', 'pipe'],

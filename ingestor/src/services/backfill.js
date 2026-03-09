@@ -36,7 +36,7 @@ class BackfillService {
     return new Promise(resolve => setTimeout(resolve, ms));
   }
 
-  async run() {
+  async run(options = {}) {
     if (this.running) {
       console.log('[Backfill] Ya hay un proceso de backfill en ejecución.');
       return { error: 'already_running' };
@@ -76,6 +76,18 @@ class BackfillService {
           from: config.imap.sender,
           subject: config.imap.subject
         };
+
+        if (options.startDate) {
+          searchCriteria.since = new Date(options.startDate);
+          console.log(`[Backfill] Filtrando correos DESDE: ${options.startDate}`);
+        }
+
+        if (options.endDate) {
+          const end = new Date(options.endDate);
+          end.setDate(end.getDate() + 1); // before is strictly less than, so add 1 day to include the end date
+          searchCriteria.before = end;
+          console.log(`[Backfill] Filtrando correos HASTA: ${options.endDate}`);
+        }
         
         console.log('[Backfill] Buscando todos los correos que coincidan...');
         progress.status = 'searching';

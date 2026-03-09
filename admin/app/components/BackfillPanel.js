@@ -8,6 +8,9 @@ export default function BackfillPanel() {
   const [loading, setLoading] = useState(false);
   const intervalRef = useRef(null);
 
+  const [startDate, setStartDate] = useState('');
+  const [endDate, setEndDate] = useState('');
+
   const fetchProgress = async () => {
     try {
       const res = await fetch('/api/backfill');
@@ -33,7 +36,11 @@ export default function BackfillPanel() {
   const startBackfill = async () => {
     setLoading(true);
     try {
-      await fetch('/api/backfill', { method: 'POST' });
+      await fetch('/api/backfill', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ startDate, endDate })
+      });
       // Start polling
       setTimeout(fetchProgress, 1000);
     } catch (err) {
@@ -85,31 +92,55 @@ export default function BackfillPanel() {
   return (
     <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
       <div className="p-6">
-        <div className="flex items-center justify-between mb-4">
+        <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-4">
           <div>
             <h3 className="text-lg font-semibold text-gray-900">Backfill Histórico</h3>
-            <p className="text-sm text-gray-500 mt-0.5">Procesar correos anteriores pendientes en lotes</p>
+            <p className="text-sm text-gray-500 mt-0.5">Recuperar correos que no fueron procesados o extraer por fechas.</p>
           </div>
-          <div className="flex space-x-2">
-            {!isRunning && (
-              <button
-                onClick={startBackfill}
-                disabled={loading}
-                className="inline-flex items-center px-4 py-2 rounded-lg text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 transition-colors disabled:opacity-50"
-              >
-                {isDone ? <RefreshCcw size={16} className="mr-2" /> : <Play size={16} className="mr-2" />}
-                {isDone ? 'Re-ejecutar' : 'Iniciar Backfill'}
-              </button>
-            )}
-            {isRunning && (
-              <button
-                onClick={stopBackfill}
-                disabled={loading}
-                className="inline-flex items-center px-4 py-2 rounded-lg text-sm font-semibold text-white bg-red-600 hover:bg-red-700 transition-colors disabled:opacity-50"
-              >
-                <Square size={16} className="mr-2" /> Detener
-              </button>
-            )}
+
+          <div className="flex flex-col sm:flex-row gap-3 items-end sm:items-center">
+            <div className="flex flex-col">
+              <label className="text-xs font-medium text-gray-500 mb-1">Desde</label>
+              <input
+                type="date"
+                value={startDate}
+                onChange={(e) => setStartDate(e.target.value)}
+                disabled={isRunning}
+                className="px-3 py-1.5 border border-gray-200 rounded-lg text-sm text-gray-700 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
+              />
+            </div>
+            <div className="flex flex-col">
+              <label className="text-xs font-medium text-gray-500 mb-1">Hasta</label>
+              <input
+                type="date"
+                value={endDate}
+                onChange={(e) => setEndDate(e.target.value)}
+                disabled={isRunning}
+                className="px-3 py-1.5 border border-gray-200 rounded-lg text-sm text-gray-700 bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:opacity-50"
+              />
+            </div>
+
+            <div className="flex space-x-2 mt-2 sm:mt-0 pt-0 sm:pt-4">
+              {!isRunning && (
+                <button
+                  onClick={startBackfill}
+                  disabled={loading}
+                  className="inline-flex items-center px-4 py-2 h-[38px] rounded-lg text-sm font-semibold text-white bg-blue-600 hover:bg-blue-700 transition-colors disabled:opacity-50 whitespace-nowrap"
+                >
+                  {isDone ? <RefreshCcw size={16} className="mr-2" /> : <Play size={16} className="mr-2" />}
+                  {isDone ? 'Re-ejecutar' : 'Iniciar'}
+                </button>
+              )}
+              {isRunning && (
+                <button
+                  onClick={stopBackfill}
+                  disabled={loading}
+                  className="inline-flex items-center px-4 py-2 h-[38px] rounded-lg text-sm font-semibold text-white bg-red-600 hover:bg-red-700 transition-colors disabled:opacity-50 whitespace-nowrap"
+                >
+                  <Square size={16} className="mr-2" /> Detener
+                </button>
+              )}
+            </div>
           </div>
         </div>
 

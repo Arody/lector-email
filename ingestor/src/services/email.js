@@ -34,9 +34,11 @@ class EmailService {
       console.log(`[EmailService] Seleccionando mailbox: ${config.imap.mailbox}`);
       lock = await this.client.getMailboxLock(config.imap.mailbox);
 
-      // Search for UNSEEN messages from the specific sender with the target subject
+      // Search for messages from the specific sender with the target subject in the last 24 hours
+      // We no longer rely on 'unseen: true' to avoid missing emails that were opened manually.
+      // The idempotency check (storage.isProcessed) will prevent duplicate processing.
       const searchCriteria = { 
-          unseen: true,
+        since: new Date(Date.now() - 24 * 60 * 60 * 1000), // Last 24 hours
           from: config.imap.sender,
           subject: config.imap.subject
       };
@@ -47,7 +49,7 @@ class EmailService {
           messages.push(message);
         }
       } catch (err) {
-         console.log('[EmailService] No se encontraron mensajes nuevos o hubo un error en la busqueda:', err.message);
+        console.log('[EmailService] No se encontraron mensajes o hubo un error en la busqueda:', err.message);
       }
 
       console.log(`[EmailService] Encontrados ${messages.length} mensajes no leidos que coinciden con los criterios.`);
@@ -73,7 +75,7 @@ class EmailService {
         }
 
         // 2. Download full email source and parse attachments
-        const parsedEmail = await this.downloadAndParseEmail(msg.uid);
+        const parsedEmail = await this.downloadAndParseEmail(msg.seq);
         
         if (!parsedEmail) {
           console.log(`[EmailService] Error al descargar/parsear mensaje ${messageId}.`);
@@ -149,15 +151,15 @@ class EmailService {
     }
   }
 
-  async downloadAndParseEmail(uid) {
+  async downloadAndParseEmail(seq) {
     try {
-      const message = await this.client.fetchOne(uid, { source: true });
+      const message = await this.client.fetchOne(seq, { source: true }, { uid: false });
       if (!message || !message.source) return null;
       
       const parsed = await simpleParser(message.source);
       return parsed;
     } catch (err) {
-      console.error(`[EmailService] Error descargando uid ${uid}:`, err.message);
+      console.error(`[EmailService] Error descargando seq ${seq}:`, err.message);
       return null;
     }
   }
