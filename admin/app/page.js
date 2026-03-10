@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useRouter, useSearchParams, usePathname } from 'next/navigation';
 import { Calendar, Store, FileText, Loader2, Search, X, RefreshCw, AlertTriangle, CheckCircle2, Upload, Download } from 'lucide-react';
 import BackfillPanel from './components/BackfillPanel';
+import DashboardSummaryCards from './components/DashboardSummaryCards';
 import { generateDashboardPDF } from '../lib/pdfGenerator';
 
 const formatCurrency = (val) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' }).format(val);
@@ -352,6 +353,11 @@ function DashboardContent() {
               </p>
             </div>
           </div>
+        )}
+
+        {/* Global Operational Summary Cards */}
+        {reports.length > 0 && !loading && (
+          <DashboardSummaryCards reports={reports} />
         )}
 
         {loading ? (

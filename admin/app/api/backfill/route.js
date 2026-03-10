@@ -42,7 +42,9 @@ export async function POST(req) {
     // Ignorar si no hay body
   }
 
-  const args = ['src/backfill-runner.js'];
+  // Prevent bundler from tracing this as a module dependency
+  const runnerScript = ['src', 'backfill-runner.js'].join('/');
+  const args = [runnerScript];
   if (startDate) {
     args.push('--start', startDate);
   }
