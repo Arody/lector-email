@@ -8,6 +8,15 @@ const excelParser = require('./parser/excel');
 
 class EmailService {
   constructor() {
+    this.reconnectTimeout = null;
+    this.baseDelay = 5000;
+    this.maxDelay = 60000;
+    this.currentDelay = this.baseDelay;
+    this.lock = null;
+    this.isListening = false;
+  }
+
+  createClient() {
     this.client = new ImapFlow({
       host: config.imap.host,
       port: config.imap.port,
@@ -18,44 +27,105 @@ class EmailService {
       },
       logger: false // Set to true for debugging IMAP
     });
+
+    // Handle IMAP connection errors
+    this.client.on('error', err => {
+      console.error('[EmailService] IMAP Error event:', err.message);
+      this.handleDisconnect();
+    });
+
+    // Handle unexpected closures
+    this.client.on('close', () => {
+      console.log('[EmailService] IMAP Connection closed event.');
+      this.handleDisconnect();
+    });
   }
 
-  async processUnseenEmails() {
-    console.log('[EmailService] Conectando a IMAP...');
+  async handleDisconnect() {
+    this.isListening = false;
+    if (this.lock) {
+      try { this.lock.release(); } catch(e) {}
+      this.lock = null;
+    }
+
+    if (this.reconnectTimeout) {
+      clearTimeout(this.reconnectTimeout);
+    }
+
+    console.log(`[EmailService] Reconectando en ${this.currentDelay / 1000} segundos...`);
+    this.reconnectTimeout = setTimeout(async () => {
+       this.currentDelay = Math.min(this.currentDelay * 2, this.maxDelay); // Exponential backoff
+       await this.startListener();
+    }, this.currentDelay);
+  }
+
+  async startListener() {
+    console.log('[EmailService] Iniciando servicio de escucha...');
+    this.createClient();
+
     try {
       await this.client.connect();
+      console.log('[EmailService] Conectado a IMAP exitosamente.');
+      
+      this.currentDelay = this.baseDelay; // Reset backoff delay on successful connection
+      
+      console.log(`[EmailService] Seleccionando mailbox: ${config.imap.mailbox}`);
+      // Use wait:false so it acts as an active listener
+      this.lock = await this.client.getMailboxLock(config.imap.mailbox);
+
+      // Perform an initial sync for any emails that arrived while disconnected
+      await this.processRecentEmails();
+
+      // Setup IDLE listener
+      this.client.on('exists', async data => {
+          console.log(`[EmailService] Nuevo mensaje detectado (Total en mailbox: ${data.count}). Procesando...`);
+          // A new email exists. Trigger processing check.
+          await this.processRecentEmails();
+      });
+
+      this.isListening = true;
+      console.log('[EmailService] Escucha activa configurada correctamente. Esperando nuevos correos...');
+
     } catch (err) {
       console.error('[EmailService] Error conectando a IMAP:', err.message);
+      this.handleDisconnect();
+    }
+  }
+
+  async processRecentEmails() {
+    // We search the last 24h as before to ensure we catch anything unseen or very recent
+    const searchCriteria = { 
+      since: new Date(Date.now() - 24 * 60 * 60 * 1000), // Last 24 hours
+      from: config.imap.sender,
+      subject: config.imap.subject
+    };
+    
+    // Safety check in case lock was lost
+    if (!this.client.usable) {
+        console.warn('[EmailService] Cliente IMAP no usable.');
+        return;
+    }
+
+  // Renamed from processUnseenEmails for code structure compatibility but logic moved to startListener/processRecentEmails
+  // keeping method declaration empty here as a marker or removing it entirely since we replaced it.
+    // Logic handled in processRecentEmails
+      
+    const messages = [];
+    try {
+      for await (const message of this.client.fetch(searchCriteria, { envelope: true })) {
+        messages.push(message);
+      }
+    } catch (err) {
+      console.log('[EmailService] No se encontraron mensajes o hubo un error en la busqueda:', err.message);
       return;
     }
 
-    let lock;
-    try {
-      console.log(`[EmailService] Seleccionando mailbox: ${config.imap.mailbox}`);
-      lock = await this.client.getMailboxLock(config.imap.mailbox);
+    if (messages.length > 0) {
+      console.log(`[EmailService] Revisando ${messages.length} mensajes recientes...`);
+    }
 
-      // Search for messages from the specific sender with the target subject in the last 24 hours
-      // We no longer rely on 'unseen: true' to avoid missing emails that were opened manually.
-      // The idempotency check (storage.isProcessed) will prevent duplicate processing.
-      const searchCriteria = { 
-        since: new Date(Date.now() - 24 * 60 * 60 * 1000), // Last 24 hours
-          from: config.imap.sender,
-          subject: config.imap.subject
-      };
-      
-      const messages = [];
-      try {
-        for await (const message of this.client.fetch(searchCriteria, { envelope: true })) {
-          messages.push(message);
-        }
-      } catch (err) {
-        console.log('[EmailService] No se encontraron mensajes o hubo un error en la busqueda:', err.message);
-      }
-
-      console.log(`[EmailService] Encontrados ${messages.length} mensajes no leidos que coinciden con los criterios.`);
-
-      for (const msg of messages) {
-        const messageId = msg.envelope.messageId;
+    for (const msg of messages) {
+      const messageId = msg.envelope.messageId;
         const subject = msg.envelope.subject || '';
         const sender = msg.envelope.from && msg.envelope.from.length > 0 ? msg.envelope.from[0].address : '';
         
@@ -140,16 +210,9 @@ class EmailService {
 
         // Opcional: Marcar como leido en IMAP (imapflow lo hace por defecto si NO se agrega { unseen: true } en flag removal, pero podemos ser explícitos)
         // await this.client.messageFlagsAdd(msg.uid, ['\\Seen']);
-      }
+      } // end block for const msg of messages
 
-    } catch (err) {
-      console.error('[EmailService] Error procesando correos:', err);
-    } finally {
-      if (lock) lock.release();
-      await this.client.logout();
-      console.log('[EmailService] Sesión IMAP cerrada.');
-    }
-  }
+    } // end block of processRecentEmails
 
   async downloadAndParseEmail(seq) {
     try {

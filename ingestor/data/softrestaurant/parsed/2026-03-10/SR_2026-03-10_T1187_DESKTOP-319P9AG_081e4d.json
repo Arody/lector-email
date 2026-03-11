@@ -1,0 +1,224 @@
+{
+  "uniqueKey": "SR_2026-03-10_T1187_DESKTOP-319P9AG_081e4d",
+  "email": {
+    "messageId": "<69b086c6.050a0220.4a940.8076@mx.google.com>",
+    "receivedAt": "2026-03-10T21:01:58.000Z"
+  },
+  "period": {
+    "from": "2026-03-10T13:10:56.000Z",
+    "to": "2026-03-10T21:01:05.000Z"
+  },
+  "totals": {
+    "subtotal": 1433.63,
+    "discounts": 0,
+    "tax": 229.37,
+    "netSale": 1433.631,
+    "grossSale": 1663
+  },
+  "meta": {
+    "sucursal": "AV. INSURGENTES No. 1. COL. SANTA LUCIA",
+    "caja": "DESKTOP-319P9AG",
+    "turno": "1187",
+    "cajero": ""
+  },
+  "metrics": {
+    "cuentas": 3,
+    "comensales": 8,
+    "cuentasCanceladas": 0,
+    "ticketPromedio": 179.2,
+    "cuentaPromedio": 477.88
+  },
+  "servicios": {
+    "comedor": 1433.631006,
+    "domicilio": 0,
+    "rapido": 0.0002
+  },
+  "caja": {
+    "efectivoFinal": 1080,
+    "tarjetas": 583,
+    "propinasPagadas": 53,
+    "declaracionTotal": 0,
+    "faltante": 0,
+    "sobrante": 0
+  },
+  "payments": [],
+  "businessDate": "2026-03-10",
+  "productsSold": {
+    "header": {
+      "title": "PRODUCTOS VENDIDOS",
+      "business": "KADMIEL RESTAURANTE",
+      "address": "PROVEEDORA DE ALIMENTOS KADMIEL",
+      "date": "46298"
+    },
+    "groups": [
+      {
+        "id": 46,
+        "name": "BEBIDAS CALIENTES",
+        "items": [
+          {
+            "clave": 3001,
+            "name": "CAFE AMERICANO GOURMET",
+            "qty": 6,
+            "price": 55,
+            "total": 330,
+            "pctGroup": 75,
+            "pctTotal": 30
+          },
+          {
+            "clave": 3008,
+            "name": "CAFE REFIL",
+            "qty": 2,
+            "price": 70,
+            "total": 140,
+            "pctGroup": 25,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 8,
+          "total": 470
+        }
+      },
+      {
+        "id": 7,
+        "name": "DESAYUNOS",
+        "items": [
+          {
+            "clave": 7008,
+            "name": "ENFRIJOLADAS KADMIEL",
+            "qty": 1,
+            "price": 180,
+            "total": 180,
+            "pctGroup": 16.67,
+            "pctTotal": 5
+          },
+          {
+            "clave": 7001,
+            "name": "FRUTA DE TEMPORADA",
+            "qty": 2,
+            "price": 95,
+            "total": 190,
+            "pctGroup": 33.33,
+            "pctTotal": 10
+          },
+          {
+            "clave": 7022,
+            "name": "HUEVOS BENEDICTINOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 16.67,
+            "pctTotal": 5
+          },
+          {
+            "clave": 7019,
+            "name": "HUEVOS CHIAPANECOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 16.67,
+            "pctTotal": 5
+          },
+          {
+            "clave": 7010,
+            "name": "HUEVOS ENCARCELADOS",
+            "qty": 1,
+            "price": 160,
+            "total": 160,
+            "pctGroup": 16.67,
+            "pctTotal": 5
+          }
+        ],
+        "totals": {
+          "qty": 6,
+          "total": 850
+        }
+      },
+      {
+        "id": 26,
+        "name": "JUGOS",
+        "items": [
+          {
+            "clave": 6008,
+            "name": "VASO JUGO DE NARANJA",
+            "qty": 1,
+            "price": 60,
+            "total": 60,
+            "pctGroup": 100,
+            "pctTotal": 5
+          }
+        ],
+        "totals": {
+          "qty": 1,
+          "total": 60
+        }
+      },
+      {
+        "id": 14,
+        "name": "PANADERIA DULCE",
+        "items": [
+          {
+            "clave": 41035,
+            "name": "CONCHA",
+            "qty": 1,
+            "price": 33,
+            "total": 33,
+            "pctGroup": 20,
+            "pctTotal": 5
+          },
+          {
+            "clave": 14007,
+            "name": "DANES DE ATE DE MEMBRILLO Y QUESO PHILADELPHIA",
+            "qty": 1,
+            "price": 75,
+            "total": 75,
+            "pctGroup": 20,
+            "pctTotal": 5
+          },
+          {
+            "clave": 14040,
+            "name": "PALOMA DE QUESO",
+            "qty": 1,
+            "price": 35,
+            "total": 35,
+            "pctGroup": 20,
+            "pctTotal": 5
+          },
+          {
+            "clave": 14008,
+            "name": "PAN SUIZO RELLENO DE CHOCOLATE",
+            "qty": 2,
+            "price": 70,
+            "total": 140,
+            "pctGroup": 40,
+            "pctTotal": 10
+          }
+        ],
+        "totals": {
+          "qty": 5,
+          "total": 283
+        }
+      }
+    ],
+    "summary": {
+      "totalQty": 20,
+      "totalAmount": 1663,
+      "alimentos": {
+        "qty": 11,
+        "amount": 1133
+      },
+      "bebidas": {
+        "qty": 9,
+        "amount": 530
+      },
+      "otros": {
+        "qty": 0,
+        "amount": 0
+      }
+    }
+  },
+  "files": {
+    "pdfPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-10/SR_2026-03-10_T1187_DESKTOP-319P9AG_081e4d/corte_caja_Turno_1187_Empresa_1.pdf",
+    "xlsPath": "/Users/arodyparedesfajardo/Developer/NEXT/lector-correos-soft-kadmiel-sancris/ingestor/data/softrestaurant/raw/2026-03-10/SR_2026-03-10_T1187_DESKTOP-319P9AG_081e4d/productosvendidos_1_1187.xls"
+  }
+}
